@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-26T08:00:00-05:00",
+ "asof": "2026-11-30T07:20:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -59,8 +59,7 @@
    "story": "kevin-puts-bassoon-concerto-world-premiere-geffen-2026",
    "town": "Upper West Side",
    "date": "2026-11-14",
-   "rank": 2,
-   "box": true
+   "rank": 2
   },
   {
    "h": "It's a Wonderful Life: A Live Radio Play Opens at the Broadhurst",
@@ -83,77 +82,6 @@
    "rank": 3
   },
   {
-   "h": "Anthropic Lands on Nasdaq With the Largest IPO on Record",
-   "sum": "The Claude maker priced shares at $83, raised about $81 billion and opened its first trading day near $111.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-anthropic-nasdaq-debut-record-ipo-2026-11-21",
-   "story": "tech-anthropic-nasdaq-debut-record-ipo-2026-11-21",
-   "town": "Midtown",
-   "date": "2026-11-23",
-   "rank": 2,
-   "lead": true
-  },
-  {
-   "h": "Xpeng Puts Its Iron Humanoid on Stage Wednesday. The Clock Is Ticking",
-   "sum": "The Chinese EV maker's AI Day on Nov. 25 is its last big show before its own deadline to mass-produce a walking robot.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-xpeng-ai-day-iron-humanoid-robot-2026-11-22",
-   "story": "tech-xpeng-ai-day-iron-humanoid-robot-2026-11-22",
-   "town": "National",
-   "date": "2026-11-22",
-   "rank": 3
-  },
-  {
-   "h": "The Fockers Crash Thanksgiving, Up Against Disney and Haymitch",
-   "sum": "Focker-In-Law opens Wednesday against Disney's Hexed and a second weekend of the new Hunger Games.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-focker-in-law-hexed-thanksgiving-box-office-2026-11-22",
-   "story": "nat-focker-in-law-hexed-thanksgiving-box-office-2026-11-22",
-   "town": "National",
-   "date": "2026-11-22",
-   "rank": 3
-  },
-  {
-   "h": "Waymo Takes the Exit: Robotaxis Pulled Off Highways in Five Metros",
-   "sum": "After California called its driverless highway runs a public safety hazard, Waymo stopped highway rides everywhere it offered them, with no restart date.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-waymo-pulls-robotaxis-off-highways-2026-11-23",
-   "story": "tech-waymo-pulls-robotaxis-off-highways-2026-11-23",
-   "town": "National",
-   "date": "2026-11-23",
-   "rank": 3
-  },
-  {
-   "h": "The Chats Bring Half Cut to Seattle, Boston and Brooklyn",
-   "sum": "The Australian punks drop their third album in March, then play 30 North American club dates with Chain Whip and Gymshorts.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-the-chats-half-cut-2027-north-american-tour-2026-11-23",
-   "story": "nat-the-chats-half-cut-2027-north-american-tour-2026-11-23",
-   "town": "New York",
-   "date": "2026-11-23",
-   "rank": 3
-  },
-  {
-   "h": "Fusion Has Record Money. It Still Needs $80 Billion More.",
-   "sum": "A new global outlook counts more fusion machines and more private cash than ever, and a long, expensive road before any of it lights your kitchen.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-fusion-record-money-80-billion-gap-2026-11-24",
-   "story": "tech-fusion-record-money-80-billion-gap-2026-11-24",
-   "town": "National",
-   "date": "2026-11-24",
-   "rank": 3
-  },
-  {
-   "h": "Cliff Booth Is Back, and He Only Plays in IMAX for Two Weeks",
-   "sum": "David Fincher directs Brad Pitt in a Quentin Tarantino script that picks up eight years after Once Upon a Time in Hollywood, opening in IMAX Wednesday.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-cliff-booth-fincher-imax-opens-2026-11-24",
-   "story": "nat-cliff-booth-fincher-imax-opens-2026-11-24",
-   "town": "National",
-   "date": "2026-11-24",
-   "rank": 3
-  },
-  {
    "h": "Phish Takes Over Madison Square Garden for New Year's",
    "sum": "Four nights from Dec. 30 to Jan. 2, with Jan. 2 billed as the 100th Phish show at the Garden.",
    "outlet": "New York City Scream",
@@ -172,26 +100,6 @@
    "town": "Theater District",
    "date": "2026-11-25",
    "rank": 3
-  },
-  {
-   "h": "Gemini 4 Neon Undercuts Its Big Brother as AI Models Start Looping",
-   "sum": "Google's new mid-tier model nearly matches its flagship for half the price, and three labs bet on a stranger way to build AI.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-gemini-4-neon-looped-models-week-2026-11-25",
-   "story": "tech-gemini-4-neon-looped-models-week-2026-11-25",
-   "town": "National",
-   "date": "2026-11-25",
-   "rank": 3
-  },
-  {
-   "h": "Macy's Parade Hits 100: Where to Stand, Who's Singing",
-   "sum": "The centennial march steps off at 8:30 a.m. Thursday on Central Park West, with new balloons, DEVO, Smash Mouth and Queen Latifah.",
-   "outlet": "New York City Scream",
-   "url": "?story=macys-parade-100th-thanksgiving-2026-11-25",
-   "story": "macys-parade-100th-thanksgiving-2026-11-25",
-   "town": "New York",
-   "date": "2026-11-25",
-   "rank": 2
   },
   {
    "h": "This Humanoid Has Floppy Arms on Purpose, and Factories Want It",
@@ -252,6 +160,35 @@
    "town": "National",
    "date": "2026-11-29",
    "rank": 3
+  },
+  {
+   "h": "AI Dev NYC Takes Over Chelsea Piers Through Tuesday",
+   "sum": "DeepLearning.AI's AI Dev NYC conference runs at Chelsea Piers through December 1.",
+   "outlet": "Create With",
+   "url": "https://www.createwith.com/event/new-york-ai-dev-nyc-2026-deeplearning-ai-nov-2026",
+   "town": "Chelsea",
+   "date": "2026-11-30",
+   "rank": 3
+  },
+  {
+   "h": "Iris van Herpen's Sculpting the Senses Runs Through Dec. 6",
+   "sum": "The Brooklyn Museum show of van Herpen's work is up through December 6.",
+   "outlet": "New York City Scream",
+   "url": "?story=iris-van-herpen-sculpting-the-senses-brooklyn-2026",
+   "story": "iris-van-herpen-sculpting-the-senses-brooklyn-2026",
+   "town": "Brooklyn",
+   "date": "2026-11-30",
+   "rank": 4
+  },
+  {
+   "h": "New York Today and Tonight: LCD Soundsystem and the Holiday Fair",
+   "sum": "Monday picks from the calendar, all five boroughs.",
+   "outlet": "New York City Scream",
+   "url": "?story=today-and-tonight-2026-11-30",
+   "story": "today-and-tonight-2026-11-30",
+   "town": "All five boroughs",
+   "date": "2026-11-30",
+   "rank": 1
   }
  ]
 }
