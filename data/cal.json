@@ -1,36 +1,6 @@
 {
- "asof": "2026-11-30T07:20:00-05:00",
+ "asof": "2026-12-01T08:00:00-05:00",
  "events": [
-  {
-   "date": "2026-11-30",
-   "time": "",
-   "artists": "LCD Soundsystem",
-   "venue": "Brooklyn Steel",
-   "hood": "Brooklyn – East Williamsburg",
-   "genre": "indie",
-   "price": "",
-   "ages": "",
-   "url": "https://www.songkick.com/concerts/43442733-lcd-soundsystem-at-brooklyn-steel",
-   "src": "songkick",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
-  {
-   "date": "2026-11-30",
-   "time": "",
-   "artists": "Rev. Vince Anderson",
-   "venue": "Union Pool",
-   "hood": "Brooklyn – Williamsburg",
-   "genre": "rock",
-   "price": "",
-   "ages": "",
-   "url": "https://www.songkick.com/concerts/43354197-rev-vince-anderson-at-union-pool",
-   "src": "songkick",
-   "hours": "",
-   "address": "",
-   "blurb": ""
-  },
   {
    "date": "2026-12-01",
    "time": "",

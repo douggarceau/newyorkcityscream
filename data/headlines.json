@@ -1,5 +1,5 @@
 {
- "asof": "2026-11-30T07:20:00-05:00",
+ "asof": "2026-12-01T08:00:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -181,16 +181,6 @@
    "rank": 4
   },
   {
-   "h": "New York Today and Tonight: LCD Soundsystem and the Holiday Fair",
-   "sum": "Monday picks from the calendar, all five boroughs.",
-   "outlet": "New York City Scream",
-   "url": "?story=today-and-tonight-2026-11-30",
-   "story": "today-and-tonight-2026-11-30",
-   "town": "All five boroughs",
-   "date": "2026-11-30",
-   "rank": 1
-  },
-  {
    "h": "A Million Satellites, One Job: Run AI in Orbit",
    "sum": "The FCC has signed off on SpaceX's plan to move AI computing off the planet, according to Engadget. Here is what the company actually asked for.",
    "outlet": "New York City Scream",
@@ -209,6 +199,16 @@
    "town": "New York",
    "date": "2026-11-30",
    "rank": 3
+  },
+  {
+   "h": "New York Today and Tonight: Kevin Puts, Doja Cat, LCD Soundsystem",
+   "sum": "Five picks for Tuesday night, from a world premiere to a Garden show.",
+   "outlet": "New York City Scream",
+   "url": "?story=today-and-tonight-2026-12-01",
+   "story": "today-and-tonight-2026-12-01",
+   "town": "All five boroughs",
+   "date": "2026-12-01",
+   "rank": 1
   }
  ]
 }
