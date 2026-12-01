@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://newyorkcityscream.com/sitemap.xml
+Sitemap: https://newyorkcityscream.com/news-sitemap.xml
