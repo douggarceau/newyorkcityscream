@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-01T08:00:00-05:00",
+ "asof": "2026-12-03T08:00:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -52,16 +52,6 @@
    "rank": 3
   },
   {
-   "h": "Kevin Puts's Bassoon Concerto Gets Its World Premiere at Geffen Hall",
-   "sum": "Santtu-Matias Rouvali leads the New York Philharmonic at the Wu Tsai Theater on Nov. 25, 27 and 28 and Dec. 1 at 7:30 p.m., with bassoonist Judith LeClair.",
-   "outlet": "New York City Scream",
-   "url": "?story=kevin-puts-bassoon-concerto-world-premiere-geffen-2026",
-   "story": "kevin-puts-bassoon-concerto-world-premiere-geffen-2026",
-   "town": "Upper West Side",
-   "date": "2026-11-14",
-   "rank": 2
-  },
-  {
    "h": "It's a Wonderful Life: A Live Radio Play Opens at the Broadhurst",
    "sum": "Opening night is tonight at the Broadhurst Theatre, with a limited run through January 3, 2027.",
    "outlet": "New York City Scream",
@@ -99,46 +89,6 @@
    "story": "dolly-a-true-original-musical-broadway-2026",
    "town": "Theater District",
    "date": "2026-11-25",
-   "rank": 3
-  },
-  {
-   "h": "This Humanoid Has Floppy Arms on Purpose, and Factories Want It",
-   "sum": "Swiss startup Embodied AI built a wheeled, tendon-driven robot that is safe to bump into and learns a job by watching a human do it.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-embodied-ai-air-safe-factory-humanoid-2026-11-26",
-   "story": "tech-embodied-ai-air-safe-factory-humanoid-2026-11-26",
-   "town": "National",
-   "date": "2026-11-26",
-   "rank": 3
-  },
-  {
-   "h": "Brad Bird's Ray Gunn Goes Noir in 70mm Before It Hits Netflix",
-   "sum": "The Incredibles director's animated space-age detective story, with Sam Rockwell, Scarlett Johansson and Tom Waits, opens December 4.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-brad-bird-ray-gunn-70mm-netflix-2026-11-26",
-   "story": "nat-brad-bird-ray-gunn-70mm-netflix-2026-11-26",
-   "town": "National",
-   "date": "2026-11-26",
-   "rank": 3
-  },
-  {
-   "h": "HUM Book Their First Full Tour in 12 Years. Earplugs Recommended.",
-   "sum": "The Illinois band will hit Terminal 5, Roadrunner and Showbox SoDo in 2027, its first full run since 2015.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-hum-first-full-tour-since-2015-2027-2026-11-27",
-   "story": "nat-hum-first-full-tour-since-2015-2027-2026-11-27",
-   "town": "National",
-   "date": "2026-11-27",
-   "rank": 3
-  },
-  {
-   "h": "Robert Eggers Is Bringing a Werewolf Home for Christmas",
-   "sum": "Focus Features drops the trailer for \"Werwulf,\" a 13th-century horror film with Aaron Taylor-Johnson and Willem Dafoe, opening December 25.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-werwulf-eggers-christmas-day-trailer-2026-11-28",
-   "story": "nat-werwulf-eggers-christmas-day-trailer-2026-11-28",
-   "town": "National",
-   "date": "2026-11-28",
    "rank": 3
   },
   {
@@ -199,16 +149,6 @@
    "town": "New York",
    "date": "2026-11-30",
    "rank": 3
-  },
-  {
-   "h": "New York Today and Tonight: Kevin Puts, Doja Cat, LCD Soundsystem",
-   "sum": "Five picks for Tuesday night, from a world premiere to a Garden show.",
-   "outlet": "New York City Scream",
-   "url": "?story=today-and-tonight-2026-12-01",
-   "story": "today-and-tonight-2026-12-01",
-   "town": "All five boroughs",
-   "date": "2026-12-01",
-   "rank": 1
   },
   {
    "h": "Cliff Booth Is Back, and This Time Fincher Is Driving",
