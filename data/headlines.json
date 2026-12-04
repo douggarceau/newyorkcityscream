@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-03T08:00:00-05:00",
+ "asof": "2026-12-04T08:00:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -92,26 +92,6 @@
    "rank": 3
   },
   {
-   "h": "Neuralink Patient Calls His Wife by Thinking. Grok Takes the Wheel",
-   "sum": "A 72-hour sprint in a patient's home produced brain-controlled phone calls, dictation and an AI agent that wakes on a thought, but no accuracy numbers yet.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-neuralink-thought-calls-grok-agent-2026-11-29",
-   "story": "tech-neuralink-thought-calls-grok-agent-2026-11-29",
-   "town": "National",
-   "date": "2026-11-29",
-   "rank": 3
-  },
-  {
-   "h": "Violent Night 2 Gives Santa a Wife and Burglars More Bad News",
-   "sum": "David Harbour's brawling Santa returns December 4 with Kristen Bell as Mrs. Claus, into the sleepiest weekend on the movie calendar.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-violent-night-2-harbour-bell-dec-4-2026-11-29",
-   "story": "nat-violent-night-2-harbour-bell-dec-4-2026-11-29",
-   "town": "National",
-   "date": "2026-11-29",
-   "rank": 3
-  },
-  {
    "h": "AI Dev NYC Takes Over Chelsea Piers Through Tuesday",
    "sum": "DeepLearning.AI's AI Dev NYC conference runs at Chelsea Piers through December 1.",
    "outlet": "Create With",
@@ -178,6 +158,16 @@
    "story": "nat-avengers-doomsday-final-trailer-dec-18-2026-12-03",
    "town": "National",
    "date": "2026-12-03",
+   "rank": 3
+  },
+  {
+   "h": "Jingle Ball Lands at MSG on Dec. 11 With Charlie Puth and Hilary Duff",
+   "sum": "Friday, Dec. 11 at Madison Square Garden, doors 6 p.m., show 7 p.m.; lineup subject to change.",
+   "outlet": "New York City Scream",
+   "url": "?story=z100-jingle-ball-msg-2026-12-11",
+   "story": "z100-jingle-ball-msg-2026-12-11",
+   "town": "Midtown",
+   "date": "2026-12-04",
    "rank": 3
   }
  ]
