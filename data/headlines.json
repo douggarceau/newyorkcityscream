@@ -179,6 +179,26 @@
    "town": "New York",
    "date": "2026-12-04",
    "rank": 3
+  },
+  {
+   "h": "A 2.7-trillion-parameter giant, a crash-test model and DeepSeek's U-turn",
+   "sum": "MiniMax, Mistral and Google all shipped new AI models on Wednesday, while DeepSeek said its best ones may stop being open.",
+   "outlet": "New York City Scream",
+   "url": "?story=tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
+   "story": "tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
+   "town": "National",
+   "date": "2026-12-05",
+   "rank": 3
+  },
+  {
+   "h": "Brad Bird's 30-year noir passion project finally hits Netflix",
+   "sum": "Ray Gunn, with Sam Rockwell, Scarlett Johansson and Tom Waits voicing a retro-future detective story, premieres December 18.",
+   "outlet": "New York City Scream",
+   "url": "?story=nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
+   "story": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
+   "town": "National",
+   "date": "2026-12-05",
+   "rank": 3
   }
  ]
 }
