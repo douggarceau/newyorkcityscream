@@ -219,6 +219,26 @@
    "town": "National",
    "date": "2026-12-06",
    "rank": 3
+  },
+  {
+   "h": "AI cracked a corner of encryption, and rival labs agree: upgrade now",
+   "sum": "Anthropic's unreleased models found a theoretical attack on lattice math, and OpenAI, Google and the NSA are pushing a faster move to post-quantum encryption.",
+   "outlet": "New York City Scream",
+   "url": "?story=tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
+   "story": "tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
+   "town": "National",
+   "date": "2026-12-07",
+   "rank": 3
+  },
+  {
+   "h": "Foo Fighters Book Citi Field, Fenway and T-Mobile Park for 2027",
+   "sum": "The Take Cover tour adds 19 North American shows, with Public Enemy in Queens, Cage The Elephant in Boston and Viagra Boys in Seattle.",
+   "outlet": "New York City Scream",
+   "url": "?story=nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
+   "story": "nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
+   "town": "New York",
+   "date": "2026-12-07",
+   "rank": 3
   }
  ]
 }
