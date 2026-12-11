@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-04T08:00:00-05:00",
+ "asof": "2026-12-11T08:00:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -82,85 +82,6 @@
    "rank": 3
   },
   {
-   "h": "Dolly Parton's Broadway Musical Starts Previews Dec. 7",
-   "sum": "DOLLY: A True Original Musical begins previews at the St. James Theatre, with opening set for Jan. 19.",
-   "outlet": "New York City Scream",
-   "url": "?story=dolly-a-true-original-musical-broadway-2026",
-   "story": "dolly-a-true-original-musical-broadway-2026",
-   "town": "Theater District",
-   "date": "2026-11-25",
-   "rank": 3
-  },
-  {
-   "h": "AI Dev NYC Takes Over Chelsea Piers Through Tuesday",
-   "sum": "DeepLearning.AI's AI Dev NYC conference runs at Chelsea Piers through December 1.",
-   "outlet": "Create With",
-   "url": "https://www.createwith.com/event/new-york-ai-dev-nyc-2026-deeplearning-ai-nov-2026",
-   "town": "Chelsea",
-   "date": "2026-11-30",
-   "rank": 3
-  },
-  {
-   "h": "Iris van Herpen's Sculpting the Senses Runs Through Dec. 6",
-   "sum": "The Brooklyn Museum show of van Herpen's work is up through December 6.",
-   "outlet": "New York City Scream",
-   "url": "?story=iris-van-herpen-sculpting-the-senses-brooklyn-2026",
-   "story": "iris-van-herpen-sculpting-the-senses-brooklyn-2026",
-   "town": "Brooklyn",
-   "date": "2026-11-30",
-   "rank": 4
-  },
-  {
-   "h": "A Million Satellites, One Job: Run AI in Orbit",
-   "sum": "The FCC has signed off on SpaceX's plan to move AI computing off the planet, according to Engadget. Here is what the company actually asked for.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-spacex-million-satellite-orbital-data-center-2026-11-30",
-   "story": "tech-spacex-million-satellite-orbital-data-center-2026-11-30",
-   "town": "National",
-   "date": "2026-11-30",
-   "rank": 3
-  },
-  {
-   "h": "U2 Are Back in Stadiums: MetLife Twice, Gillette Once",
-   "sum": "The band's first stadium run since 2019 hits North America next summer, and the first presales start today.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-u2-greatest-show-on-earth-stadium-tour-2027-2026-11-30",
-   "story": "nat-u2-greatest-show-on-earth-stadium-tour-2027-2026-11-30",
-   "town": "New York",
-   "date": "2026-11-30",
-   "rank": 3
-  },
-  {
-   "h": "Cliff Booth Is Back, and This Time Fincher Is Driving",
-   "sum": "Brad Pitt's stuntman returns in a Tarantino-written, Fincher-directed sequel now in an IMAX-only run before it hits Netflix on Dec. 23.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-cliff-booth-fincher-imax-netflix-dec-23-2026-12-01",
-   "story": "nat-cliff-booth-fincher-imax-netflix-dec-23-2026-12-01",
-   "town": "National",
-   "date": "2026-12-01",
-   "rank": 3
-  },
-  {
-   "h": "Robotaxis Grow Up: Waymo Lets Teens Ride, Tesla Hits 10M Miles",
-   "sum": "Waymo opened teen accounts in six more cities the same day Tesla said its driverless fleet passed 10 million miles.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-waymo-teens-tesla-10-million-robotaxi-miles-2026-12-03",
-   "story": "tech-waymo-teens-tesla-10-million-robotaxi-miles-2026-12-03",
-   "town": "National",
-   "date": "2026-12-03",
-   "rank": 3
-  },
-  {
-   "h": "Avengers: Doomsday's Final Trailer Puts Captain America on Dad Duty",
-   "sum": "Marvel's Dec. 18 team-up drops its last trailer, with Steve Rogers, the Fantastic Four and Robert Downey Jr. as Doctor Doom.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-avengers-doomsday-final-trailer-dec-18-2026-12-03",
-   "story": "nat-avengers-doomsday-final-trailer-dec-18-2026-12-03",
-   "town": "National",
-   "date": "2026-12-03",
-   "rank": 3
-  },
-  {
    "h": "Jingle Ball Lands at MSG on Dec. 11 With Charlie Puth and Hilary Duff",
    "sum": "Friday, Dec. 11 at Madison Square Garden, doors 6 p.m., show 7 p.m.; lineup subject to change.",
    "outlet": "New York City Scream",
@@ -168,56 +89,6 @@
    "story": "z100-jingle-ball-msg-2026-12-11",
    "town": "Midtown",
    "date": "2026-12-04",
-   "rank": 3
-  },
-  {
-   "h": "Snail Mail Goes Solo: Le Poisson Rouge, The Sinclair, Washington Hall",
-   "sum": "Lindsey Jordan books a 24-date 2027 solo tour, with New York on Feb. 12, Cambridge on Feb. 15 and Seattle on March 19.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-snail-mail-2027-solo-tour-le-poisson-rouge-sinclair-2026-12-04",
-   "story": "nat-snail-mail-2027-solo-tour-le-poisson-rouge-sinclair-2026-12-04",
-   "town": "New York",
-   "date": "2026-12-04",
-   "rank": 3
-  },
-  {
-   "h": "A 2.7-trillion-parameter giant, a crash-test model and DeepSeek's U-turn",
-   "sum": "MiniMax, Mistral and Google all shipped new AI models on Wednesday, while DeepSeek said its best ones may stop being open.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
-   "story": "tech-ai-model-week-minimax-m4-crashtral-medgemma-deepseek-2026-12-05",
-   "town": "National",
-   "date": "2026-12-05",
-   "rank": 3
-  },
-  {
-   "h": "Brad Bird's 30-year noir passion project finally hits Netflix",
-   "sum": "Ray Gunn, with Sam Rockwell, Scarlett Johansson and Tom Waits voicing a retro-future detective story, premieres December 18.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
-   "story": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-05",
-   "town": "National",
-   "date": "2026-12-05",
-   "rank": 3
-  },
-  {
-   "h": "Atlas gets a job at a chip plant as humanoids go mainstream",
-   "sum": "Boston Dynamics' humanoid lands its first customer outside the car industry, as Agility hits the Nasdaq and China blocks a robot megadeal.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-atlas-humanoid-chip-fabs-agility-nasdaq-2026-12-06",
-   "story": "tech-atlas-humanoid-chip-fabs-agility-nasdaq-2026-12-06",
-   "town": "National",
-   "date": "2026-12-06",
-   "rank": 3
-  },
-  {
-   "h": "HBO's Harry Potter shows up Christmas morning with two episodes",
-   "sum": "The Philosopher's Stone series opens Dec. 25 on HBO and HBO Max, then goes weekly on Sundays through Feb. 7.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-harry-potter-hbo-christmas-day-premiere-2026-12-06",
-   "story": "nat-harry-potter-hbo-christmas-day-premiere-2026-12-06",
-   "town": "National",
-   "date": "2026-12-06",
    "rank": 3
   },
   {
@@ -299,6 +170,26 @@
    "town": "National",
    "date": "2026-12-10",
    "rank": 3
+  },
+  {
+   "h": "Jingle Ball Tonight at MSG With Sombr, Charlie Puth and Hilary Duff",
+   "sum": "Doors at 6 p.m. and showtime at 7 p.m. at Madison Square Garden, with more acts listed.",
+   "outlet": "New York City Scream",
+   "url": "?story=z100-jingle-ball-msg-2026-12-11",
+   "story": "z100-jingle-ball-msg-2026-12-11",
+   "box": true,
+   "town": "Midtown",
+   "date": "2026-12-11",
+   "rank": 2
+  },
+  {
+   "h": "Katt Williams Brings Arena Tour to Brooklyn and Belmont Park in 2027",
+   "sum": "Barclays Center on Feb. 5 and UBS Arena on Apr. 17, 2027, part of a 17-date arena run.",
+   "outlet": "TicketNews",
+   "url": "https://www.ticketnews.com/2026/12/katt-williams-2027-arena-tour/",
+   "town": "Brooklyn",
+   "date": "2026-12-07",
+   "rank": 4
   }
  ]
 }
