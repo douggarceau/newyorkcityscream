@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-11T08:00:00-05:00",
+ "asof": "2026-12-14T04:50:00-05:00",
  "items": [
   {
    "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
@@ -82,76 +82,6 @@
    "rank": 3
   },
   {
-   "h": "Jingle Ball Lands at MSG on Dec. 11 With Charlie Puth and Hilary Duff",
-   "sum": "Friday, Dec. 11 at Madison Square Garden, doors 6 p.m., show 7 p.m.; lineup subject to change.",
-   "outlet": "New York City Scream",
-   "url": "?story=z100-jingle-ball-msg-2026-12-11",
-   "story": "z100-jingle-ball-msg-2026-12-11",
-   "town": "Midtown",
-   "date": "2026-12-04",
-   "rank": 3
-  },
-  {
-   "h": "AI cracked a corner of encryption, and rival labs agree: upgrade now",
-   "sum": "Anthropic's unreleased models found a theoretical attack on lattice math, and OpenAI, Google and the NSA are pushing a faster move to post-quantum encryption.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
-   "story": "tech-ai-encryption-flaws-anthropic-openai-google-pqc-2026-12-07",
-   "town": "National",
-   "date": "2026-12-07",
-   "rank": 3
-  },
-  {
-   "h": "Foo Fighters Book Citi Field, Fenway and T-Mobile Park for 2027",
-   "sum": "The Take Cover tour adds 19 North American shows, with Public Enemy in Queens, Cage The Elephant in Boston and Viagra Boys in Seattle.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
-   "story": "nat-foo-fighters-take-cover-2027-citi-fenway-t-mobile-2026-12-07",
-   "town": "New York",
-   "date": "2026-12-07",
-   "rank": 3
-  },
-  {
-   "h": "Google says Gemini 4 Neon passed 100 trillion tokens in two weeks",
-   "sum": "Sundar Pichai reports record Gemini usage as Google's mid-priced model gains developers and reaches Search.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-google-gemini-4-neon-100-trillion-tokens-2026-12-08",
-   "story": "tech-google-gemini-4-neon-100-trillion-tokens-2026-12-08",
-   "town": "National",
-   "date": "2026-12-08",
-   "rank": 3
-  },
-  {
-   "h": "Samuel L. Jackson's Frisco King premieres December 18 on Paramount+",
-   "sum": "Taylor Sheridan's Tulsa King spinoff follows a gangster who sets up shop in suburban Texas.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
-   "story": "nat-frisco-king-samuel-l-jackson-paramount-dec-18-2026-12-08",
-   "town": "National",
-   "date": "2026-12-08",
-   "rank": 3
-  },
-  {
-   "h": "Neuralink starts first U.S. pivotal trial of a brain implant",
-   "sum": "The FDA has cleared Neuralink to test its wireless brain-computer interface in people with ALS, the last step before the company can seek approval to sell it.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-neuralink-link-pivotal-trial-als-fda-2026-12-09",
-   "story": "tech-neuralink-link-pivotal-trial-als-fda-2026-12-09",
-   "town": "National",
-   "date": "2026-12-09",
-   "rank": 3
-  },
-  {
-   "h": "Jumanji: Open World reaches theaters on Christmas Day",
-   "sum": "Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan return as the game breaks into the real world in the third film of the series.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-jumanji-open-world-christmas-day-release-2026-12-09",
-   "story": "nat-jumanji-open-world-christmas-day-release-2026-12-09",
-   "town": "National",
-   "date": "2026-12-09",
-   "rank": 3
-  },
-  {
    "h": "Seven laser weapons face live drones in Pentagon test this month",
    "sum": "A task force will fire lasers at drone targets in Utah by mid-December, and the systems that perform well could be bought right away.",
    "outlet": "New York City Scream",
@@ -170,17 +100,6 @@
    "town": "National",
    "date": "2026-12-10",
    "rank": 3
-  },
-  {
-   "h": "Jingle Ball Tonight at MSG With Sombr, Charlie Puth and Hilary Duff",
-   "sum": "Doors at 6 p.m. and showtime at 7 p.m. at Madison Square Garden, with more acts listed.",
-   "outlet": "New York City Scream",
-   "url": "?story=z100-jingle-ball-msg-2026-12-11",
-   "story": "z100-jingle-ball-msg-2026-12-11",
-   "box": true,
-   "town": "Midtown",
-   "date": "2026-12-11",
-   "rank": 2
   },
   {
    "h": "Katt Williams Brings Arena Tour to Brooklyn and Belmont Park in 2027",
@@ -230,6 +149,17 @@
    "town": "National",
    "date": "2026-12-13",
    "rank": 3
+  },
+  {
+   "h": "Andrea Bocelli Plays Madison Square Garden on Wednesday",
+   "sum": "The Romanza 30th Anniversary show starts at 8:00 pm, with tickets from $417.35.",
+   "outlet": "New York City Scream",
+   "url": "?story=andrea-bocelli-madison-square-garden-2026-12-16",
+   "story": "andrea-bocelli-madison-square-garden-2026-12-16",
+   "box": true,
+   "town": "Midtown",
+   "date": "2026-12-14",
+   "rank": 2
   }
  ]
 }
