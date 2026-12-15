@@ -1,6 +1,16 @@
 {
- "asof": "2026-12-14T04:50:00-05:00",
+ "asof": "2026-12-15T13:47:00-05:00",
  "items": [
+  {
+   "h": "Lord Huron Plays Two Brooklyn Nights on the Broken Bottle Tour",
+   "sum": "The band's 23-night residency-style tour reaches Brooklyn on December 18 and 19.",
+   "outlet": "New York City Scream",
+   "url": "?story=lord-huron-broken-bottle-brooklyn-2026-12-15",
+   "story": "lord-huron-broken-bottle-brooklyn-2026-12-15",
+   "town": "Brooklyn",
+   "date": "2026-12-15",
+   "rank": 5
+  },
   {
    "h": "Samsung plans to show its first humanoid robot at CES in January",
    "sum": "Reuters and Yonhap report that a working prototype has been shown to the company's board and will appear in Las Vegas, where CES runs January 6-9.",
@@ -100,35 +110,6 @@
    "town": "Midtown",
    "date": "2026-11-25",
    "rank": 3
-  },
-  {
-   "h": "Seven laser weapons face live drones in Pentagon test this month",
-   "sum": "A task force will fire lasers at drone targets in Utah by mid-December, and the systems that perform well could be bought right away.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-pentagon-laser-drone-shoot-off-dugway-2026-12-10",
-   "story": "tech-pentagon-laser-drone-shoot-off-dugway-2026-12-10",
-   "town": "National",
-   "date": "2026-12-10",
-   "rank": 3
-  },
-  {
-   "h": "Robert Eggers' Werwulf opens in theaters on Christmas Day",
-   "sum": "Aaron Taylor-Johnson plays a 13th-century farmer turned beast in the Nosferatu director's Middle English horror film from Focus Features.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-werwulf-robert-eggers-christmas-day-release-2026-12-10",
-   "story": "nat-werwulf-robert-eggers-christmas-day-release-2026-12-10",
-   "town": "National",
-   "date": "2026-12-10",
-   "rank": 3
-  },
-  {
-   "h": "Katt Williams Brings Arena Tour to Brooklyn and Belmont Park in 2027",
-   "sum": "Barclays Center on Feb. 5 and UBS Arena on Apr. 17, 2027, part of a 17-date arena run.",
-   "outlet": "TicketNews",
-   "url": "https://www.ticketnews.com/2026/12/katt-williams-2027-arena-tour/",
-   "town": "Brooklyn",
-   "date": "2026-12-07",
-   "rank": 4
   },
   {
    "h": "Rivian unveils the D2, a driverless car built for Uber",

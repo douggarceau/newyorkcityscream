@@ -1,1 +1,93 @@
-[]
+[
+ {
+  "slug": "tech-pentagon-laser-drone-shoot-off-dugway-2026-12-10",
+  "topic": "culture",
+  "beat": "Military and defense tech",
+  "date": "2026-12-10",
+  "until": "2026-12-14",
+  "minutes": 4,
+  "title": "Seven laser weapons face live drones in Pentagon test this month",
+  "dek": "A task force will fire lasers at drone targets in Utah by mid-December, and the systems that perform well could be bought right away.",
+  "body": [
+   "Seven laser weapon teams are scheduled to fire on live drone targets at Dugway Proving Ground in Utah by mid-December, in a Pentagon competition meant to decide which counter-drone lasers the military buys next. The event, which the Pentagon calls the Phase II Directed Energy Shoot-Off, was announced on Nov. 16 by Joint Interagency Task Force 401 and the department's Office of Research and Engineering, according to DefenseScoop and the department's release as published by DroneXL.",
+   "## What happened",
+   "The task force reviewed 13 white papers from industry and invited seven teams to the live-fire phase, DefenseScoop reported. The invited systems are Allen Control Systems' BULLFROG, Aurelius Systems' ARCHIMEDES, the LOCUST X1 from AeroVironment and its BlueHalo unit, Kord Technologies' FIREFLY, the Crossbow system from Lockheed Martin and IPG Photonics, Thor Dynamics' LASER ARMOR, and Yrikka's TALOS, a laser carried by a drone. The release did not name the companies that were turned down.",
+   "Before the shooting starts, each vendor had to complete laser safety certifications and connect its system to the military's command-and-control network during November, according to the release. Teams then face a week of safety reviews, communications checks and range readiness testing at Dugway before the live engagements against representative unmanned aerial targets.",
+   "## How it works",
+   "A high-energy laser defeats a drone by holding a concentrated beam on a single point until the target's structure, sensors or electronics fail. Army Recognition, describing the Pentagon's broader directed-energy program, noted that a laser needs dwell time on one aim point, while a high-power microwave weapon spreads energy across a wider sector and can disrupt the electronics of several drones at once. The Pentagon said the Dugway tests will assess tracking and defeat both above and below the horizon, meaning targets seen against the open sky and targets flying low against terrain.",
+   "The weapons draw electrical power rather than ammunition. That is the central selling point: once a system is fielded, each shot costs far less than a missile. Emil Michael, the under secretary for research and engineering, said in the release that the goal is to deliver a defense with a low cost per shot to the joint force.",
+   "## Who is behind it",
+   "JIATF 401 is led by Army Brig. Gen. Matthew Ross. It runs a separate counter-drone directed-energy pilot program required by the 2026 National Defense Authorization Act, Air & Space Forces Magazine reported. In October the task force picked four systems for that pilot: AeroVironment's palletized high-energy laser built around the 30-kilowatt LOCUST X3, the Epirus Leonidas high-power microwave, Kord's FIREFLY laser, which scales from 5 to 30 kilowatts and uses AI-assisted detection and tracking, and Boeing's Compact Laser Weapon in 2- and 5-kilowatt versions.",
+   "Those pilot systems are being run for a year by service members at five installations: Grand Forks Air Force Base in North Dakota, Whiteman Air Force Base in Missouri, Fort Huachuca in Arizona, Fort Bliss in Texas and Naval Base Kitsap in Washington, according to Air & Space Forces Magazine. U.S. Northern Command and the Federal Aviation Administration are also involved.",
+   "## The numbers",
+   "The Army awarded AeroVironment a production contract in September valued at close to $500 million for its LOCUST X3-based laser, and the company expects to deliver dozens of the systems, DefenseScoop reported. In July 2025 the Army gave Epirus a $43.5 million contract for two Generation II high-power microwave systems, according to Air & Space Forces Magazine. Boeing says its 5-kilowatt laser brought down Group 3 drones weighing up to 1,320 pounds in a 2024 exercise. The yearlong pilot runs 365 days and tracks mission-capable rates, maintenance, power use, cooling and the full cost of operating each system, Army Recognition reported.",
+   "## What the critics and rivals say",
+   "Directed energy still has limits. Army Recognition noted that weather, range and the way a target is built can all reduce a laser's effect, which is why bases still need missiles and guns as a backup. Cooling, electrical demand and repair time remain open questions. Airspace safety is another concern: Air & Space Forces Magazine recalled that a counter-drone laser firing near the southern border earlier this year led the FAA to close airspace around El Paso. A later Pentagon and FAA safety assessment concluded the technology does not pose undue risk to passenger aircraft. Officials have also declined to give full funding figures for some of the systems.",
+   "## Why it matters",
+   "Small drones are cheap, plentiful and hard to stop with conventional weapons. Firing a missile that costs far more than the drone it destroys is not sustainable against large numbers of them. If lasers prove reliable in the field, military bases could be protected by systems that run on electricity and cost little per engagement. The bases in the pilot are also close to civilian communities, so how the systems are operated safely around ordinary air traffic will shape whether the technology spreads.",
+   "## What comes next",
+   "The live-fire engagements at Dugway are set to begin by mid-December, according to DefenseScoop. Ross said systems that perform well can immediately result in a purchase order, and that the aim is to start building production lines to put them in the field. Results from the shoot-off and from the yearlong base trials will help decide which of these systems the military orders and how widely they are deployed."
+  ],
+  "sources": [
+   {
+    "outlet": "DefenseScoop",
+    "title": "Pentagon IDs companies and systems that will participate in high-energy laser 'shoot-off' with eye toward quick purchase orders",
+    "date": "2026-11-16",
+    "url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off/"
+   },
+   {
+    "outlet": "DroneXL",
+    "title": "Pentagon Picks Seven Laser Teams for Counter-Drone Shoot-Off",
+    "date": "2026-11-16",
+    "url": "https://dronexl.co/2026/11/16/pentagon-seven-laser-teams-dugway-counter-drone-shoot-off/"
+   },
+   {
+    "outlet": "Air & Space Forces Magazine",
+    "title": "Counter-Drone Task Force Taps Directed Energy Systems for December Shoot-Off",
+    "date": "2026-10-08",
+    "url": "https://www.airandspaceforces.com/counter-drone-task-force-directed-energy-systems-shoot-off/"
+   },
+   {
+    "outlet": "Army Recognition",
+    "title": "U.S. Begins Yearlong Directed Energy Counter-Drone Trials Across Five Military Bases",
+    "date": "2026-09-10",
+    "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-begins-yearlong-directed-energy-counter-drone-trials-across-five-military-bases"
+   }
+  ]
+ },
+ {
+  "slug": "nat-werwulf-robert-eggers-christmas-day-release-2026-12-10",
+  "topic": "culture",
+  "date": "2026-12-10",
+  "until": "2026-12-14",
+  "minutes": 1,
+  "title": "Robert Eggers' Werwulf opens in theaters on Christmas Day",
+  "dek": "Aaron Taylor-Johnson plays a 13th-century farmer turned beast in the Nosferatu director's Middle English horror film from Focus Features.",
+  "body": [
+   "Robert Eggers returns to theaters on Christmas Day with Werwulf, a medieval horror film from Focus Features that opens across the United States on Dec. 25, according to ComicBasics and /Film.",
+   "## The film",
+   "Aaron Taylor-Johnson plays a 13th-century farmer who turns into a beast and turns on the people around him, /Film reported. The dialogue is spoken entirely in Middle English. The cast also includes Lily-Rose Depp, Willem Dafoe, Ralph Ineson and Kate Dickie, which reunites several members of the ensemble from Eggers' Nosferatu. ComicBasics also lists Bodhi Rae Breathnach in the cast. The film is set in the fog-covered countryside of medieval Britain, where a creature terrorizes the villagers.",
+   "Eggers wrote the script with the Icelandic writer Sjón, his co-writer on The Northman. ComicBasics reported that Eggers has described the screenplay as the darkest of his career and has called Depp the heart of the film.",
+   "## The team",
+   "Eggers is working again with his regular collaborators: cinematographer Jarin Blaschke, editor Louise Ford and production designer Craig Lathrop, according to ComicBasics. Blaschke shot all four of Eggers' previous features.",
+   "## What the new footage shows",
+   "Focus Features released a featurette of just under two minutes in late November. It opens in a gray, mist-heavy forest on a large, bloodied figure with matted hair, and it keeps the creature's face hidden. According to ComicBasics, Eggers has said the transformation shown early in the film is not its main set piece, which comes later. Focus has described the film as the director's most visceral work, and early reports have pointed to heavy gore and body horror.",
+   "## Why it matters",
+   "Nosferatu, released on Christmas Day 2024, became Eggers' highest-grossing film, /Film noted, and Focus is using the same holiday date for Werwulf. The studio also won the bidding for the director's next project, an adaptation of Romeo and Juliet, according to The Hollywood Reporter as cited by /Film. Werwulf opens in theaters on Dec. 25."
+  ],
+  "sources": [
+   {
+    "outlet": "ComicBasics",
+    "title": "Robert Eggers Unleashes a Terrifying New 'Werwulf' Featurette Ahead of Its Christmas Release",
+    "date": "2026-11-23",
+    "url": "https://www.comicbasics.com/robert-eggers-unleashes-a-terrifying-new-werwulf-featurette-ahead-of-its-christmas-release/"
+   },
+   {
+    "outlet": "/Film",
+    "title": "Werwulf Trailer: Robert Eggers' New Horror Movie Looks Like The Perfect Nosferatu Companion",
+    "date": "2026-09-26",
+    "url": "https://www.slashfilm.com/2269809/robert-eggers-werwulf-new-trailer/"
+   }
+  ]
+ }
+]
