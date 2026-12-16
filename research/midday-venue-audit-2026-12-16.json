@@ -8,16 +8,19 @@
   "category_searches": 68,
   "coverage_limitations": "One discovery query per category and venue; not all keyword variants or individual social accounts. Direct primary retrieval does not establish full date-level validation. Recurring schedules applied only to advertised days of the immediate week; holiday/special changes still require rechecking. No paid scraping.",
   "counts": {
-    "primary_retrieved": 87,
+    "primary_retrieved": 96,
     "blocked": 1,
-    "pending": 12,
-    "venues_with_extracted_events": 67,
-    "new_events": 121,
+    "pending": 3,
+    "venues_with_extracted_events": 68,
+    "new_events": 136,
     "updated_existing": 2,
     "duplicate_candidates_merged": 2,
     "confirmed_cancellations": 0,
     "skipped": [],
-    "corrected_showtime": "Metropolitan Opera Dec 18 at 7:30 PM verified against official performance page"
+    "corrected_showtime": "Metropolitan Opera Dec 18 at 7:30 PM verified against official performance page",
+    "concurrent_removals_preserved": 0,
+    "source_linked_news_briefs": 1,
+    "full_articles": 0
   },
   "venues": [
     {
@@ -44,7 +47,8 @@
           "url": "https://roaminnyc.com/live-music/venues/madison-square-garden/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Metropolitan Opera House",
@@ -67,7 +71,8 @@
           "url": "https://www.axs.com/venues/131135/metropolitan-opera-house-new-york-tickets"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Stern Auditorium / Perelman Stage, Carnegie Hall",
@@ -85,7 +90,8 @@
           "url": "https://www.axs.com/us/venues/124682/stern-auditorium-perelman-stage-at-carnegie-hall-new-york-tickets"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Barclays Center",
@@ -111,7 +117,8 @@
           "url": "https://www.barclayscenter.com/event-calendar"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "UBS Arena",
@@ -137,7 +144,8 @@
           "url": "https://ubsarena.com/?trk=public_post-text"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Acoustik Garden Lounge",
@@ -163,15 +171,18 @@
           "url": "https://acoustikgardenlounge.com/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "ALPHAVILLE",
       "locality": "Bushwick",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.alphavillebk.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -187,7 +198,17 @@
           "url": "https://indiedatebook.com/new-york/venue/alphaville"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "ALPHAVILLE Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/alphaville/"
+        },
+        {
+          "title": "ALPHAVILLE Events: Upcoming Parties and Tickets | YaY NYC",
+          "url": "https://yaynyc.com/parties/venue/alphaville"
+        }
+      ]
     },
     {
       "venue": "Nublu",
@@ -213,15 +234,18 @@
           "url": "https://roaminnyc.com/live-music/venues/nublu/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Desert 5 Spot NY",
       "locality": "Williamsburg",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.desertfivespot.com/ny"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -237,7 +261,17 @@
           "url": "https://yaynyc.com/parties/venue/desert-5-spot-ny"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Desert 5 Spot NY Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/desert-5-spot-ny/"
+        },
+        {
+          "title": "Desert 5 Spot NY Events: Upcoming Parties and Tickets",
+          "url": "https://yaynyc.com/parties/venue/desert-5-spot-ny"
+        }
+      ]
     },
     {
       "venue": "pinkFROG cafe",
@@ -263,7 +297,8 @@
           "url": "https://roaminnyc.com/live-music/venues/pinkfrog-cafe/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Zinc Bar",
@@ -289,7 +324,8 @@
           "url": "https://allcalendars.nyc/c/zinc-bar"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Pangea",
@@ -315,7 +351,8 @@
           "url": "https://www.pangeanyc.com/events-2/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Blue Note Jazz Club",
@@ -341,7 +378,8 @@
           "url": "https://nycdayline.com/events/venues/blue-note-jazz-club"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Mercury Lounge",
@@ -368,15 +406,18 @@
           "url": "https://roaminnyc.com/live-music/venues/maps-mercury-lounge/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Smoke Jazz & Supper Club",
       "locality": "Upper West Side",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://smokejazz.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -392,7 +433,17 @@
           "url": "https://allcalendars.nyc/v/smoke-jazz-club"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Smoke Jazz & Supper Club Schedule & Upcoming Events | Performatist New York",
+          "url": "https://www.performatist.com/newyork/venues/smoke/schedule"
+        },
+        {
+          "title": "Smoke Jazz & Supper Club NYC: Upcoming Shows & Calendar | In The Know",
+          "url": "https://intheknow.city/nyc/venues/smoke-jazz-and-supper-club"
+        }
+      ]
     },
     {
       "venue": "Sleepwalk",
@@ -416,15 +467,27 @@
           "url": "https://foobos.net/newyork/venue/sleepwalk"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "Sleepwalk Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/sleepwalk/"
+        },
+        {
+          "title": "Sleepwalk, Brooklyn: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/sleepwalk"
+        }
+      ]
     },
     {
       "venue": "Cassette",
       "locality": "Ridgewood",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.sundownbar.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -440,16 +503,28 @@
           "url": "https://new.foobos.net/newyork/venue/cassette"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Cassette Tickets & Upcoming Events — Storefront B | Terrawav",
+          "url": "https://terrawav.com/venue/cassette/"
+        },
+        {
+          "title": "Cassette Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/cassette/"
+        }
+      ]
     },
     {
       "venue": "Birdland Theater",
       "locality": "Theater District",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
-      "primary_event_candidates": 0,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.birdlandjazz.com/"
+      ],
+      "primary_event_candidates": 7,
       "discovery_leads": [
         {
           "title": "Birdland Theater — jazz shows & calendar — JazzNow",
@@ -464,15 +539,27 @@
           "url": "https://singledigit.nyc/venues/birdland-jazz-club"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Dated or explicitly recurring events retrieved from venue, organizer, or authorized ticket seller.",
+      "followup_discovery_leads": [
+        {
+          "title": "Birdland Theater — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/birdland-theater/"
+        },
+        {
+          "title": "Birdland Jazz Club & Theater shows | SingleDigit",
+          "url": "https://singledigit.nyc/venues/birdland-jazz-club"
+        }
+      ]
     },
     {
       "venue": "Pianos: Showroom",
       "locality": "Lower East Side",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://pianosnyc.com/shows"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -488,7 +575,17 @@
           "url": "https://palaner.com/venues/10287-pianos-showroom-new-york-city"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Pianos: Showroom - Lower East Side, New York | Burn Your TV",
+          "url": "https://burnyourtv.com/nyc/v/pianos-showroom"
+        },
+        {
+          "title": "Pianos: Showroom Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/pianos-showroom/"
+        }
+      ]
     },
     {
       "venue": "Purgatory",
@@ -512,7 +609,17 @@
           "url": "https://new.foobos.net/newyork/venue/purgatory"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "Purgatory Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/purgatory/"
+        },
+        {
+          "title": "Purgatory Events: Upcoming Parties and Tickets | YaY NYC",
+          "url": "https://yaynyc.com/parties/venue/purgatory"
+        }
+      ]
     },
     {
       "venue": "Brooklyn Music Kitchen",
@@ -540,7 +647,8 @@
           "url": "https://brooklynmusickitchen.com/events/month/2026-12/"
         }
       ],
-      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "54 Below",
@@ -566,15 +674,18 @@
           "url": "https://54below.org/calendar/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Sultan Room",
       "locality": "Ridgewood",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thesultanroom.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -590,7 +701,17 @@
           "url": "https://ra.co/clubs/170479"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "The Sultan Room Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/the-sultan-room/"
+        },
+        {
+          "title": "The Sultan Room schedule: 26 upcoming shows, New York",
+          "url": "https://dosidequests.com/us/ny/new-york/places/sultan-room"
+        }
+      ]
     },
     {
       "venue": "Bowery Ballroom",
@@ -616,15 +737,18 @@
           "url": "https://www.axs.com/venues/125935/the-bowery-ballroom-new-york-tickets"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "C'mon Everybody",
       "locality": "Brooklyn",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.cmoneverybody.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -640,7 +764,17 @@
           "url": "https://www.orionsmap.com/venues/ny/brooklyn/cmon-everybody"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Upcoming Events at C'mon Everybody",
+          "url": "https://www.meetdaisy.co/calendars/c-mon-everybody"
+        },
+        {
+          "title": "C'mon Everybody Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/c-mon-everybody/"
+        }
+      ]
     },
     {
       "venue": "The Jazz Gallery",
@@ -666,7 +800,8 @@
           "url": "https://jazzgallery.org/contact"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Pianos: The Mezzanine",
@@ -692,7 +827,8 @@
           "url": "https://6am.nyc/venue/3000000433/pianos-the-mezzanine"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Le Poisson Rouge",
@@ -718,7 +854,8 @@
           "url": "https://www.axs.com/venues/101926/le-poisson-rouge-new-york-tickets/staticDetails"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Moondog HiFi",
@@ -744,7 +881,8 @@
           "url": "https://ra.co/clubs/250960"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "LIC Bar",
@@ -770,7 +908,8 @@
           "url": "https://www.licbar.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Bronx Music Hall",
@@ -796,7 +935,8 @@
           "url": "https://www.orionsmap.com/venues/ny/bronx/bronx-music-hall"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Littlefield",
@@ -822,7 +962,8 @@
           "url": "https://littlefieldnyc.com/all-shows/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "H0l0",
@@ -844,7 +985,8 @@
           "url": "https://roaminnyc.com/live-music/venues/h0l0/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Marquee New York",
@@ -870,7 +1012,8 @@
           "url": "https://www.axs.com/venues/130734/marquee-new-york-new-york-tickets"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "LISTEN",
@@ -894,7 +1037,17 @@
           "url": "https://roaminnyc.com/es/musica-en-vivo/salas/listen/"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "No verified primary calendar retrieval; follow-up needed.",
+      "followup_discovery_leads": [
+        {
+          "title": "LISTEN: eventos, conciertos y boletos | Roam New York",
+          "url": "https://roaminnyc.com/es/musica-en-vivo/salas/listen/"
+        },
+        {
+          "title": "LISTEN: programação de shows e ingressos | Roam New York",
+          "url": "https://roaminnyc.com/pt/musica-ao-vivo/salas/listen/"
+        }
+      ]
     },
     {
       "venue": "Somewhere Nowhere NYC",
@@ -920,7 +1073,8 @@
           "url": "https://linktr.ee/swnwnyc"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Red Eye NY",
@@ -946,7 +1100,8 @@
           "url": "https://doorsat.nyc/event/5af92af7c25323738767/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Deluxx Fluxx",
@@ -972,7 +1127,8 @@
           "url": "https://happeninnyc.com/venues/deluxx-fluxx"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Nebula",
@@ -998,7 +1154,8 @@
           "url": "https://www.axs.com/venues/132206/nebula-new-york-tickets"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "SEA WOLF BUSHWICK",
@@ -1024,7 +1181,8 @@
           "url": "https://www.eventbrite.com/d/ny--new-york--bushwick/events/"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "TV Eye",
@@ -1050,15 +1208,18 @@
           "url": "https://www.clubber.agency/en/venues/tv-eye/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ornithology Jazz Club",
       "locality": "Bushwick",
       "roster_source": "https://roaminnyc.com/live-music/",
       "discovery_search_completed": true,
-      "status": "pending",
-      "primary_pages": [],
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://ornithologyjazzclub.com/"
+      ],
       "primary_event_candidates": 0,
       "discovery_leads": [
         {
@@ -1074,7 +1235,17 @@
           "url": "https://events.musicofourdesire.com/venue/ornithology-jazz-club/events/upcoming"
         }
       ],
-      "notes": "No verified primary calendar retrieval; follow-up needed."
+      "notes": "Primary venue, promoter, or authorized ticket page retrieved on follow-up; full schedule/date verification not necessarily established.",
+      "followup_discovery_leads": [
+        {
+          "title": "Ornithology Jazz Club — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/ornithology-jazz-club/"
+        },
+        {
+          "title": "Ornithology — Jazz in NYC",
+          "url": "https://jazzin.nyc/venue/ornithology"
+        }
+      ]
     },
     {
       "venue": "Elsewhere",
@@ -1100,7 +1271,8 @@
           "url": "https://orionsmap.com/venues/ny/brooklyn/elsewhere"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Captain’s Bar & Grille",
@@ -1126,7 +1298,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Acaptain-s-bar-grille-202612162000-trivia-at-captain-s-bar-grille&t=trivia-at-captain-s-bar-grille"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Clara’s Gramercy",
@@ -1152,7 +1325,8 @@
           "url": "https://www.findtrivia.us/ny/manhattan/claras-gramercy"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Clinton Hall — 36th Street",
@@ -1179,7 +1353,8 @@
           "url": "https://suumer.com/places/venue-0914bfee3bea730212cc"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Cousin Larry’s",
@@ -1206,7 +1381,8 @@
           "url": "https://yaynyc.com/trivia/wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ding-a-ling",
@@ -1232,7 +1408,8 @@
           "url": "https://triviascout.com/bar/ding-a-ling"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Double",
@@ -1259,7 +1436,8 @@
           "url": "https://www.doublebk.com/events-calendar"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Downtown Social",
@@ -1286,7 +1464,8 @@
           "url": "https://www.downtownsocialnyc.com/entertainment/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Drop Off Service",
@@ -1312,7 +1491,8 @@
           "url": "https://suumer.com/nights/venue-5faa0dd8363c80fd508b/trivia-wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Eastpoint Bar",
@@ -1339,7 +1519,8 @@
           "url": "https://suumer.com/places/venue-0578c8fae8ac34aa0583"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ernie O’Malleys",
@@ -1366,7 +1547,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18651201&t=the-conversation"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "FancyFree",
@@ -1393,7 +1575,8 @@
           "url": "https://nyctrivialeague.com/listings/fancyfree/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Finback Brewery LIC",
@@ -1419,7 +1602,8 @@
           "url": "https://suumer.com/nights/venue-48677642d6f84d797d06/trivia-wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Focal Point Beer Co.",
@@ -1446,7 +1630,8 @@
           "url": "https://www.joinue.com/regulars/f759d06d-fd7d-4c96-bbd4-01fb68126d82"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Gaf East",
@@ -1472,7 +1657,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-gaf-east-202612162030-trivia-at-the-gaf-east&t=trivia-at-the-gaf-east"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Gin Mill",
@@ -1499,7 +1685,8 @@
           "url": "https://bj.org/venue/the-gin-mill/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Judy Z’s Sports Tavern & Kitchen",
@@ -1525,7 +1712,8 @@
           "url": "https://www.findtrivia.us/ny/manhattan/judy-zs-sports-tavern-kitchen"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Keg & Lantern Brewing",
@@ -1551,7 +1739,8 @@
           "url": "https://suumer.com/nights/venue-08531cb46855ea751118/trivia-wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Laurels Cafe & Bar",
@@ -1577,7 +1766,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=nps%3A264950A1-03F1-BBFD-1EC3FA6F6DDAE2A7&t=ranger-led-program"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Lavender Lake",
@@ -1604,7 +1794,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=artwrld%3A104378&t=paul-mccarthy-holiday-window"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Lion’s Head Tavern",
@@ -1630,7 +1821,8 @@
           "url": "https://yaynyc.com/trivia/wednesday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Nook",
@@ -1657,7 +1849,8 @@
           "url": "https://woohootown.com/new-york/venue/nook/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Northern Bell",
@@ -1683,7 +1876,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18651201&t=the-conversation"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Other Half Brewing Co. — Domino Park",
@@ -1709,7 +1903,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18223608&t=wicked"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Perfect Pint — East",
@@ -1736,7 +1931,8 @@
           "url": "https://theperfectpintnyc.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Phil Hughes Bar",
@@ -1763,7 +1959,8 @@
           "url": "https://nyctrivialeague.com/listings/phil-hughes-bar/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Small Change",
@@ -1789,7 +1986,8 @@
           "url": "https://8bit.nyc/?day=2026-12-09&event=venues%3Asmall-change-202612091900-trivia-at-small-change&t=trivia-at-small-change"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Sundays Well",
@@ -1816,7 +2014,8 @@
           "url": "https://www.sundayswellnyc.com/reservations/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Sunswick 35/35",
@@ -1842,7 +2041,8 @@
           "url": "https://8bit.nyc/?day=2026-12-09&event=venues%3Asunswick-35-35-202612092000-trivia-at-sunswick-35-35&t=trivia-at-sunswick-35-35"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Talea Beer Co. — Cobble Hill",
@@ -1869,7 +2069,8 @@
           "url": "https://www.taleabeer.com/pages/general-info"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Vale Public House",
@@ -1896,7 +2097,8 @@
           "url": "https://hamiltonheights.biz/events/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Washington Commons",
@@ -1922,7 +2124,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-vale-public-house-202612162000-trivia-at-the-vale-public-house&t=trivia-at-the-vale-public-house"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Westbury",
@@ -1949,7 +2152,8 @@
           "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-westbury-202612161930-trivia-at-the-westbury&t=trivia-at-the-westbury"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Wheelhouse",
@@ -1976,7 +2180,8 @@
           "url": "https://www.wheelhousebushwick.com/events"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Mom’s Astoria",
@@ -2003,7 +2208,8 @@
           "url": "https://nyctrivialeague.com/listings-2/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "American Whiskey",
@@ -2030,7 +2236,8 @@
           "url": "https://www.americanwhiskeynyc.com/midtown"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Bier & Cheese Collective",
@@ -2056,7 +2263,8 @@
           "url": "https://astoria-live.kit.com/posts/this-week-in-astoria-december-14th-20th"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Broadway Tavern",
@@ -2083,7 +2291,8 @@
           "url": "https://nyctrivialeague.com/listings/the-broadway-tavern/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Brooklyn Brewery",
@@ -2110,7 +2319,8 @@
           "url": "https://triviascout.com/bar/the-brooklyn-brewery-brooklyn"
         }
       ],
-      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Ella’s Cafe",
@@ -2136,7 +2346,8 @@
           "url": "https://karaokeandtrivia.com/venue/ellas-cafe-manhattan"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Emmy Squared Pizza — Midtown West",
@@ -2162,7 +2373,8 @@
           "url": "https://www.findtrivia.us/ny/manhattan/emmy-squared-pizza-midtown-west"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Farm.One",
@@ -2189,7 +2401,8 @@
           "url": "https://farm.one/farm-one-events/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Finback Brewery — Brooklyn",
@@ -2215,7 +2428,8 @@
           "url": "https://yaynyc.com/trivia/thursday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Five Lamps NYC",
@@ -2242,7 +2456,8 @@
           "url": "https://nyctrivialeague.com/listing-category/manhattan/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Hairy Lemon",
@@ -2269,7 +2484,8 @@
           "url": "https://www.hairylemonnyc.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Huntress LIC",
@@ -2296,7 +2512,8 @@
           "url": "https://nyctrivialeague.com/listings/the-huntress-lic/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Lily’s",
@@ -2323,7 +2540,8 @@
           "url": "https://8bit.nyc/?day=2026-12-15&event=venues%3Alily-s-202612151900-mixtape-bingo-at-lily-s&t=mixtape-bingo-at-lily-s"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Other Half Brewing Co. — Gowanus",
@@ -2349,7 +2567,8 @@
           "url": "https://nyctrivialeague.com/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Overlook",
@@ -2375,7 +2594,8 @@
           "url": "https://www.goodseats.com/venues/overlook-bar/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Phoenix Bar NYC",
@@ -2402,7 +2622,8 @@
           "url": "https://nyctrivialeague.com/listings/phoenix-bar/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Rockaway Brewing Co.",
@@ -2428,7 +2649,8 @@
           "url": "https://suumer.com/places/venue-53830ae9fb85c4b4b25e"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Rose’s R&R Bar",
@@ -2455,7 +2677,8 @@
           "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/2026/notice-sla-20261028.pdf#page=4"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Rossi’s Lounge",
@@ -2482,7 +2705,8 @@
           "url": "https://www.findtrivia.us/ny/brooklyn/rossis-lounge"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Sadie’s Ward",
@@ -2509,7 +2733,8 @@
           "url": "https://www.findtrivia.us/ny/manhattan/sadies-ward"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "The Skillman",
@@ -2536,7 +2761,8 @@
           "url": "https://www.joinue.com/regulars/88d18eef-47d7-4b8e-a486-b62151646ce0"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Stretch Pizza — Domino Park",
@@ -2563,7 +2789,8 @@
           "url": "https://nyctrivialeague.com/listings/stretch-pizza-williamsburg/"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Tortoise & Hare",
@@ -2589,7 +2816,8 @@
           "url": "https://suumer.com/nights/venue-55bea3ea20c11696311e/trivia-thursday"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     },
     {
       "venue": "Blondie’s Sports",
@@ -2615,7 +2843,13 @@
           "url": "https://karaokeandtrivia.com/venue/blondies-sports-manhattan"
         }
       ],
-      "notes": "One or more dated or recurring schedule listings extracted."
+      "notes": "One or more dated or recurring schedule listings extracted.",
+      "followup_discovery_leads": []
     }
-  ]
+  ],
+  "discovery_followup": "Second/third pass on pending sources; primary page retrieval counted separately from complete schedule validation. Venue source audit is per candidate, not unique website or number of full official calendars. When an event is confirmed on an organizer page rather than venue page, that organizer URL is identified.",
+  "major_ticket_watch": {
+    "new": 1,
+    "updated": 0
+  }
 }
