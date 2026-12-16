@@ -13,15 +13,11 @@
     "pending": 12,
     "venues_with_extracted_events": 67,
     "new_events": 121,
-    "updated_existing": 1,
+    "updated_existing": 2,
     "duplicate_candidates_merged": 2,
     "confirmed_cancellations": 0,
-    "skipped": [
-      [
-        "Samson et Dalila (Saint-Saëns)",
-        "existing time conflicts; preserve previous pending official showtime confirmation"
-      ]
-    ]
+    "skipped": [],
+    "corrected_showtime": "Metropolitan Opera Dec 18 at 7:30 PM verified against official performance page"
   },
   "venues": [
     {
