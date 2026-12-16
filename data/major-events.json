@@ -92,6 +92,32 @@
       "timezone": "America/New_York"
     },
     {
+      "event_end": null,
+      "id": "earth-wind-fire27",
+      "event_name": "Earth, Wind & Fire",
+      "event_type": "Concert",
+      "venue": "Beacon Theatre",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-06-25T20:00:00",
+      "performance_dates": [
+        "2027-06-25",
+        "2027-06-26"
+      ],
+      "official_event_url": "https://msg.com/events-tickets/earth-wind-fire-beacon-theatre-june-2027/3B00658BF3F77C8A",
+      "primary_ticket_url": "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90?landing=c",
+      "ticket_status": "Scheduled sale",
+      "general_on_sale_start": "2026-12-18T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://msg.com/events-tickets/earth-wind-fire-beacon-theatre-june-2027/3B00658BF3F77C8A",
+        "https://www.ticketmaster.com/earth-wind-fire-new-york-new-york-06-26-2027/event/3B00658BF3FD7C90?landing=c"
+      ],
+      "notes": "Two performances; venue's Friday page lists public sale December 18 at 10 AM. Saturday ticket page confirms 8 PM.",
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    },
+    {
       "id": "bonjovi27",
       "event_name": "Bon Jovi",
       "event_type": "Concert",
