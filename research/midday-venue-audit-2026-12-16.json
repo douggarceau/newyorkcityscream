@@ -1,0 +1,2625 @@
+{
+  "edition": "nyc",
+  "run_date": "2026-12-16",
+  "run_type": "one_time_midday",
+  "rules_version": "2026-12-16.7",
+  "roster_candidates": 100,
+  "discovery_searches": 100,
+  "category_searches": 68,
+  "coverage_limitations": "One discovery query per category and venue; not all keyword variants or individual social accounts. Direct primary retrieval does not establish full date-level validation. Recurring schedules applied only to advertised days of the immediate week; holiday/special changes still require rechecking. No paid scraping.",
+  "counts": {
+    "primary_retrieved": 87,
+    "blocked": 1,
+    "pending": 12,
+    "venues_with_extracted_events": 67,
+    "new_events": 121,
+    "updated_existing": 1,
+    "duplicate_candidates_merged": 2,
+    "confirmed_cancellations": 0,
+    "skipped": [
+      [
+        "Samson et Dalila (Saint-Saëns)",
+        "existing time conflicts; preserve previous pending official showtime confirmation"
+      ]
+    ]
+  },
+  "venues": [
+    {
+      "venue": "Madison Square Garden",
+      "locality": "Midtown",
+      "roster_source": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.msg.com/madison-square-garden"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Madison Square Garden | Official Site | New York City",
+          "url": "https://www.msg.com/madison-square-garden"
+        },
+        {
+          "title": "Madison Square Garden | Official Site | New York City",
+          "url": "https://www.msg.com/madison-square-garden?events=true"
+        },
+        {
+          "title": "Madison Square Garden Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/madison-square-garden/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Metropolitan Opera House",
+      "locality": "Upper West Side – Lincoln Center",
+      "roster_source": "https://www.tickpick.com/buy-metropolitan-opera-samson-et-dalila-tickets-metropolitan-opera-at-lincoln-center-12-18-26-7pm/7748921/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.ticketmaster.com/the-metropolitan-opera-tickets-new-york/venue/1247?tt_scene=anchor_view",
+        "https://v16live.metopera.org/globalassets/season/2026-27-season/maria-stuarda/programs/121626-maria-stuarda.pdf"
+      ],
+      "primary_event_candidates": 4,
+      "discovery_leads": [
+        {
+          "title": "The Metropolitan Opera - New York, NY | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/the-metropolitan-opera-tickets-new-york/venue/1247?tt_scene=anchor_view"
+        },
+        {
+          "title": "Metropolitan Opera House - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/131135/metropolitan-opera-house-new-york-tickets"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Stern Auditorium / Perelman Stage, Carnegie Hall",
+      "locality": "Midtown",
+      "roster_source": "https://osny.org/messiah/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.axs.com/us/venues/124682/stern-auditorium-perelman-stage-at-carnegie-hall-new-york-tickets"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Stern Auditorium / Perelman Stage at Carnegie Hall - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/us/venues/124682/stern-auditorium-perelman-stage-at-carnegie-hall-new-york-tickets"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Barclays Center",
+      "locality": "Brooklyn",
+      "roster_source": "https://www.ticketmaster.com/katt-williams-tickets/artist/909242",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.barclayscenter.com/events-tickets/event-calendar"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Event Calendar | Barclays Center",
+          "url": "https://www.barclayscenter.com/events-tickets/event-calendar"
+        },
+        {
+          "title": "Event Calendar | Barclays Center",
+          "url": "https://www.barclayscenter.com/events/event-calendar"
+        },
+        {
+          "title": "Event Calendar | Barclays Center",
+          "url": "https://www.barclayscenter.com/event-calendar"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "UBS Arena",
+      "locality": "Belmont Park, Elmont",
+      "roster_source": "https://www.ticketmaster.com/katt-williams-tickets/artist/909242",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://ubsarena.com/?trk=public_post-text"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "UBS Arena - Belmont Park, NY | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/ubs-arena-tickets-belmont-park/venue/393369?language=en-us&tt_scene=anchor_view"
+        },
+        {
+          "title": "UBS Arena - Belmont Park, NY | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/ubs-arena-tickets-elmont/venue/393369?tt_scene=anchor_view"
+        },
+        {
+          "title": "UBS Arena - Home",
+          "url": "https://ubsarena.com/?trk=public_post-text"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Acoustik Garden Lounge",
+      "locality": "Brooklyn",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://acoustikgardenlounge.com/events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Events in Brooklyn - Acoustik Garden Lounge",
+          "url": "https://acoustikgardenlounge.com/events"
+        },
+        {
+          "title": "Acoustik Garden Lounge Events: Upcoming Parties and Tickets",
+          "url": "https://yaynyc.com/parties/venue/acoustik-garden-lounge"
+        },
+        {
+          "title": "HOME",
+          "url": "https://acoustikgardenlounge.com/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "ALPHAVILLE",
+      "locality": "Bushwick",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "ALPHAVILLE Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/alphaville/"
+        },
+        {
+          "title": "ALPHAVILLE Events: Upcoming Parties and Tickets | YaY NYC",
+          "url": "https://yaynyc.com/parties/venue/alphaville"
+        },
+        {
+          "title": "Alphaville Venue Calendar & Indie Shows | Indie DateBook",
+          "url": "https://indiedatebook.com/new-york/venue/alphaville"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Nublu",
+      "locality": "Alphabet City",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nublu.net/program151"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "NUBLU 151 PROGRAM | Nublu",
+          "url": "https://nublu.net/program151"
+        },
+        {
+          "title": "Nublu Upcoming Events · Shotgun",
+          "url": "https://r.shotgun.live/en/venues/nublu"
+        },
+        {
+          "title": "Nublu Schedule 2026: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/nublu/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Desert 5 Spot NY",
+      "locality": "Williamsburg",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Desert 5 Spot NY Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/desert-5-spot-ny/"
+        },
+        {
+          "title": "Desert 5 Spot NY, live music in New York, NY | BandSlate",
+          "url": "https://www.bandslate.com/venue/desert-5-spot-ny-new-york"
+        },
+        {
+          "title": "Desert 5 Spot NY Events: Upcoming Parties and Tickets",
+          "url": "https://yaynyc.com/parties/venue/desert-5-spot-ny"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "pinkFROG cafe",
+      "locality": "Williamsburg",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://pinkfrogcafe.com/?page_id=135"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "CURRENT EVENTS - pinkFROG cafe",
+          "url": "https://pinkfrogcafe.com/?page_id=135"
+        },
+        {
+          "title": "pinkFROG cafe, Upcoming Events in New York on DoNYC",
+          "url": "https://donyc.com/venues/pinkfrog-cafe"
+        },
+        {
+          "title": "pinkFROG cafe Schedule 2026: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/pinkfrog-cafe/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Zinc Bar",
+      "locality": "Greenwich Village",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.zincbar.com/calendar/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Calendar - Zinc Bar",
+          "url": "https://www.zincbar.com/calendar/"
+        },
+        {
+          "title": "Zinc Bar — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/zinc-bar/"
+        },
+        {
+          "title": "Zinc Bar — allcalendars.nyc",
+          "url": "https://allcalendars.nyc/c/zinc-bar"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Pangea",
+      "locality": "East Village",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.pangeanyc.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pangea Restaurant and Bar :: Italian Restaurant and Bar Located in the East Village of NYC",
+          "url": "https://www.pangeanyc.com/"
+        },
+        {
+          "title": "Pangea — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/pangea/"
+        },
+        {
+          "title": "Pangea Restaurant and Bar :: Take Out Menu",
+          "url": "https://www.pangeanyc.com/events-2/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Blue Note Jazz Club",
+      "locality": "Greenwich Village",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.bluenotejazz.com/nyc/shows/?calendar_view=&month=12&yr=2026"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Shows | Blue Note New York",
+          "url": "https://www.bluenotejazz.com/nyc/shows/?calendar_view=&month=12&yr=2026"
+        },
+        {
+          "title": "Blue Note — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/blue-note/"
+        },
+        {
+          "title": "Blue Note Jazz Club Upcoming Events & Shows | NYC Dayline | NYC Dayline",
+          "url": "https://nycdayline.com/events/venues/blue-note-jazz-club"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Mercury Lounge",
+      "locality": "Lower East Side",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://mercury-lounge.com/",
+        "https://www.ticketmaster.com/Mercury-Lounge-tickets-New-York/venue/1101?brand=mercurylounge&tt_scene=anchor_view"
+      ],
+      "primary_event_candidates": 9,
+      "discovery_leads": [
+        {
+          "title": "Mercury Lounge Tickets",
+          "url": "https://mercury-lounge.com/"
+        },
+        {
+          "title": "Mercury Lounge listings and show tickets",
+          "url": "https://mercury-lounge.com/schedule/"
+        },
+        {
+          "title": "Mercury Lounge Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/maps-mercury-lounge/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Smoke Jazz & Supper Club",
+      "locality": "Upper West Side",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Smoke Jazz & Supper Club NYC: Upcoming Shows & Calendar | In The Know",
+          "url": "https://intheknow.city/nyc/venues/smoke-jazz-and-supper-club"
+        },
+        {
+          "title": "Smoke Jazz & Supper Club Schedule & Upcoming Events | Performatist New York",
+          "url": "https://www.performatist.com/newyork/venues/smoke/schedule"
+        },
+        {
+          "title": "Smoke Jazz & Supper Club — allcalendars.nyc",
+          "url": "https://allcalendars.nyc/v/smoke-jazz-club"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Sleepwalk",
+      "locality": "Brooklyn",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Sleepwalk Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/sleepwalk/"
+        },
+        {
+          "title": "Sleepwalk, Brooklyn: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/sleepwalk"
+        },
+        {
+          "title": "Sleepwalk, Brooklyn: upcoming shows | foobos",
+          "url": "https://foobos.net/newyork/venue/sleepwalk"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Cassette",
+      "locality": "Ridgewood",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Cassette Tickets & Upcoming Events — Storefront B | Terrawav",
+          "url": "https://terrawav.com/venue/cassette/"
+        },
+        {
+          "title": "Cassette Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/cassette/"
+        },
+        {
+          "title": "Cassette, Queens: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/cassette"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Birdland Theater",
+      "locality": "Theater District",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Birdland Theater — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/birdland-theater/"
+        },
+        {
+          "title": "Birdland Theater Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/birdland-theater/"
+        },
+        {
+          "title": "Birdland Jazz Club & Theater shows | SingleDigit",
+          "url": "https://singledigit.nyc/venues/birdland-jazz-club"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Pianos: Showroom",
+      "locality": "Lower East Side",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pianos: Showroom Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/pianos-showroom/"
+        },
+        {
+          "title": "Pianos: Showroom - Lower East Side, New York | Burn Your TV",
+          "url": "https://burnyourtv.com/nyc/v/pianos-showroom"
+        },
+        {
+          "title": "Pianos: Showroom, New York City: upcoming events and what's on | Palaner",
+          "url": "https://palaner.com/venues/10287-pianos-showroom-new-york-city"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Purgatory",
+      "locality": "Bushwick",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Purgatory, New York City: upcoming gigs | Songpot Live",
+          "url": "https://songpot.app/venue/0cfa2087-32f1-4033-a00a-a5979594d0cb"
+        },
+        {
+          "title": "Purgatory Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/purgatory/"
+        },
+        {
+          "title": "Purgatory, Brooklyn: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/purgatory"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Brooklyn Music Kitchen",
+      "locality": "Clinton Hill",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "blocked",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "blocked_attempt": {
+        "url": "https://brooklynmusickitchen.com/calendar/",
+        "reason": "Internal Error ()\n<Cite ref={\"turn104417643view0\"} /> [wordlim: 200] Source: open({\"ref_id\":\"turn345230786search0\",\"lineno\":null}); \nURL https://brooklynmusickitchen.com/calendar/ is not accessible via this tool."
+      },
+      "discovery_leads": [
+        {
+          "title": "calendar - Brooklyn Music Kitchen",
+          "url": "https://brooklynmusickitchen.com/calendar/"
+        },
+        {
+          "title": "Brooklyn Music Kitchen Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/brooklyn-music-kitchen/"
+        },
+        {
+          "title": "Events for December 2026 – Brooklyn Music Kitchen",
+          "url": "https://brooklynmusickitchen.com/events/month/2026-12/"
+        }
+      ],
+      "notes": "Official candidate page could not be retrieved; secondary hits not treated as confirmation."
+    },
+    {
+      "venue": "54 Below",
+      "locality": "Midtown West",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://54below.org/events/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "Events - 54 Below",
+          "url": "https://54below.org/events/"
+        },
+        {
+          "title": "54 Below",
+          "url": "https://54below.org/"
+        },
+        {
+          "title": "Calendar - 54 Below",
+          "url": "https://54below.org/calendar/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Sultan Room",
+      "locality": "Ridgewood",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Sultan Room Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/the-sultan-room/"
+        },
+        {
+          "title": "The Sultan Room schedule: 26 upcoming shows, New York",
+          "url": "https://dosidequests.com/us/ny/new-york/places/sultan-room"
+        },
+        {
+          "title": "The Sultan Room, New York City · Upcoming Events & Tickets",
+          "url": "https://ra.co/clubs/170479"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Bowery Ballroom",
+      "locality": "Lower East Side",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.axs.com/venues/125935/the-bowery-ballroom-new-york-tickets"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Bowery Ballroom Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/maps-bowery-ballroom/"
+        },
+        {
+          "title": "Bowery Ballroom - New York, NY | Tickets, 2026-2027 Event Schedule, Seating Chart",
+          "url": "https://www.ticketmaster.com/bowery-ballroom-tickets-new-york/venue/1100?language=en-us&tt_scene=anchor_view"
+        },
+        {
+          "title": "The Bowery Ballroom - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/125935/the-bowery-ballroom-new-york-tickets"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "C'mon Everybody",
+      "locality": "Brooklyn",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "C'mon Everybody Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/c-mon-everybody/"
+        },
+        {
+          "title": "C'mon Everybody Upcoming Events - New York City | Mood",
+          "url": "https://events.musicofourdesire.com/venue/cmon-everybody/events/upcoming"
+        },
+        {
+          "title": "C'mon Everybody — Brooklyn, New York | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ny/brooklyn/cmon-everybody"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "The Jazz Gallery",
+      "locality": "NoMad",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://jazzgallery.org/contact"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "The Jazz Gallery Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/the-jazz-gallery/"
+        },
+        {
+          "title": "The Jazz Gallery — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/jazz-gallery/"
+        },
+        {
+          "title": "Contact — The Jazz Gallery",
+          "url": "https://jazzgallery.org/contact"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Pianos: The Mezzanine",
+      "locality": "Lower East Side",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://pianosnyc.com/shows"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Pianos: The Mezzanine Events: Upcoming Parties and Tickets",
+          "url": "https://yaynyc.com/parties/venue/pianos-the-mezzanine"
+        },
+        {
+          "title": "SHOWS - Pianos NYC",
+          "url": "https://pianosnyc.com/shows"
+        },
+        {
+          "title": "Pianos: The Mezzanine — upcoming shows | 6am.nyc",
+          "url": "https://6am.nyc/venue/3000000433/pianos-the-mezzanine"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Le Poisson Rouge",
+      "locality": "Greenwich Village",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.axs.com/venues/101926/le-poisson-rouge-new-york-tickets"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Le Poisson Rouge - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/101926/le-poisson-rouge-new-york-tickets"
+        },
+        {
+          "title": "Le Poisson Rouge, New York: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/le-poisson-rouge"
+        },
+        {
+          "title": "Le Poisson Rouge - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/101926/le-poisson-rouge-new-york-tickets/staticDetails"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Moondog HiFi",
+      "locality": "Brooklyn",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.moondoghifi.com/events"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events | Moondoghifi.com",
+          "url": "https://www.moondoghifi.com/events"
+        },
+        {
+          "title": "Moondog HiFi — Brooklyn, New York | Orion's Map",
+          "url": "https://orionsmap.com/venues/ny/brooklyn/moondog-hifi"
+        },
+        {
+          "title": "Moondog Hifi, New York City · Upcoming Events & Tickets",
+          "url": "https://ra.co/clubs/250960"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "LIC Bar",
+      "locality": "Long Island City",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.licbar.com/upcoming-events"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Events | Long Island City Venue | LIC Bar | New York",
+          "url": "https://www.licbar.com/upcoming-events"
+        },
+        {
+          "title": "Upcoming Events | Long Island City Venue | LIC Bar | New York",
+          "url": "https://www.licbar.com/upcoming-events/live-music-262"
+        },
+        {
+          "title": "Long Island City Venue | LIC Bar | New York",
+          "url": "https://www.licbar.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Bronx Music Hall",
+      "locality": "Melrose, Bronx",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://bronxmusichall.org/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "BMH Homepage - Bronx Music Hall",
+          "url": "https://bronxmusichall.org/"
+        },
+        {
+          "title": "December events at the Bronx Music Hall -",
+          "url": "https://www.bronxmama.com/2026/12/02/december-events-at-the-bronx-music/"
+        },
+        {
+          "title": "Bronx Music Hall — Bronx, New York | Orion's Map",
+          "url": "https://www.orionsmap.com/venues/ny/bronx/bronx-music-hall"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Littlefield",
+      "locality": "Gowanus",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://littlefieldnyc.com/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Home - Littlefield",
+          "url": "https://littlefieldnyc.com/"
+        },
+        {
+          "title": "Littlefield Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/littlefield/"
+        },
+        {
+          "title": "All Shows - Littlefield",
+          "url": "https://littlefieldnyc.com/all-shows/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "H0l0",
+      "locality": "Ridgewood",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://h0l0.nyc/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "H0L0 → NEW YORK",
+          "url": "https://h0l0.nyc/"
+        },
+        {
+          "title": "H0l0 Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/h0l0/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Marquee New York",
+      "locality": "Chelsea District",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://taogroup.com/venues/marquee-new-york/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Official Website of Marquee Nightclub New York",
+          "url": "https://taogroup.com/venues/marquee-new-york/"
+        },
+        {
+          "title": "Upcoming Events Calendar | Marquee New York",
+          "url": "https://taogroup.com/venues/marquee-new-york/events/?id=189142"
+        },
+        {
+          "title": "Marquee New York - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/130734/marquee-new-york-new-york-tickets"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "LISTEN",
+      "locality": "Ridgewood",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "LISTEN Events: Upcoming Parties and Tickets | YaY NYC",
+          "url": "https://yaynyc.com/parties/venue/listen"
+        },
+        {
+          "title": "LISTEN (New York City, New York) — Upcoming Shows | TURE.LIVE",
+          "url": "https://ture.live/v/listen-new-york-city-new-york"
+        },
+        {
+          "title": "LISTEN: eventos, conciertos y boletos | Roam New York",
+          "url": "https://roaminnyc.com/es/musica-en-vivo/salas/listen/"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Somewhere Nowhere NYC",
+      "locality": "Chelsea District",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.somewherenowherenyc.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Lounge, Rooftop & Pool | Somewhere Nowhere NYC",
+          "url": "https://www.somewherenowherenyc.com/"
+        },
+        {
+          "title": "Somewhere Nowhere NYC Schedule 2026-27: Upcoming Events and Gigs",
+          "url": "https://roaminnyc.com/live-music/venues/somewhere-nowhere-nyc/"
+        },
+        {
+          "title": "Somewhere Nowhere NYC | Linktree",
+          "url": "https://linktr.ee/swnwnyc"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Red Eye NY",
+      "locality": "Hell's Kitchen",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://redeyeny.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Home - RED EYE NY",
+          "url": "https://redeyeny.com/"
+        },
+        {
+          "title": "Red Eye NY, Hell's Kitchen: upcoming events · DOORS AT",
+          "url": "https://doorsat.nyc/event/3dbda03743e6754dd2d9/"
+        },
+        {
+          "title": "Red Eye NY, Hell's Kitchen: upcoming events · DOORS AT",
+          "url": "https://doorsat.nyc/event/5af92af7c25323738767/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Deluxx Fluxx",
+      "locality": "East Village",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.deluxxfluxx.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Nightclub & Dance Club in NYC & Detroit - Deluxx Fluxx",
+          "url": "https://www.deluxxfluxx.com/"
+        },
+        {
+          "title": "Deluxx Fluxx, Upcoming Events in New York on DoNYC",
+          "url": "https://donyc.com/venues/deluxx-fluxx"
+        },
+        {
+          "title": "Deluxx Fluxx Events and Shows (Dec 2026) | Happenin' NYC",
+          "url": "https://happeninnyc.com/venues/deluxx-fluxx"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Nebula",
+      "locality": "Manhattan Community Board 5",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.nebulanewyork.com/events"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Nebula Schedule 2026-27: Upcoming Events and Gigs, New York",
+          "url": "https://roaminnyc.com/live-music/venues/nebula/"
+        },
+        {
+          "title": "EVENTS | NEBULA NY",
+          "url": "https://www.nebulanewyork.com/events"
+        },
+        {
+          "title": "Nebula - New York - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/132206/nebula-new-york-tickets"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "SEA WOLF BUSHWICK",
+      "locality": "Bushwick",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.seawolfbk.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Sea Wolf | Seafood Restaurant & Bar in Bushwick, Brooklyn",
+          "url": "https://www.seawolfbk.com/"
+        },
+        {
+          "title": "Reggaeton Parties in Bushwick, Brooklyn | Monstera",
+          "url": "https://www.monsteranightlife.com/events"
+        },
+        {
+          "title": "Bushwick, Brooklyn Events, Calendar & Tickets | Eventbrite",
+          "url": "https://www.eventbrite.com/d/ny--new-york--bushwick/events/"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "TV Eye",
+      "locality": "Ridgewood",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://tveyenyc.com/"
+      ],
+      "primary_event_candidates": 5,
+      "discovery_leads": [
+        {
+          "title": "TV Eye – Performance & Event Venue. Funhaus, bar, venue, discotheque, gallery, & eatery on Ridgewood/Bushwick border!",
+          "url": "https://tveyenyc.com/"
+        },
+        {
+          "title": "TV Eye - Ridgewood - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/131904/tv-eye-ridgewood-tickets"
+        },
+        {
+          "title": "TV EYE, New York: events, tickets and line-ups | Clubber",
+          "url": "https://www.clubber.agency/en/venues/tv-eye/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Ornithology Jazz Club",
+      "locality": "Bushwick",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "pending",
+      "primary_pages": [],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Ornithology Jazz Club — jazz shows & calendar — JazzNow",
+          "url": "https://jazznow.org/venues/ornithology-jazz-club/"
+        },
+        {
+          "title": "Ornithology — Jazz in NYC",
+          "url": "https://jazzin.nyc/venue/ornithology"
+        },
+        {
+          "title": "Ornithology Jazz Club Upcoming Events - New York City | Mood",
+          "url": "https://events.musicofourdesire.com/venue/ornithology-jazz-club/events/upcoming"
+        }
+      ],
+      "notes": "No verified primary calendar retrieval; follow-up needed."
+    },
+    {
+      "venue": "Elsewhere",
+      "locality": "Brooklyn",
+      "roster_source": "https://roaminnyc.com/live-music/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.axs.com/venues/133772/elsewhere-zone-one-brooklyn-tickets"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Elsewhere, Brooklyn: upcoming shows | foobos",
+          "url": "https://new.foobos.net/newyork/venue/elsewhere"
+        },
+        {
+          "title": "Elsewhere - Zone One - Brooklyn - Events and Tickets - AXS US",
+          "url": "https://www.axs.com/venues/133772/elsewhere-zone-one-brooklyn-tickets"
+        },
+        {
+          "title": "Elsewhere — Brooklyn, New York | Orion's Map",
+          "url": "https://orionsmap.com/venues/ny/brooklyn/elsewhere"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Captain’s Bar & Grille",
+      "locality": "Midtown",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia Tonight | NYC Trivia List",
+          "url": "https://www.nyctrivialist.com/tonight"
+        },
+        {
+          "title": "Manhattan Trivia Nights: 108 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/manhattan"
+        },
+        {
+          "title": "Trivia at Captain’s Bar & Grille | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Acaptain-s-bar-grille-202612162000-trivia-at-captain-s-bar-grille&t=trivia-at-captain-s-bar-grille"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Clara’s Gramercy",
+      "locality": "Gramercy",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia Tonight | NYC Trivia List",
+          "url": "https://www.nyctrivialist.com/tonight"
+        },
+        {
+          "title": "Clara’s Gramercy events calendar: 1 upcoming date, New York, NY · Suumer",
+          "url": "https://suumer.com/places/venue-b7073a77bcf20dbeecc9"
+        },
+        {
+          "title": "Trivia at Clara’s Gramercy, New York (Manhattan), NY: Wednesdays 7:30pm",
+          "url": "https://www.findtrivia.us/ny/manhattan/claras-gramercy"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Clinton Hall — 36th Street",
+      "locality": "Midtown",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://clintonhallny.com/36th-street/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Clinton Hall 36th Street - Clinton Hall NY",
+          "url": "https://clintonhallny.com/36th-street/"
+        },
+        {
+          "title": "NYC Trivia League at Clinton Hall - 36th Street, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/ed237a7b-ec6d-40bb-8d2e-9935ef10d4f4"
+        },
+        {
+          "title": "Clinton Hall 36th Street events calendar: 2 upcoming dates, New York, NY · Suumer",
+          "url": "https://suumer.com/places/venue-0914bfee3bea730212cc"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Cousin Larry’s",
+      "locality": "Sunnyside",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/cousin-larrys/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Trivia Events at Cousin Larry’s | TriviaScout",
+          "url": "https://triviascout.com/bar/cousin-larrys"
+        },
+        {
+          "title": "Cousin Larry's - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/cousin-larrys/"
+        },
+        {
+          "title": "Wednesday Trivia in NYC: 68 Bars With a Trivia Night (2026)",
+          "url": "https://yaynyc.com/trivia/wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Ding-a-ling",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Ding-a-ling, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/82450250-b9b4-447b-b7a7-1ce923b3efec"
+        },
+        {
+          "title": "RUMOR at Ding-A-Ling, New York City",
+          "url": "https://ra.co/events/2601774"
+        },
+        {
+          "title": "Upcoming Trivia Events at Ding-a-ling | TriviaScout",
+          "url": "https://triviascout.com/bar/ding-a-ling"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Double",
+      "locality": "Bushwick",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.doublebk.com/events-calendar",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Doublé: community gatherings in New York | MATO",
+          "url": "https://ma.to/venue/double.nyc"
+        },
+        {
+          "title": "Doublé Brooklyn - Bar & Restaurant | Mood",
+          "url": "https://events.musicofourdesire.com/venue/double"
+        },
+        {
+          "title": "events calendar — Doublé",
+          "url": "https://www.doublebk.com/events-calendar"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Downtown Social",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.downtownsocialnyc.com/entertainment/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Downtown Social, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/7547dc9d-ba93-47cc-9a85-d25e68ad40a0"
+        },
+        {
+          "title": "Upcoming Trivia Events at Downtown Social | TriviaScout",
+          "url": "https://triviascout.com/bar/downtown-social-2"
+        },
+        {
+          "title": "Entertainment | Downtown Social in New York, NY",
+          "url": "https://www.downtownsocialnyc.com/entertainment/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Drop Off Service",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Drop Off Service, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/089f1c50-5374-47e8-96d3-934ad6f65025"
+        },
+        {
+          "title": "Drop Off Service events calendar: 1 every week, New York, NY · Suumer",
+          "url": "https://suumer.com/places/venue-5faa0dd8363c80fd508b"
+        },
+        {
+          "title": "Trivia Night at Drop Off Service, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-5faa0dd8363c80fd508b/trivia-wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Eastpoint Bar",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://eastpointnyc.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Eastpoint | East Village Sports Bar",
+          "url": "https://eastpointnyc.com/"
+        },
+        {
+          "title": "Eastpoint Bar events calendar: 1 every week, Manhattan, NY · Suumer",
+          "url": "https://suumer.com/places/venue-94dcaef625c09c3ec346"
+        },
+        {
+          "title": "Eastpoint Bar events calendar: 3 upcoming dates, New York, NY · Suumer",
+          "url": "https://suumer.com/places/venue-0578c8fae8ac34aa0583"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Ernie O’Malleys",
+      "locality": "Kips Bay",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/ernie-omalleys/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Ernie O'Malleys - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/ernie-omalleys/"
+        },
+        {
+          "title": "Ernie O’Malleys: Trivia Nights, Manhattan NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/ernie-omalleys-manhattan"
+        },
+        {
+          "title": "The Conversation | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18651201&t=the-conversation"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "FancyFree",
+      "locality": "Ft. Greene",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/fancyfree/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "FancyFree, Upcoming Events in Brooklyn on DoNYC",
+          "url": "https://donyc.com/venues/fancyfree"
+        },
+        {
+          "title": "FancyFree events calendar: 1 every week, Brooklyn, NY · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-77ef73b7ae1c4dba6ca0"
+        },
+        {
+          "title": "FancyFree - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/fancyfree/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Finback Brewery LIC",
+      "locality": "Long Island City",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Finback Brewery - LIC, Long Island City · Joinue",
+          "url": "https://www.joinue.com/regulars/906246e8-9816-4dfc-bee0-a5400bcdf6f5"
+        },
+        {
+          "title": "Finback Brewery LIC events calendar: 1 every week, Queens, NY · Suumer",
+          "url": "https://suumer.com/places/venue-48677642d6f84d797d06"
+        },
+        {
+          "title": "Trivia Night at Finback Brewery LIC, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-48677642d6f84d797d06/trivia-wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Focal Point Beer Co.",
+      "locality": "Long Island City",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.focalpoint.beer/events",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events",
+          "url": "https://www.focalpoint.beer/events"
+        },
+        {
+          "title": "Focal Point Beer Co",
+          "url": "https://www.focalpoint.beer/"
+        },
+        {
+          "title": "NYC Trivia League at Focal Point Beer Co., Long Island City · Joinue",
+          "url": "https://www.joinue.com/regulars/f759d06d-fd7d-4c96-bbd4-01fb68126d82"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Gaf East",
+      "locality": "Upper East Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at The Gaf East, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/5be30a3d-a559-416a-864c-7ecf6097ac29"
+        },
+        {
+          "title": "Upcoming Trivia Events at The Gaf East | TriviaScout",
+          "url": "https://triviascout.com/bar/gaf-east-new-york"
+        },
+        {
+          "title": "Trivia at The Gaf East | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-gaf-east-202612162030-trivia-at-the-gaf-east&t=trivia-at-the-gaf-east"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Gin Mill",
+      "locality": "Upper West side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.theginmillnyc.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Gin Mill | Classic American Bar and Grille in Upper West Side, NYC",
+          "url": "https://www.theginmillnyc.com/"
+        },
+        {
+          "title": "The Gin Mill - B'nai Jeshurun",
+          "url": "https://bj.org/location/the-gin-mill/"
+        },
+        {
+          "title": "The Gin Mill - B'nai Jeshurun",
+          "url": "https://bj.org/venue/the-gin-mill/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Judy Z’s Sports Tavern & Kitchen",
+      "locality": "West Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Judy Z’s Sports Tavern & Kitchen events calendar: 1 every week, New York, NY · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-8a6914a266733ff7f5a1"
+        },
+        {
+          "title": "Trivia Night at Judy Z’s Sports Tavern & Kitchen, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/firstparty-owner-venue-8a6914a266733ff7f5a1/trivia-wednesday"
+        },
+        {
+          "title": "Trivia at Judy Z’s Sports Tavern & Kitchen, New York (Manhattan), NY: Wednesdays 8pm",
+          "url": "https://www.findtrivia.us/ny/manhattan/judy-zs-sports-tavern-kitchen"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Keg & Lantern Brewing",
+      "locality": "Red Hook",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Keg & Lantern Brewing Co. Red Hook, Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/7fb166dc-da30-4d6a-b58b-68455f71951c"
+        },
+        {
+          "title": "Keg & Lantern Brewing Co. Red Hook events calendar: 2 every week, Brooklyn, NY · Suumer",
+          "url": "https://suumer.com/places/venue-08531cb46855ea751118"
+        },
+        {
+          "title": "Trivia Night at Keg & Lantern Brewing Co. Red Hook, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-08531cb46855ea751118/trivia-wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Laurels Cafe & Bar",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Laurels Cafe & Bar: Trivia Nights, Manhattan NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/the-laurels-cafe-and-bar-manhattan"
+        },
+        {
+          "title": "Paper Tiger | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Abam-202612161845-paper-tiger&t=paper-tiger"
+        },
+        {
+          "title": "Ranger-led Program | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=nps%3A264950A1-03F1-BBFD-1EC3FA6F6DDAE2A7&t=ranger-led-program"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Lavender Lake",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/lavender-lake/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia Tonight | NYC Trivia List",
+          "url": "https://www.nyctrivialist.com/tonight"
+        },
+        {
+          "title": "Lavender Lake - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/lavender-lake/"
+        },
+        {
+          "title": "Paul McCarthy: Holiday Window | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=artwrld%3A104378&t=paul-mccarthy-holiday-window"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Lion’s Head Tavern",
+      "locality": "Upper West Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia at Lion’s Head Tavern | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Alion-s-head-tavern-202612161930-trivia-at-lion-s-head-tavern&t=trivia-at-lion-s-head-tavern"
+        },
+        {
+          "title": "Upcoming Trivia Events at Lion’s Head Tavern | TriviaScout",
+          "url": "https://triviascout.com/bar/lions-head-tavern"
+        },
+        {
+          "title": "Wednesday Trivia in NYC: 68 Bars With a Trivia Night (2026)",
+          "url": "https://yaynyc.com/trivia/wednesday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Nook",
+      "locality": "Bushwick",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.nookbk.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Nook",
+          "url": "https://www.eventbrite.com/o/nook-34738528343"
+        },
+        {
+          "title": "Nook",
+          "url": "https://www.nookbk.com/"
+        },
+        {
+          "title": "Nook events and tickets | Woohoo Town",
+          "url": "https://woohootown.com/new-york/venue/nook/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Northern Bell",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia & Music Bingo at Northern Bell, Brooklyn, NY: Tuesdays & Wednesdays",
+          "url": "https://www.findtrivia.us/ny/brooklyn/northern-bell"
+        },
+        {
+          "title": "Trivia Night at Northern Bell, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-11d858547f200be49291/trivia-wednesday"
+        },
+        {
+          "title": "The Conversation | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18651201&t=the-conversation"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Other Half Brewing Co. — Domino Park",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "America 250th Celebration - America, Know Thyself! | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=patchbay%3Anew-york-2026-12-16-carnegie-hall&t=america-250th-celebration-america-know-t"
+        },
+        {
+          "title": "La Gradiva | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Aifc-center-202612161830-la-gradiva&t=la-gradiva"
+        },
+        {
+          "title": "Wicked | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18223608&t=wicked"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Perfect Pint — East",
+      "locality": "Midtown East",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://theperfectpintnyc.com/east-midtown-nyc/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Perfect Pint Midtown East | Best Irish Bar in NYC",
+          "url": "https://theperfectpintnyc.com/east-midtown-nyc/"
+        },
+        {
+          "title": "Private Events Midtown East | The Perfect Pint",
+          "url": "https://theperfectpintnyc.com/midtown-east-event-space/"
+        },
+        {
+          "title": "The Perfect Pint Public House - The Best NYC Irish Bar",
+          "url": "https://theperfectpintnyc.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Phil Hughes Bar",
+      "locality": "Upper East Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/phil-hughes-bar/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Phil Hughes Bar, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/18de6087-45dc-4b0e-847a-84676bf29ea7"
+        },
+        {
+          "title": "Trivia Night at Phil Hughes Bar, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-380d1b4353aa59ea01ef/trivia-wednesday"
+        },
+        {
+          "title": "Phil Hughes Bar - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/phil-hughes-bar/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Small Change",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "America 250th Celebration - America, Know Thyself! | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=patchbay%3Anew-york-2026-12-16-carnegie-hall&t=america-250th-celebration-america-know-t"
+        },
+        {
+          "title": "Wicked | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=seatgeek%3A18223608&t=wicked"
+        },
+        {
+          "title": "Trivia at Small Change | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-09&event=venues%3Asmall-change-202612091900-trivia-at-small-change&t=trivia-at-small-change"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Sundays Well",
+      "locality": "Kip’s Bay",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.sundayswellnyc.com/location/sundays-well/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Hours & Location | Sundays Well in New York, NY",
+          "url": "https://www.sundayswellnyc.com/location/sundays-well/"
+        },
+        {
+          "title": "NYC Trivia League at Sundays Well, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/24273862-d624-4bb2-bd4a-456a1723542a"
+        },
+        {
+          "title": "Reservations | Sundays Well in New York, NY",
+          "url": "https://www.sundayswellnyc.com/reservations/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Sunswick 35/35",
+      "locality": "Astoria",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Astoria Community Calendar",
+          "url": "https://calendar.astoria.app/"
+        },
+        {
+          "title": "Sunswick 35/35: Trivia Nights, Queens NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/sunswick-35-35-queens"
+        },
+        {
+          "title": "Trivia at Sunswick 35/35 | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-09&event=venues%3Asunswick-35-35-202612092000-trivia-at-sunswick-35-35&t=trivia-at-sunswick-35-35"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Talea Beer Co. — Cobble Hill",
+      "locality": "Cobble Hill",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.taleabeer.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Talea Beer Co. - Cobble Hill, Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/5c8a6d67-432f-4e7e-bfe5-904a1d1d5219"
+        },
+        {
+          "title": "TALEA Beer Online Shop – TALEA Beer Co.",
+          "url": "https://www.taleabeer.com/"
+        },
+        {
+          "title": "Frequently Asked Questions – TALEA Beer Co.",
+          "url": "https://www.taleabeer.com/pages/general-info"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Vale Public House",
+      "locality": "Hamilton Heights",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://thevalepubnyc.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Must-Try Pub in Hamilton Heights | The Vale Public House",
+          "url": "https://thevalepubnyc.com/"
+        },
+        {
+          "title": "The Vale Public House - events",
+          "url": "https://thevalepubnyc.com/new-york-hamilton-heights-the-vale-public-house-events"
+        },
+        {
+          "title": "Events - Hamilton Heights Business Alliance",
+          "url": "https://hamiltonheights.biz/events/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Washington Commons",
+      "locality": "Prospect Heights",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Washington Commons, Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/1883cbca-8aff-4eaf-9746-a2881131adec"
+        },
+        {
+          "title": "Trivia Night at Washington Commons, every Wednesday · Suumer",
+          "url": "https://suumer.com/nights/venue-e94e2992cbd76768c7ca/trivia-wednesday"
+        },
+        {
+          "title": "Trivia at The Vale Public House | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-vale-public-house-202612162000-trivia-at-the-vale-public-house&t=trivia-at-the-vale-public-house"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Westbury",
+      "locality": "Midtown",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.thewestburynyc.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "THE WESTBURY - Irish Pubs NYC Midtown Manhattan Sports Bars NYC - The Westbury Bar",
+          "url": "https://www.thewestburynyc.com/"
+        },
+        {
+          "title": "The Westbury events calendar: 3 upcoming dates, New York, NY · Suumer",
+          "url": "https://suumer.com/places/venue-7bb7cb90b0a28dd8e9b1"
+        },
+        {
+          "title": "Trivia at The Westbury | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-16&event=venues%3Athe-westbury-202612161930-trivia-at-the-westbury&t=trivia-at-the-westbury"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Wheelhouse",
+      "locality": "Bushwick",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.wheelhousebushwick.com/events",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at The Wheelhouse, Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/59581444-b822-4057-99be-84a084f374e0"
+        },
+        {
+          "title": "The Wheelhouse events calendar: 1 every week, Brooklyn, NY · Suumer",
+          "url": "https://suumer.com/places/firstparty-owner-venue-8c5c93bac5a177cb6b7b"
+        },
+        {
+          "title": "Events — Wheelhouse",
+          "url": "https://www.wheelhousebushwick.com/events"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Mom’s Astoria",
+      "locality": "Astoria",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/moms-astoria/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Mom's Astoria Monthly Themed Wednesdays - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/moms-astoria/"
+        },
+        {
+          "title": "Mom’s Astoria Themed Trivia Nights - Third Avenue Ale House",
+          "url": "https://beer.social/brewery/third-avenue-ale-house/events/1928515"
+        },
+        {
+          "title": "Job Listings Platform - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings-2/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "American Whiskey",
+      "locality": "Midtown",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.americanwhiskeynyc.com/events-midtown",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events Midtown - American Whiskey Midtown - Bar & Grill in NY",
+          "url": "https://www.americanwhiskeynyc.com/events-midtown"
+        },
+        {
+          "title": "Home - American Whiskey Midtown - Bar & Grill in NY",
+          "url": "https://www.americanwhiskeynyc.com/"
+        },
+        {
+          "title": "midtown - American Whiskey Midtown - Bar & Grill in NY",
+          "url": "https://www.americanwhiskeynyc.com/midtown"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Bier & Cheese Collective",
+      "locality": "Astoria",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "The Bier and Cheese Collective - Destination Ditmars Merchants Association",
+          "url": "https://destinationditmars.org/listing/the-bier-and-cheese-collective/"
+        },
+        {
+          "title": "NYC Trivia League at The Bier & Cheese Collective, Astoria · Joinue",
+          "url": "https://www.joinue.com/regulars/c4dcd84e-693d-4c0b-8fb0-d7ae78eb4001"
+        },
+        {
+          "title": "✨ This week in Astoria: December 14th - 20th",
+          "url": "https://astoria-live.kit.com/posts/this-week-in-astoria-december-14th-20th"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Broadway Tavern",
+      "locality": "Hamilton Heights",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/the-broadway-tavern/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events - Hamilton Heights Business Alliance",
+          "url": "https://hamiltonheights.biz/events/"
+        },
+        {
+          "title": "NYC Trivia League at The Broadway Tavern, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/7156b2c0-1087-41c9-b546-a1406a50e4d2"
+        },
+        {
+          "title": "The Broadway Tavern - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/the-broadway-tavern/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Brooklyn Brewery",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.brooklynbrewery.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 0,
+      "discovery_leads": [
+        {
+          "title": "Brooklyn Brewery",
+          "url": "https://www.brooklynbrewery.com/"
+        },
+        {
+          "title": "Brooklyn Brewery Events: Upcoming Parties and Tickets",
+          "url": "https://yaynyc.com/parties/venue/brooklyn-brewery"
+        },
+        {
+          "title": "Upcoming Trivia Events at Brooklyn Brewery | TriviaScout",
+          "url": "https://triviascout.com/bar/the-brooklyn-brewery-brooklyn"
+        }
+      ],
+      "notes": "Primary page or organizer material retrieved; complete current schedule verification not established."
+    },
+    {
+      "venue": "Ella’s Cafe",
+      "locality": "Upper East Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Manhattan Trivia Nights: 108 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/manhattan"
+        },
+        {
+          "title": "Trivia at Ella’s Cafe, New York (Manhattan), NY: Thursdays 7pm",
+          "url": "https://www.findtrivia.us/ny/manhattan/ellas-cafe"
+        },
+        {
+          "title": "Ella’s Cafe: Trivia Nights, Manhattan NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/ellas-cafe-manhattan"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Emmy Squared Pizza — Midtown West",
+      "locality": "Midtown West",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Emmy Squared Pizza - Midtown West, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/fbc16ede-d320-4c84-9452-594a2ec862d4"
+        },
+        {
+          "title": "Upcoming Trivia Events at Emmy Squared Pizza — Midtown West | TriviaScout",
+          "url": "https://triviascout.com/bar/emmy-squared-pizza-midtown-west"
+        },
+        {
+          "title": "Trivia & Music Bingo at Emmy Squared Pizza — Midtown West, New York (Manhattan), NY: Wednesdays & Thursdays",
+          "url": "https://www.findtrivia.us/ny/manhattan/emmy-squared-pizza-midtown-west"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Farm.One",
+      "locality": "Prospect Heights",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://farm.one/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 3,
+      "discovery_leads": [
+        {
+          "title": "Farm.One",
+          "url": "https://farm.one/"
+        },
+        {
+          "title": "Events from December 17 – January 28, 2027 – Farm.One",
+          "url": "https://farm.one/events/"
+        },
+        {
+          "title": "Farm.One Events",
+          "url": "https://farm.one/farm-one-events/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Finback Brewery — Brooklyn",
+      "locality": "Gowanus",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Finback Brewery - Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/f75b5cf8-4724-49d1-a9f4-d50a4b16f5e8"
+        },
+        {
+          "title": "Brooklyn Trivia Nights: 98 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/brooklyn"
+        },
+        {
+          "title": "Thursday Trivia in NYC: 35 Bars With a Trivia Night (2026)",
+          "url": "https://yaynyc.com/trivia/thursday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Five Lamps NYC",
+      "locality": "Upper East Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/the-five-lamps/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia at The Five Lamps NYC, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-f9bc5c666129e1b7f27f/trivia-thursday"
+        },
+        {
+          "title": "The Five Lamps - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/the-five-lamps/"
+        },
+        {
+          "title": "Manhattan Trivia Night Archives - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listing-category/manhattan/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Hairy Lemon",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.hairylemonnyc.com/events",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "EVENTS & SPECIALS | hairy-lemon",
+          "url": "https://www.hairylemonnyc.com/events"
+        },
+        {
+          "title": "NYC Trivia League at The Hairy Lemon, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/0692cb22-187f-4184-8437-01e5707c2fb6"
+        },
+        {
+          "title": "Hairy Lemon NYC | Sports Bar | 28 Avenue B, New York, NY, United States",
+          "url": "https://www.hairylemonnyc.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Huntress LIC",
+      "locality": "Long Island City",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/the-huntress-lic/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at The Huntress LIC, Long Island City · Joinue",
+          "url": "https://www.joinue.com/regulars/5aceec6a-9245-488e-8757-2a67cb2a9150"
+        },
+        {
+          "title": "Trivia Night at The Huntress LIC, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-da01277abf9bd017926e/trivia-thursday"
+        },
+        {
+          "title": "The Huntress LIC - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/the-huntress-lic/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Lily’s",
+      "locality": "Astoria",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.lilysastoria.com/happenings",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Trivia & Music Bingo at Lily’s, Astoria (Manhattan), NY: Tuesdays & Thursdays",
+          "url": "https://www.findtrivia.us/ny/manhattan/lilys"
+        },
+        {
+          "title": "Weekly Events in Astoria — Lily's",
+          "url": "https://www.lilysastoria.com/happenings"
+        },
+        {
+          "title": "Mixtape Bingo at Lily’s | 8bit.NYC",
+          "url": "https://8bit.nyc/?day=2026-12-15&event=venues%3Alily-s-202612151900-mixtape-bingo-at-lily-s&t=mixtape-bingo-at-lily-s"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Other Half Brewing Co. — Gowanus",
+      "locality": "Carroll Gardens",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Other Half Brewing Co. — Gowanus: Trivia Nights, Brooklyn NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/other-half-brewing-co-gowanus-brooklyn"
+        },
+        {
+          "title": "Brooklyn Trivia Nights: 98 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/brooklyn"
+        },
+        {
+          "title": "Play NYC Trivia Events - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Overlook",
+      "locality": "Midtown East",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Overlook, New York · Joinue",
+          "url": "https://www.joinue.com/regulars/90cb19a3-2bdb-4391-a1e9-2ab2bd4fe54b"
+        },
+        {
+          "title": "What's on at Overlook (New York, NY) · Moves",
+          "url": "https://moves.social/place/9eyb/overlook-new-york-ny"
+        },
+        {
+          "title": "Overlook Bar Tickets and Events | Good Seats",
+          "url": "https://www.goodseats.com/venues/overlook-bar/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Phoenix Bar NYC",
+      "locality": "East Village",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://phoenixbarnyc.com/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Phoenix Bar NYC | East Village Queer Bar",
+          "url": "https://phoenixbarnyc.com/"
+        },
+        {
+          "title": "Reserve Phoenix Bar",
+          "url": "https://phoenixbarnyc.com/reserve/"
+        },
+        {
+          "title": "Phoenix Bar - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/phoenix-bar/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Rockaway Brewing Co.",
+      "locality": "Long Island City",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 2,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Rockaway Brewing Co. - LIC, Long Island City · Joinue",
+          "url": "https://www.joinue.com/regulars/e2ec74a3-30f9-43b1-85ea-ed260b1a26d9"
+        },
+        {
+          "title": "Upcoming Trivia Events at Rockaway Brewing Co. — LIC | TriviaScout",
+          "url": "https://triviascout.com/bar/rockaway-brewing-co-lic"
+        },
+        {
+          "title": "Rockaway Brewing Co. LIC events calendar: 2 every week, Queens, NY · Suumer",
+          "url": "https://suumer.com/places/venue-53830ae9fb85c4b4b25e"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Rose’s R&R Bar",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/roses-bar/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Rose's R&R Bar - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/roses-bar/"
+        },
+        {
+          "title": "Brooklyn Trivia Nights: 98 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/brooklyn"
+        },
+        {
+          "title": "6. Loove LLC, DBA Loove Annex, 238 North 12th Street, (New Application & Temporary Retail Permit, Wine, Beer & Cider, Recreation Facility/Exhibition Hall, Live Music: Jazz and Improvisational Music, Primary Operation as Cafe & Retail Space)",
+          "url": "https://www.nyc.gov/assets/brooklyncb1/downloads/pdf/2026/notice-sla-20261028.pdf#page=4"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Rossi’s Lounge",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/rossis/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Rossi's Lounge - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/rossis/"
+        },
+        {
+          "title": "Brooklyn Trivia Nights: 98 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/brooklyn"
+        },
+        {
+          "title": "Trivia at Rossi’s Lounge, Brooklyn, NY: Thursdays 8pm",
+          "url": "https://www.findtrivia.us/ny/brooklyn/rossis-lounge"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Sadie’s Ward",
+      "locality": "LES",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/listings/sadies-ward/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Upcoming Trivia Events at Sadie’s Ward | TriviaScout",
+          "url": "https://triviascout.com/bar/sadies-ward"
+        },
+        {
+          "title": "Sadie's Ward - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/sadies-ward/"
+        },
+        {
+          "title": "Trivia at Sadie’s Ward, New York (Manhattan), NY: Thursdays 7pm",
+          "url": "https://www.findtrivia.us/ny/manhattan/sadies-ward"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "The Skillman",
+      "locality": "Sunnyside",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://theskillman.nyc/events/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Events – The Skillman",
+          "url": "https://theskillman.nyc/events/"
+        },
+        {
+          "title": "The Skillman — Sunnyside, New York | Orion's Map",
+          "url": "https://orionsmap.com/venues/ny/sunnyside/the-skillman"
+        },
+        {
+          "title": "NYC Trivia League at The Skillman, Sunnyside · Joinue",
+          "url": "https://www.joinue.com/regulars/88d18eef-47d7-4b8e-a486-b62151646ce0"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Stretch Pizza — Domino Park",
+      "locality": "Williamsburg",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://www.stretchpizzanyc.com/events/",
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Stretch Pizza - Domino Park, Brooklyn · Joinue",
+          "url": "https://www.joinue.com/regulars/2aedf9ad-5d11-49aa-ad55-10744d060154"
+        },
+        {
+          "title": "Private Events | Stretch Pizza in New York, NY",
+          "url": "https://www.stretchpizzanyc.com/events/"
+        },
+        {
+          "title": "Stretch Pizza - Domino Park - NYC Trivia League",
+          "url": "https://nyctrivialeague.com/listings/stretch-pizza-williamsburg/"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Tortoise & Hare",
+      "locality": "The Bronx",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "NYC Trivia League at Tortoise & Hare, Bronx · Joinue",
+          "url": "https://www.joinue.com/regulars/b24acb15-0836-4019-a665-349792956e8c"
+        },
+        {
+          "title": "NYC Trivia Nights: 241 Bars by Day, Time and Neighborhood",
+          "url": "https://yaynyc.com/trivia"
+        },
+        {
+          "title": "Trivia Night at Tortoise & Hare, every Thursday · Suumer",
+          "url": "https://suumer.com/nights/venue-55bea3ea20c11696311e/trivia-thursday"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    },
+    {
+      "venue": "Blondie’s Sports",
+      "locality": "Upper West Side",
+      "roster_source": "https://nyctrivialeague.com/",
+      "discovery_search_completed": true,
+      "status": "primary_retrieved",
+      "primary_pages": [
+        "https://nyctrivialeague.com/"
+      ],
+      "primary_event_candidates": 1,
+      "discovery_leads": [
+        {
+          "title": "Manhattan Trivia Nights: 108 Bars by Day and Neighborhood",
+          "url": "https://yaynyc.com/trivia/manhattan"
+        },
+        {
+          "title": "Friday Trivia in NYC: 5 Bars With a Trivia Night (2026)",
+          "url": "https://yaynyc.com/trivia/friday"
+        },
+        {
+          "title": "Blondie’s Sports: Trivia Nights, Manhattan NY | Karaoke and Trivia",
+          "url": "https://karaokeandtrivia.com/venue/blondies-sports-manhattan"
+        }
+      ],
+      "notes": "One or more dated or recurring schedule listings extracted."
+    }
+  ]
+}
