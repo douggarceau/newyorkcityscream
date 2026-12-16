@@ -1,0 +1,328 @@
+{
+  "hub": "nyc",
+  "category_id": 1,
+  "as_of": "2026-12-16",
+  "description": "Initial source registry. Public professional evidence only; do not infer private information or handles. Existing imported links have not been independently reverified in this batch. New records have public source evidence of local professional activity. Unconfirmed social links remain pending. This is a research roster, not a published public directory or a claim of a newsworthy event.",
+  "counts": {
+    "existing_imported": 0,
+    "new_evidence_reviewed": 15,
+    "total": 15
+  },
+  "records": [
+    {
+      "public_professional_name": "Mark Marshall",
+      "actual_city_state": "Brooklyn, NY",
+      "official_urls": [
+        "https://www.marmarphoto.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.marmarphoto.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "live events and artist portraits"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "DeShaun A. Craddock",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.dac.photography/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.dac.photography/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "live music photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Ehud Lazin",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.ehudlazin.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.ehudlazin.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert photography and videography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Grace Kim",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.gracekimphoto.com/"
+      ],
+      "source_evidence_urls": [
+        "https://www.gracekimphoto.com/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "music photojournalism and events"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Leyda Luz",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.leydaluz.com/aboutme"
+      ],
+      "source_evidence_urls": [
+        "https://www.leydaluz.com/aboutme"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concerts, documentary and nightlife"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Edwina Hay",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://edwinahay.squarespace.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://edwinahay.squarespace.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "music, events and portraits"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Sachyn Mital",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.sachynmital.com/about/"
+      ],
+      "source_evidence_urls": [
+        "https://www.sachynmital.com/about/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "music journalism and concert photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Christian Wade",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://www.christianwade.me/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.christianwade.me/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Loren Wohl",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://lorenwohl.com/contact/"
+      ],
+      "source_evidence_urls": [
+        "https://lorenwohl.com/contact/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "portrait and live music photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Bryna Ross",
+      "actual_city_state": "Brooklyn, NY",
+      "official_urls": [
+        "https://www.brynarossphotography.com/"
+      ],
+      "source_evidence_urls": [
+        "https://www.brynarossphotography.com/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert and band portraits"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Greg Cristman (Greg C)",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://gregcphotography.com/about-greg-c-photography/"
+      ],
+      "source_evidence_urls": [
+        "https://gregcphotography.com/about-greg-c-photography/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert and event photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Mike Benigno",
+      "actual_city_state": "Queens, NY",
+      "official_urls": [
+        "https://www.mikebenigno.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.mikebenigno.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "music photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Michael Strickland",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://strickles.photos/about"
+      ],
+      "source_evidence_urls": [
+        "https://strickles.photos/about"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "live music and concert photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Joe Papeo",
+      "actual_city_state": "NYC area",
+      "official_urls": [
+        "https://www.irocktheshot.com/about/"
+      ],
+      "source_evidence_urls": [
+        "https://www.irocktheshot.com/about/"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "concert, event and portrait photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    },
+    {
+      "public_professional_name": "Zinnia Siegel",
+      "actual_city_state": "Brooklyn, NY",
+      "official_urls": [
+        "https://www.showgraphers.com/photographer/zinnia-siegel"
+      ],
+      "source_evidence_urls": [
+        "https://www.showgraphers.com/photographer/zinnia-siegel"
+      ],
+      "public_social_urls": [],
+      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "specialties": [
+        "underground and DIY concert photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-16"
+    }
+  ]
+}
