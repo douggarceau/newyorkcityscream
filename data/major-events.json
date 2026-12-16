@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "hub": "nyc",
+  "timezone": "America/New_York",
+  "last_verified": "2026-12-16",
+  "events": [
+    {
+      "id": "empire-tattoo27",
+      "event_name": "New York Empire State Tattoo Expo",
+      "event_type": "Convention",
+      "venue": "Westchester County Center",
+      "actual_city_state": "White Plains, NY",
+      "event_start": "2027-04-30",
+      "event_end": "2027-05-02",
+      "official_event_url": "https://www.empirestatetattooexpo.com/info/",
+      "primary_ticket_url": null,
+      "ticket_status": "On sale now — organizer says Eventbrite or at the door",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.empirestatetattooexpo.com/info/"
+      ],
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "leon27",
+      "event_name": "Leon Bridges",
+      "event_type": "Concert",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-05-01T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.msg.com/events-tickets/leon-bridges-el-michels-affair-mari-froes-madison-square-garden-may-2027/3B006546A82E4535",
+      "primary_ticket_url": null,
+      "ticket_status": "Official ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.msg.com/events-tickets/leon-bridges-el-michels-affair-mari-froes-madison-square-garden-may-2027/3B006546A82E4535"
+      ],
+      "verified_at": "2026-12-16",
+      "notes": "Date may change due to playoffs, per venue.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "zach27",
+      "event_name": "Zach Bryan",
+      "event_type": "Concert",
+      "venue": "MetLife Stadium",
+      "actual_city_state": "East Rutherford, NJ",
+      "event_start": "2027-05-14",
+      "event_end": null,
+      "official_event_url": "https://www.metlifestadium.com/",
+      "primary_ticket_url": null,
+      "ticket_status": "Official ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.metlifestadium.com/"
+      ],
+      "verified_at": "2026-12-16",
+      "performance_dates": [
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "taskmaster27",
+      "event_name": "Taskmaster Live On Stage",
+      "event_type": "Show",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-06-17T20:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.msg.com/events-tickets/taskmaster-live-on-stage-madison-square-garden-june-2027/3B006584F205747A",
+      "primary_ticket_url": "https://www.ticketmaster.com/taskmaster-live-on-stage-new-york-new-york-06-17-2027/event/3B006584F205747A?camefrom=CFC_MSG",
+      "ticket_status": "Scheduled sale",
+      "general_on_sale_start": "2026-12-17T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.msg.com/events-tickets/taskmaster-live-on-stage-madison-square-garden-june-2027/3B006584F205747A",
+        "https://www.ticketmaster.com/taskmaster-live-on-stage-new-york-new-york-06-17-2027/event/3B006584F205747A?camefrom=CFC_MSG"
+      ],
+      "verified_at": "2026-12-16",
+      "notes": "Ages 14+ recommended; date may change due to playoffs.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "bonjovi27",
+      "event_name": "Bon Jovi",
+      "event_type": "Concert",
+      "venue": "MetLife Stadium",
+      "actual_city_state": "East Rutherford, NJ",
+      "event_start": "2027-07-15T18:30:00",
+      "event_end": null,
+      "official_event_url": "https://www.metlifestadium.com/events/detail/bon-jovi",
+      "primary_ticket_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-east-rutherford-new-jersey-07-15-2027/event/00006550B4D5AF70",
+      "ticket_status": "On sale now",
+      "general_on_sale_start": "2026-10-30T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.metlifestadium.com/events/detail/bon-jovi",
+        "https://www.ticketmaster.com/bon-jovi-forever-tour-east-rutherford-new-jersey-07-15-2027/event/00006550B4D5AF70"
+      ],
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "foo27",
+      "event_name": "Foo Fighters",
+      "event_type": "Concert",
+      "venue": "Citi Field",
+      "actual_city_state": "Queens, NY",
+      "event_start": "2027-07-16",
+      "event_end": null,
+      "official_event_url": "https://www.mlb.com/mets/tickets/concerts",
+      "primary_ticket_url": null,
+      "ticket_status": "Sale date passed — check availability",
+      "general_on_sale_start": "2026-12-10T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.mlb.com/mets/tickets/concerts"
+      ],
+      "verified_at": "2026-12-16",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "u227",
+      "event_name": "U2",
+      "event_type": "Concert",
+      "venue": "MetLife Stadium",
+      "actual_city_state": "East Rutherford, NJ",
+      "event_start": "2027-08-26T19:30:00",
+      "event_end": null,
+      "official_event_url": "https://www.metlifestadium.com/events/detail/u2",
+      "primary_ticket_url": null,
+      "ticket_status": "On sale now",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.metlifestadium.com/events/detail/u2"
+      ],
+      "verified_at": "2026-12-16",
+      "performance_dates": [
+        "2027-08-26",
+        "2027-08-28",
+        "2027-08-30"
+      ],
+      "timezone": "America/New_York"
+    }
+  ]
+}
