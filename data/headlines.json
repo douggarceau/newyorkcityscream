@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16T12:33:00-05:00",
+ "asof": "2026-12-16T13:50:00-05:00",
  "items": [
   {
    "h": "Earth, Wind & Fire tickets go on sale Friday for two Beacon Theatre dates",
@@ -200,6 +200,16 @@
    "town": "New York",
    "date": "2026-12-14",
    "rank": 3
+  },
+  {
+   "h": "Dolly: A True Original Musical Opens on Broadway January 19",
+   "sum": "The musical began previews at the St. James Theatre on December 7 and opens January 19, 2027.",
+   "outlet": "New York City Scream",
+   "url": "?story=dolly-true-original-musical-st-james-2027",
+   "story": "dolly-true-original-musical-st-james-2027",
+   "town": "Midtown",
+   "date": "2026-12-16",
+   "rank": 5
   }
  ]
 }

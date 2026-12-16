@@ -89,5 +89,88 @@
     "url": "https://www.slashfilm.com/2269809/robert-eggers-werwulf-new-trailer/"
    }
   ]
+ },
+ {
+  "slug": "tech-rivian-d2-robotaxi-uber-2026-12-11",
+  "topic": "culture",
+  "beat": "Self-driving cars and air taxis",
+  "date": "2026-12-11",
+  "until": "2026-12-15",
+  "minutes": 4,
+  "title": "Rivian unveils the D2, a driverless car built for Uber",
+  "dek": "Rivian's purpose-built robotaxi is set to carry Uber riders in San Francisco and Miami starting in 2028.",
+  "body": [
+   "## What happened\nRivian has shown the D2, a driverless rideshare vehicle it is building for Uber. The company unveiled it on December 9 at its Autonomy Day event, according to Electrek. The D2 will be sold only for use on Uber's network, and the companies plan to start service in San Francisco and Miami in 2028.",
+   "The D2 is built on Rivian's R2 platform, the smaller electric SUV the company has been preparing for consumers. Electrek reports that Rivian reworked the interior for paid passenger trips rather than private ownership. Rivian also said it has reached the second milestone in its partnership with Uber, a step that releases more Uber investment. The company did not give a dollar figure for that payment.",
+   "## How it works in plain English\nA robotaxi has to see the road, decide what to do and then carry strangers safely from one address to another with nobody behind the wheel. For the first job, the D2 uses lidar, a sensor that measures distance with laser light. Electrek reports that Rivian built the lidar into the roof header, so the car does not carry the bulky roof pod seen on many test vehicles.",
+   "The driving software comes from Rivian's own consumer cars. Electrek reports that Rivian's new driver-supervised feature, called Point to Point, runs on what the company calls a Large Driving Model. That is a single neural network trained on camera and radar data collected from Rivian vehicles already on the road. Rivian says its fleet now sends back three times as many useful driving scenarios each day as it did a year ago. TechCrunch reported in March that the upgraded hardware includes an autonomy computer able to process 5 billion pixels per second.",
+   "## Inside the car\nRivian designed the cabin around the fact that there is no driver to tidy up or help riders. Electrek reports that the gloveboxes, front map pockets and rear door pockets are gone, which leaves fewer places to lose a phone. Interior cameras check the cabin after every trip for forgotten items. Riders get a rear-facing touchscreen for climate, music and a voice assistant. If a passenger leaves a door open, all four doors close on their own. Opening them stays manual, which Rivian says is deliberate.",
+   "Outside, the D2 carries front and rear light bars and small translucent displays in the rear side glass that show the Uber logo and the rider's initials, so a passenger can find the right car at the curb.",
+   "## Who is behind it\nUber chose Rivian in March. TechCrunch reported that Uber would invest an initial $300 million in the automaker, with the total able to reach $1.25 billion through 2031 as Rivian meets autonomy milestones. Kelley Blue Book reported that Rivian chief executive RJ Scaringe said the deal would help speed the company's path to Level 4 autonomy, the level at which a car drives itself within a defined area without a human ready to take over.",
+   "TechCrunch reported that the robotaxis are to be built at Rivian's factory in Georgia, which was still under construction when the deal was announced.",
+   "## The numbers\nAccording to TechCrunch and Kelley Blue Book, Uber is expected to buy 10,000 D2-type vehicles for the 2028 launch in San Francisco and Miami. Uber has the option to buy up to 40,000 more starting in 2030. The companies' goal is 50,000 vehicles in 25 cities across the United States, Canada and Europe by the end of 2031.",
+   "## What the critics and rivals say\nRivian is entering a field where another company is already carrying paying passengers. Kelley Blue Book noted that Waymo already runs driverless rides, which leaves Rivian and Uber behind. Uber itself works with several robotaxi developers. TechCrunch reported that Waymo vehicles already serve Uber riders in Austin and Atlanta, and that Uber also has deals with Lucid and Nuro, Motional, Baidu and Wayve.",
+   "When the deal was announced, TechCrunch described it as full of risk. At that point Rivian had not tested or deployed a robotaxi-grade self-driving system, had not started R2 production, and had not finished the Georgia plant. Electrek wrote this week that major questions remain about scaling production, winning regulatory approval and making driverless rideshare pay. Kelley Blue Book raised a practical issue as well: with no driver, someone still has to handle tasks such as helping with luggage.",
+   "## Why it matters to an ordinary reader\nIf the plan holds, riders in two large American cities will be able to open the Uber app in 2028 and be picked up by a car built from the start to have no driver. A vehicle designed for this job, rather than a converted family SUV, is a sign that robotaxis are moving from experiments toward ordinary transportation. The work also feeds back into Rivian's consumer cars, which use the same driving software.",
+   "## What comes next\nElectrek reports that Rivian has begun putting lidar on test and employee vehicles and plans wider customer deployment in 2027. TechCrunch reported that Scaringe has called the move to hands-off, eyes-off driving in 2027 the area where Rivian is spending more than any other. Each Uber milestone Rivian meets releases more money, and the 2028 launch in San Francisco and Miami is the first public test of whether the D2 can carry riders on its own."
+  ],
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+    "date": "2026-12-09",
+    "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+   },
+   {
+    "outlet": "TechCrunch",
+    "title": "Uber taps Rivian to build robotaxis in deal worth up to $1.25B",
+    "date": "2026-03-19",
+    "url": "https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/"
+   },
+   {
+    "outlet": "Kelley Blue Book",
+    "title": "Uber Plans Fleet of Autonomous Rivian R2 SUVs",
+    "date": "2026-03-24",
+    "url": "https://www.kbb.com/car-news/uber-plans-rivian-fleet"
+   }
+  ]
+ },
+ {
+  "slug": "mastervoices-celebrating-handel-carnegie-2026",
+  "topic": "music",
+  "date": "2026-11-10",
+  "until": "2026-12-15",
+  "title": "MasterVoices Celebrates Handel at Carnegie Hall on December 15",
+  "dek": "Tuesday, Dec. 15 at 7:30 p.m. in Carnegie Hall's Stern Auditorium in Midtown, Ted Sperling leads the MasterVoices Chorus and New York Baroque in a Handel holiday celebration.",
+  "body": [
+   "Winter's first big choral night in Midtown arrives on Tuesday, Dec. 15, when the MasterVoices Chorus and New York Baroque Incorporated bring Handel's music to Carnegie Hall at 7:30 p.m. Ted Sperling conducts the holiday-season concert, which features soprano Erin Morley and countertenor Jakub Józef Orliński. The chorus of 120 singers is joined by 29 period-instrument players.",
+   "## An evening of Handel's heroes and gods",
+   "The program draws on several of Handel's most dramatic works, including Semele, Giulio Cesare, Israel in Egypt and Agrippina. The stories it tells range from heroic to divine to romantic, and the music moves between big choral numbers and intimate solo arias that give the two soloists room to shine.",
+   "## A singalong to finish",
+   "The evening closes with an audience singalong of the Hallelujah Chorus, the famous moment from Handel's oratorio Messiah. Everyone in the hall is invited to stand and join in, which makes the final minutes a warm way to start the holiday season.",
+   "## Reception and tickets",
+   "A benefit reception follows in Carnegie Hall's Rohatyn Room and Rose Museum. Concert tickets are priced from $29 including fees, and reception tickets start at $500. Tickets are available through the Carnegie Hall website, by calling 212-247-7800, or at the box office, which is open Monday through Saturday from 11 a.m. to 6 p.m. and Sunday from noon to 6 p.m. Hours may change at the hall's discretion.",
+   "## Handel's long London career",
+   "Handel built much of his career in London, where his operas and oratorios were performed for audiences across the 18th century. Israel in Egypt is one of his oratorios, and Semele and Giulio Cesare come from the operatic stage, so the program shows how the same composer moved between the theatre and the concert hall."
+  ],
+  "sources": [
+   {
+    "outlet": "MasterVoices",
+    "title": "Celebrating Handel",
+    "date": "",
+    "url": "https://www.mastervoices.org/events/celebratinghandel/"
+   }
+  ],
+  "minutes": 1,
+  "seo_title": "MasterVoices Handel Concert at Carnegie Hall, Dec. 15",
+  "seo_desc": "Ted Sperling leads the MasterVoices Chorus and New York Baroque Incorporated in Handel at Carnegie Hall's Stern Auditorium, Tuesday, Dec. 15 at 7:30 p.m.",
+  "keywords": [
+   "mastervoices carnegie hall",
+   "mastervoices handel",
+   "new york baroque incorporated",
+   "jakub jozef orlinski carnegie hall",
+   "erin morley soprano",
+   "carnegie hall december 2026"
+  ]
  }
 ]
