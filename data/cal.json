@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17T04:50:00-05:00",
+ "asof": "2026-12-17T13:50:00-05:00",
  "events": [
   {
    "date": "2026-12-17",
@@ -723,26 +723,6 @@
   },
   {
    "date": "2026-12-18",
-   "time": "10:30 PM",
-   "artists": "Stacey Kent",
-   "venue": "Birdland Jazz Club",
-   "hood": "Theater District",
-   "genre": "jazz",
-   "price": "",
-   "ages": "10+",
-   "url": "https://www.birdlandjazz.com/",
-   "src": "Birdland Jazz Club",
-   "hours": "",
-   "address": "315 W 44th St, New York, NY",
-   "blurb": "",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-16",
-   "source_url": "https://www.birdlandjazz.com/",
-   "doors_time": "10:00 PM",
-   "ticket_status": "official_ticket_link_available"
-  },
-  {
-   "date": "2026-12-18",
    "time": "5:30 PM",
    "artists": "Birdland Big Band",
    "venue": "Birdland Jazz Club",
@@ -1042,6 +1022,26 @@
    "last_verified_at": "2026-12-16",
    "source_url": "https://www.birdlandjazz.com/",
    "doors_time": "9:00 PM",
+   "ticket_status": "official_ticket_link_available"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "10:30 PM",
+   "artists": "Stacey Kent",
+   "venue": "Birdland Jazz Club",
+   "hood": "Theater District",
+   "genre": "jazz",
+   "price": "",
+   "ages": "10+",
+   "url": "https://www.birdlandjazz.com/",
+   "src": "Birdland Jazz Club",
+   "hours": "",
+   "address": "315 W 44th St, New York, NY",
+   "blurb": "",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-16",
+   "source_url": "https://www.birdlandjazz.com/",
+   "doors_time": "10:00 PM",
    "ticket_status": "official_ticket_link_available"
   },
   {
