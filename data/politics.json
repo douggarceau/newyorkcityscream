@@ -1,0 +1,273 @@
+{
+ "asof": "2026-12-17",
+ "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
+ "stories": [
+  {
+   "id": "nyc-pol-1210-adams-coib-fine",
+   "date": "2026-12-10",
+   "kind": "Ethics",
+   "top": true,
+   "headline": "Ethics board fines former Mayor Eric Adams $25,000 over a city aide's personal work for him",
+   "body": [
+    "The city's Conflicts of Interest Board ruled Dec. 10 that former Mayor Eric Adams violated the city's ethics law by having a city employee collect rent from his tenant, oversee work at his Brooklyn brownstone and book his personal travel, amNewYork reported. Adams admitted the violations in a settlement and paid a $25,000 fine, in five monthly installments of $5,000.",
+    "According to the settlement, scheduler Gladys Miranda collected the tenant's monthly rent through Cash App from April 2020 through August 2023 and booked personal travel for Adams about 10 times between 2019 and 2023, amNewYork reported. Miranda paid a separate $8,500 fine for misusing city time, resources and personnel. The board said Adams should be “held to a high standard of compliance with the conflicts of interest law.”",
+    "Adams spokesman Todd Shapiro told amNewYork, “Former Mayor Adams has always taken his responsibility to follow the law seriously.” He added, “He considers this matter resolved.”"
+   ],
+   "sources": [
+    [
+     "amNewYork",
+     "https://www.amny.com/politics/eric-adams-fined-aide-brooklyn-property/"
+    ],
+    [
+     "NYC Conflicts of Interest Board",
+     "https://www.nyc.gov/site/coib/index.page"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-adams-coib-fine.svg",
+    "alt": "Graphic: Ethics board fines Eric Adams $25,000, NYC Conflicts of Interest Board",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1216-respect-check-act",
+   "date": "2026-12-16",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Menin and Mulgrew press City Hall to drop its stay request in the RESPECT Check Act lawsuit",
+   "body": [
+    "City Council Speaker Julie Menin, Council Member Carmen De La Rosa and United Federation of Teachers President Michael Mulgrew issued a joint statement Dec. 16 after the Mamdani administration asked for a stay in its lawsuit against the RESPECT Check Act, a Council law covering a payment to school paraprofessionals.",
+    "“City Hall needs to stop hiding behind litigation and face the real emergency of low pay for paraprofessionals,” the statement said. “The administration should do the right thing and support paraprofessionals with this payment on January 1.” The statement cites nearly 8,000 paraprofessional vacancies. The Council's release did not include a response from City Hall."
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/16/3446/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-respect-check-act.svg",
+    "alt": "Graphic: RESPECT Check Act lawsuit, New York City Council",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1211-council-revenue-forecast",
+   "date": "2026-12-11",
+   "kind": "City Council",
+   "council": true,
+   "headline": "City Council forecast sees nearly $7.5 billion more in tax revenue than the mayor's budget office",
+   "body": [
+    "The City Council's revenue forecast projects nearly $7.5 billion more in tax revenue over fiscal years 2027 and 2028 than the Office of Management and Budget, the Council said Dec. 11. The administration's November financial plan showed a $6.2 billion budget gap for fiscal 2028.",
+    "Speaker Julie Menin cautioned that “the uncertainty of the AI industry and prolonged wars are real threats.” Finance Committee Chair Linda Lee called the forecast “encouraging, particularly as we navigate future funding challenges.”"
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/11/3432/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-council-revenue.svg",
+    "alt": "Graphic: $7.5 billion more than OMB projects, City Council revenue forecast",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1210-delivery-protection-act",
+   "date": "2026-12-10",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Council sets a Dec. 17 vote on the Delivery Protection Act",
+   "body": [
+    "The City Council scheduled a vote at its Dec. 17 Stated Meeting on the Delivery Protection Act, Intro 518, sponsored by Council Member Tiffany Cabán, the Council said Dec. 10. The amended bill would require delivery companies, including Amazon, to be licensed by the city.",
+    "“The responsible amendments that we have made to the Delivery Protection Act strike that balance,” Speaker Julie Menin said. Cabán said, “Next week, we will pass the Delivery Protection Act.”"
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/10/3422/"
+    ],
+    [
+     "New York City Council consumer alert, Dec. 13",
+     "https://council.nyc.gov/press/2026/12/13/3435/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-delivery-protection-act.svg",
+    "alt": "Graphic: Delivery Protection Act vote, Intro 518 · Stated Meeting",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1215-gbv-task-force",
+   "date": "2026-12-15",
+   "kind": "Mayor",
+   "headline": "Mamdani signs an order creating a citywide task force on domestic and gender-based violence",
+   "body": [
+    "Mayor Zohran Mamdani signed Executive Order 26 on Dec. 15, creating what the Mayor's Office called the first citywide task force to prevent domestic and gender-based violence. Deputy Mayor for Community Safety Renita Francois chairs the panel of more than 40 members, including Council Member Amanda Farías, Danielle Sered and Judy Kluger.",
+    "The order calls for a preliminary report within 90 days, a final report within 120 days and at least two public listening sessions, according to the Mayor's Office."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-first-ever-citywide-task-force-to-preven"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-gbv-task-force.svg",
+    "alt": "Graphic: Executive Order 26 violence task force, Mayor's Office",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1210-fifth-avenue",
+   "date": "2026-12-10",
+   "kind": "Mayor",
+   "headline": "Mamdani unveils a redesign of Fifth Avenue from Bryant Park to Central Park",
+   "body": [
+    "Mayor Zohran Mamdani unveiled a redesign of Fifth Avenue in Manhattan from Bryant Park to Central Park on Dec. 10, with a pedestrian focus between 40th and 60th streets, the Mayor's Office said.",
+    "Sidewalks would widen from 15 feet to 21.8 feet, and the plan adds a protected southbound bike lane and two bus lanes serving 121,000 daily riders. Design is scheduled to be finished in summer 2028 and construction in summer 2032."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-fifth-avenue.svg",
+    "alt": "Graphic: Fifth Avenue redesign, Bryant Park to Central Park",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1208-tax-plan",
+   "date": "2026-12-08",
+   "kind": "Mayor",
+   "headline": "Mamdani calls for higher city taxes on top earners and corporations",
+   "body": [
+    "Mayor Zohran Mamdani called Dec. 8 for raising the city income tax by 2 percentage points, from 3.876 percent to 5.876 percent, on incomes from $1 million to $2.5 million, and by 3 points, to 6.876 percent, on incomes above $2.5 million, the Mayor's Office said.",
+    "The plan would also raise the Business Corporation Tax from 8.85 to 10.85 percent, the rate for financial corporations from 9 to 11 percent and the Unincorporated Business Tax from 4 to 5 percent on income over $1 million. The Mayor's Office estimates the changes would raise more than $8 billion a year. They require approval in Albany, and Gov. Kathy Hochul has a separate proposal."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-tax-plan.svg",
+    "alt": "Graphic: City tax proposal for top earners, Mayor's Office · needs Albany approval",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  }
+ ],
+ "openStories": [
+  {
+   "id": "nyc-delivery-protection-act",
+   "title": "Delivery Protection Act (Intro 518)",
+   "opened": "2026-12-10",
+   "storyIds": [
+    "nyc-pol-1210-delivery-protection-act"
+   ],
+   "status": "open",
+   "watch": "Dec. 17 Stated Meeting vote count; mayor's signature or veto; effective date and licensing rules",
+   "next": "Council vote Dec. 17, 2026",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/10/3422/"
+   ]
+  },
+  {
+   "id": "nyc-respect-check-lawsuit",
+   "title": "RESPECT Check Act lawsuit",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "nyc-pol-1216-respect-check-act"
+   ],
+   "status": "open",
+   "watch": "Court ruling on the administration's stay request; whether paraprofessionals are paid Jan. 1",
+   "next": "Jan. 1, 2027 payment date",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/16/3446/"
+   ]
+  },
+  {
+   "id": "nyc-tax-plan-albany",
+   "title": "Mayor's tax proposal in Albany",
+   "opened": "2026-12-08",
+   "storyIds": [
+    "nyc-pol-1208-tax-plan"
+   ],
+   "status": "open",
+   "watch": "Bills introduced in Albany; governor's budget proposal; legislative votes",
+   "next": "State legislative session and executive budget, January 2027",
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-calls-to-tax-the-rich-to-cut-our-costs--"
+   ]
+  },
+  {
+   "id": "nyc-fy28-budget-gap",
+   "title": "FY2028 budget gap and revenue forecasts",
+   "opened": "2026-12-11",
+   "storyIds": [
+    "nyc-pol-1211-council-revenue-forecast"
+   ],
+   "status": "open",
+   "watch": "Mayor's preliminary budget; Council hearings; OMB revenue revisions",
+   "next": "Preliminary budget, early 2027",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/11/3432/"
+   ]
+  },
+  {
+   "id": "nyc-gbv-task-force",
+   "title": "Domestic and gender-based violence task force",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "nyc-pol-1215-gbv-task-force"
+   ],
+   "status": "open",
+   "watch": "Listening session dates; preliminary report (90 days); final report (120 days)",
+   "next": "Preliminary report due by mid-March 2027",
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-first-ever-citywide-task-force-to-preven"
+   ]
+  },
+  {
+   "id": "nyc-adams-coib",
+   "title": "Former Mayor Adams ethics settlement",
+   "opened": "2026-12-10",
+   "storyIds": [
+    "nyc-pol-1210-adams-coib-fine"
+   ],
+   "status": "open",
+   "watch": "Any further COIB, Department of Investigation or court action involving former Adams administration officials",
+   "next": "No scheduled event",
+   "sources": [
+    "https://www.amny.com/politics/eric-adams-fined-aide-brooklyn-property/"
+   ]
+  },
+  {
+   "id": "nyc-fifth-avenue",
+   "title": "Fifth Avenue redesign",
+   "opened": "2026-12-10",
+   "storyIds": [
+    "nyc-pol-1210-fifth-avenue"
+   ],
+   "status": "open",
+   "watch": "Community board votes, design milestones, funding",
+   "next": "Design completion summer 2028",
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i"
+   ]
+  }
+ ]
+}
