@@ -3,6 +3,24 @@
  "dept": "NYPD",
  "stories": [
   {
+   "id": "nyc-1216-queens-gas-station",
+   "date": "2026-12-16",
+   "kind": "Armed robbery",
+   "area": "Queens",
+   "dept": "NYPD",
+   "headline": "Two men charged in armed robbery of Queens gas station; loaded gun recovered",
+   "body": [
+    "Two men were arrested at a Queens gas station and charged with robbing it at gunpoint just after 9 p.m. on Dec. 15, News 12 reported. Police said a gun was pointed at a clerk and cash was taken from the registers. Officers arrested both men at the scene and recovered a loaded 9-millimeter firearm.",
+    "Jose Cenada, 36, of the Longwood section of the Bronx, is charged with four counts of robbery and four counts of criminal possession of a weapon. Jaquan Anthony, 38, of Manhattan, faces similar charges as well as resisting arrest, and is accused of taking cash from a second register. Body camera video released by the police shows the arrest. No injuries were reported."
+   ],
+   "sources": [
+    [
+     "News 12",
+     "https://brooklyn.news12.com/2026/12/16/nypd-bodycam-video-shows-arrest-of-bronx-man-accused-in-armed-queens-gas-station-robbery/5P4i7kIcEH388NOAqUfr5D"
+    ]
+   ]
+  },
+  {
    "id": "nyc-1216-aide-hate-assault",
    "date": "2026-12-16",
    "kind": "Hate crime",
@@ -19,6 +37,25 @@
      "https://www.amny.com/news/home-health-aide-antisemitic-assault-manhattan-12162026/"
     ]
    ]
+  },
+  {
+   "id": "nyc-1215-ulrich-verdict",
+   "date": "2026-12-15",
+   "kind": "Corruption verdict",
+   "area": "Manhattan",
+   "dept": "COURT",
+   "headline": "Former Buildings Commissioner Eric Ulrich convicted on two bribery counts, acquitted on others",
+   "body": [
+    "Eric Ulrich, a former New York City buildings commissioner and Queens councilman, was convicted on Dec. 15 of two counts of third-degree bribe receiving and one count of lying on a financial disclosure form filed with the city's Conflicts of Interest Board, QNS reported. Judge Daniel Conviser of Manhattan Supreme Court delivered the verdict after a seven-week trial without a jury.",
+    "The judge acquitted Ulrich of the most serious charge, second-degree bribe receiving, along with one count of third-degree bribe receiving and one count of conspiracy. A co-defendant was found not guilty on all counts. “He abused his position to benefit himself and his friends,” Manhattan District Attorney Alvin Bragg said. Ulrich's lawyer, David Cohen, said he plans to appeal. Sentencing is set for Feb. 23, and Ulrich faces up to seven years in prison, though probation is possible."
+   ],
+   "sources": [
+    [
+     "QNS",
+     "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/"
+    ]
+   ],
+   "top": "scandal"
   },
   {
    "id": "nyc-1215-flushing-garage",
@@ -119,12 +156,28 @@
  ],
  "headlines": [
   {
+   "date": "2026-12-17",
+   "headline": "Woman, 62, robbed from behind near Osborn Street and Pitkin Avenue; police seek man",
+   "url": "https://brooklyn.news12.com/2026/12/17/woman-robbed-assaulted-in-brownsville/VkDnhb6nBn00mXbkkHm1Y",
+   "area": "Brownsville, Brooklyn",
+   "source": "News 12",
+   "kind": "robbery"
+  },
+  {
    "date": "2026-12-15",
    "headline": "Street vendor allegedly punches officer during attempted arrest in Chinatown, then runs",
    "url": "https://www.amny.com/news/chinatown-street-vendor-punches-cop-12152026/",
    "area": "Chinatown, Manhattan",
    "source": "amNY",
    "kind": "assault"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Crown Heights man indicted, accused of driving drunk onto sidewalk and injuring six at Bushwick Halloween celebration",
+   "url": "https://www.brooklynda.org/2026/12/14/crown-heights-man-indicted-for-allegedly-driving-drunk-onto-sidewalk-injuring-six-people-during-bushwick-halloween-celebration/",
+   "area": "Bushwick, Brooklyn",
+   "source": "Brooklyn District Attorney",
+   "kind": "indictment"
   },
   {
    "date": "2026-12-14",
@@ -177,6 +230,15 @@
    "who": "NYPD",
    "source": "amNY",
    "summary": "Tips go to Crime Stoppers at 800-577-TIPS or crimestoppers.nypdonline.org."
+  },
+  {
+   "date": "2026-12-15",
+   "area": "Manhattan",
+   "headline": "Manhattan district attorney on the Ulrich verdict",
+   "url": "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/",
+   "who": "Manhattan District Attorney Alvin Bragg",
+   "source": "QNS",
+   "quote": "And as the verdicts today make clear, that is not only unacceptable; it is a crime and illegal."
   },
   {
    "date": "2026-12-09",
@@ -314,6 +376,45 @@
    "next": "",
    "sources": [
     "https://www.amny.com/news/home-health-aide-antisemitic-assault-manhattan-12162026/"
+   ]
+  },
+  {
+   "id": "nyc-ulrich-bribery",
+   "title": "Former Buildings Commissioner Eric Ulrich bribery case",
+   "area": "Manhattan",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "nyc-1215-ulrich-verdict"
+   ],
+   "status": "open: convicted on three counts, acquitted on three; sentencing pending",
+   "watch": [
+    "sentencing",
+    "appeal",
+    "post-trial motions"
+   ],
+   "next": "2027-02-23 sentencing",
+   "sources": [
+    "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/",
+    "https://www.cityandstateny.com/politics/2026/12/eric-ulrich-convicted-bribery-case/417799/"
+   ]
+  },
+  {
+   "id": "nyc-queens-gas-station-robbery",
+   "title": "Armed robbery of Queens gas station (Dec. 15)",
+   "area": "Queens",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "nyc-1216-queens-gas-station"
+   ],
+   "status": "open: two men charged",
+   "watch": [
+    "arraignment",
+    "indictment",
+    "Queens DA statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://brooklyn.news12.com/2026/12/16/nypd-bodycam-video-shows-arrest-of-bronx-man-accused-in-armed-queens-gas-station-robbery/5P4i7kIcEH388NOAqUfr5D"
    ]
   }
  ]
