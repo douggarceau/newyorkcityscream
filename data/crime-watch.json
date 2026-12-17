@@ -1,0 +1,203 @@
+{
+ "asof": "2026-12-17",
+ "dept": "NYPD",
+ "stories": [
+  {
+   "id": "nyc-1216-aide-hate-assault",
+   "date": "2026-12-16",
+   "kind": "Hate crime",
+   "area": "Manhattan, 13th Precinct",
+   "dept": "NYPD",
+   "headline": "Home health aide charged with hate-crime assault on 86-year-old Manhattan client",
+   "body": [
+    "A 37-year-old Brooklyn man working as a home health aide was arrested Dec. 14 and charged with four counts of assault as a hate crime in an attack on his 86-year-old client inside the 13th Precinct, which covers Gramercy Park, Union Square and Stuyvesant Town, according to law enforcement sources cited by amNY.",
+    "Police said the aide, Abror Shermanov, asked the man whether he was Jewish and made antisemitic remarks on the morning of Dec. 13, then threw him to the ground, slapped him and put a foot on his chest. The man was taken to a hospital in stable condition. Shermanov also faces charges of endangering the welfare of a vulnerable elderly person, unlawful imprisonment, aggravated harassment and menacing. Police asked anyone else who may have been a victim to contact Crime Stoppers."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/home-health-aide-antisemitic-assault-manhattan-12162026/"
+    ]
+   ]
+  },
+  {
+   "id": "nyc-1215-flushing-garage",
+   "date": "2026-12-15",
+   "kind": "Shooting",
+   "area": "Flushing, Queens",
+   "dept": "NYPD",
+   "headline": "Licensed gun owner shoots two alleged robbers in Flushing parking garage, killing one",
+   "body": [
+    "Three men tried to rob a group of three men in the parking garage of an Avery Avenue apartment building in Flushing just before 6 p.m. on Dec. 14, police said, and one of the alleged robbers pulled a gun and demanded their property. A 52-year-old man in the group, described by police sources as a licensed gun owner, drew his own gun and fired.",
+    "A 28-year-old alleged robber was shot in the chest and died at a hospital, and an 18-year-old was shot in the leg and listed in stable condition. A third suspect fled. As of Dec. 15 no arrests had been made, and detectives were still investigating, amNY reported."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/deadly-queens-shooting-gun-owner-12152026/"
+    ]
+   ]
+  },
+  {
+   "id": "nyc-1214-d-train-teen-adult",
+   "date": "2026-12-14",
+   "kind": "Homicide",
+   "area": "Brooklyn",
+   "dept": "NYPD",
+   "headline": "Judge rules 17-year-old will be tried as an adult in Brooklyn D train killing",
+   "body": [
+    "A Brooklyn judge on Dec. 14 denied a request to move the case of a 17-year-old charged in the fatal beating of a man on a subway platform to Family Court, ruling that he will be tried as an adult in Youth Criminal Court. He pleaded not guilty to charges including two counts of second-degree murder and first-degree manslaughter and is held without bail until his next court date on Feb. 8.",
+    "Prosecutors say three teens confronted the man, who was sitting alone in a D train car, around 9:20 p.m. on Nov. 25, and that when he ran onto the platform at the Fort Hamilton station the 17-year-old and an accomplice knocked him down and kept punching and stomping him for about 15 seconds before running back onto the train. A 15-year-old girl faces a reduced assault charge, and a 13-year-old boy faces a murder charge in Family Court."
+   ],
+   "sources": [
+    [
+     "FOX 5 DC (AP)",
+     "https://www.fox5dc.com/news/jacky-liang-murder-suspect-17-year-old-in-court"
+    ]
+   ]
+  },
+  {
+   "id": "nyc-1214-sheepshead-amazon-vests",
+   "date": "2026-12-14",
+   "kind": "Robbery",
+   "area": "Sheepshead Bay, Brooklyn",
+   "dept": "NYPD",
+   "headline": "Robbers in Amazon vests shoot man in the back at Sheepshead Bay Houses",
+   "body": [
+    "Two men wearing Amazon vests approached a 58-year-old man in front of 2957 Avenue W, part of the Sheepshead Bay Houses, just before 8 p.m. on Dec. 13 and forcibly took two necklaces from him, police said. One of them shot the man in the back before both fled.",
+    "He was taken to Brookdale University Hospital in stable condition. As of the morning of Dec. 14 no arrests had been made, and the 61st Precinct was investigating. Police asked anyone with information to contact Crime Stoppers."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/brooklyn-shooting-fake-amazon-workers-12142026/"
+    ]
+   ]
+  },
+  {
+   "id": "nyc-1213-albany-houses-stabbing",
+   "date": "2026-12-13",
+   "kind": "Homicide",
+   "area": "Brooklyn",
+   "dept": "NYPD",
+   "headline": "Man stabbed to death in Albany Houses hallway; police have no suspect",
+   "body": [
+    "Officers responding to an assault call around 3:30 p.m. on Dec. 12 found a 39-year-old man on the ground outside an 11th-floor apartment at the Albany Houses, a NYCHA development at 162 Troy Ave. in Brooklyn, with a single stab wound to the chest, police said. He was taken to Kings County Hospital, where he was pronounced dead.",
+    "Police withheld his name pending family notification and said they had no suspect description. No arrests had been made, and the investigation was continuing, amNY reported."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/new-york/brooklyn/police-probe-brooklyn-murder-nycha/"
+    ]
+   ]
+  },
+  {
+   "id": "nyc-1209-jamaica-police-shooting",
+   "date": "2026-12-09",
+   "kind": "Police shooting",
+   "area": "Jamaica, Queens",
+   "dept": "NYPD",
+   "headline": "Officers shoot and kill gunman moments after he fatally shot a woman in Jamaica",
+   "body": [
+    "NYPD Neighborhood Safety Team officers on patrol just after 9:30 p.m. on Dec. 8 saw a man open fire on a woman on Sutphin Boulevard near 106th Avenue in Jamaica, Queens, police said. The officers got out of their vehicle, confronted him and shot him.",
+    "The 39-year-old woman and the gunman, identified by police as Kenneth Finch, 58, were both pronounced dead at Jamaica Hospital. The NYPD Force Investigation Division is reviewing the shooting, and police are looking into whether the two knew each other."
+   ],
+   "statement": {
+    "quote": "Last night our officers drove toward gunfire and bravely confronted a dangerous situation.",
+    "who": "NYPD Assistant Chief Christopher McIntosh",
+    "source": "amNY",
+    "url": "https://www.amny.com/news/queens-police-involved-shooting-gunman-killed-12092026/"
+   },
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/queens-police-involved-shooting-gunman-killed-12092026/"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "date": "2026-12-15",
+   "headline": "Street vendor punches officer during attempted arrest in Chinatown, then runs",
+   "url": "https://www.amny.com/news/chinatown-street-vendor-punches-cop-12152026/",
+   "area": "Chinatown, Manhattan",
+   "source": "amNY",
+   "kind": "assault"
+  },
+  {
+   "date": "2026-12-14",
+   "headline": "Two deaths in 24 hours on Rikers Island",
+   "url": "https://www.amny.com/police-fire/rikers-island-inmate-deaths-12132026/",
+   "area": "Rikers Island",
+   "source": "amNY",
+   "kind": "jail"
+  },
+  {
+   "date": "2026-12-10",
+   "headline": "Man stabbed in the back trying to break up fight at 183rd Street 4 train station",
+   "url": "https://www.amny.com/new-york/bronx/bronx-subway-stabbing-12102026/",
+   "area": "Bronx",
+   "source": "amNY",
+   "kind": "stabbing"
+  },
+  {
+   "date": "2026-12-08",
+   "headline": "Stray bullet wounds 63-year-old woman on College Avenue; gunman still sought",
+   "url": "https://www.amny.com/news/bronx-stray-bullet-shooting-12082026/",
+   "area": "Claremont, Bronx",
+   "source": "amNY",
+   "kind": "shooting"
+  },
+  {
+   "date": "2026-12-03",
+   "headline": "Police seek cyclist in $5,300 armed robbery of Main Street store",
+   "url": "https://qns.com/2026/12/cyclist-sought-for-5k-armed-robbery-flushing-nypd/",
+   "area": "Flushing, Queens",
+   "source": "QNS",
+   "kind": "robbery"
+  }
+ ],
+ "statements": [
+  {
+   "date": "2026-12-16",
+   "area": "Citywide",
+   "headline": "NYPD to add 200 more officers to the subways next week",
+   "url": "https://www.amny.com/news/nypd-surge-cops-subways-jacky-liang-murder/",
+   "who": "NYPD",
+   "source": "amNY",
+   "summary": "The department said it will add 200 officers to subway patrols after the fatal beating on a Brooklyn D train platform."
+  },
+  {
+   "date": "2026-12-16",
+   "area": "Manhattan, 13th Precinct",
+   "headline": "Police ask other possible victims of charged home health aide to come forward",
+   "url": "https://www.amny.com/news/home-health-aide-antisemitic-assault-manhattan-12162026/",
+   "who": "NYPD",
+   "source": "amNY",
+   "summary": "Tips go to Crime Stoppers at 800-577-TIPS or crimestoppers.nypdonline.org."
+  },
+  {
+   "date": "2026-12-09",
+   "area": "Jamaica, Queens",
+   "headline": "NYPD on the Sutphin Boulevard police shooting",
+   "url": "https://www.amny.com/news/queens-police-involved-shooting-gunman-killed-12092026/",
+   "who": "NYPD Assistant Chief Christopher McIntosh",
+   "source": "amNY",
+   "quote": "Last night our officers drove toward gunfire and bravely confronted a dangerous situation."
+  }
+ ],
+ "radio": [
+  [
+   "NYPD precinct radio feeds, New York City",
+   "https://broadcastify.com/listen/ctid/1855",
+   "Broadcastify: Manhattan precinct channels and other NYPD feeds"
+  ],
+  [
+   "NYPD Bronx/Manhattan Transit",
+   "https://broadcastify.com/listen/feed/1189",
+   "Broadcastify"
+  ]
+ ]
+}
