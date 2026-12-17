@@ -10,15 +10,25 @@
    "dept": "NYPD",
    "headline": "Two men charged in armed robbery of Queens gas station; loaded gun recovered",
    "body": [
-    "Two men were arrested at a Queens gas station and charged with robbing it at gunpoint just after 9 p.m. on Dec. 15, News 12 reported. Police said a gun was pointed at a clerk and cash was taken from the registers. Officers arrested both men at the scene and recovered a loaded 9-millimeter firearm.",
-    "Jose Cenada, 36, of the Longwood section of the Bronx, is charged with four counts of robbery and four counts of criminal possession of a weapon. Jaquan Anthony, 38, of Manhattan, faces similar charges as well as resisting arrest, and is accused of taking cash from a second register. Body camera video released by the police shows the arrest. No injuries were reported."
+    "Two men were arrested at a Queens gas station and charged with robbing it at gunpoint just after 9 p.m. on Dec. 8, ABC7 New York reported. Police said a gun was pointed at a clerk and cash was taken from the registers. Officers arrested both men at the scene and recovered a loaded 9-millimeter firearm.",
+    "Jose Caneda, 36, of the Longwood section of the Bronx, is charged with four counts of robbery and four counts of criminal possession of a weapon. Jaquan Anthony, 38, of Manhattan, faces similar charges as well as resisting arrest, and is accused of taking cash from a second register. Body camera video released by the police shows the arrest. No injuries were reported."
    ],
    "sources": [
     [
      "News 12",
      "https://brooklyn.news12.com/2026/12/16/nypd-bodycam-video-shows-arrest-of-bronx-man-accused-in-armed-queens-gas-station-robbery/5P4i7kIcEH388NOAqUfr5D"
+    ],
+    [
+     "ABC7 New York",
+     "https://abc7ny.com/post/nypd-officers-stop-gas-station-robbery-south-ozone-park-queens/20166008/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "XDk_oXy0XnU",
+    "outlet": "CBS New York",
+    "title": "Bodycam video shows NYPD officers stop gas station robbery",
+    "date": "2026-12-15"
+   }
   },
   {
    "id": "nyc-1216-aide-hate-assault",
@@ -55,7 +65,13 @@
      "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/"
     ]
    ],
-   "top": "scandal"
+   "top": "scandal",
+   "video": {
+    "id": "F6VVlRGSjSE",
+    "outlet": "CBS New York",
+    "title": "Former NYC Buildings Commissioner Eric Ulrich found guilty of bribery",
+    "date": "2026-12-15"
+   }
   },
   {
    "id": "nyc-1215-flushing-garage",
@@ -73,7 +89,13 @@
      "amNY",
      "https://www.amny.com/news/deadly-queens-shooting-gun-owner-12152026/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "KE7Ll7JDYBY",
+    "outlet": "Eyewitness News ABC7NY",
+    "title": "Licensed gun owner shoots 2 would-be robbers in Queens, killing 1",
+    "date": "2026-12-14"
+   }
   },
   {
    "id": "nyc-1214-d-train-teen-adult",
@@ -109,7 +131,13 @@
      "amNY",
      "https://www.amny.com/news/brooklyn-shooting-fake-amazon-workers-12142026/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "D4zVgPXbwDY",
+    "outlet": "CBS New York",
+    "title": "2 men wearing Amazon vests shot, robbed man in Brooklyn, police say",
+    "date": "2026-12-14"
+   }
   },
   {
    "id": "nyc-1213-albany-houses-stabbing",
@@ -127,7 +155,13 @@
      "amNY",
      "https://www.amny.com/new-york/brooklyn/police-probe-brooklyn-murder-nycha/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "XKfIeGnbI4Y",
+    "outlet": "CBS New York",
+    "title": "NYPD investigates deadly stabbing inside NYCHA complex",
+    "date": "2026-12-12"
+   }
   },
   {
    "id": "nyc-1209-jamaica-police-shooting",
@@ -151,7 +185,13 @@
      "amNY",
      "https://www.amny.com/news/queens-police-involved-shooting-gunman-killed-12092026/"
     ]
-   ]
+   ],
+   "video": {
+    "id": "To0RPcIY1uY",
+    "outlet": "CBS New York",
+    "title": "2 dead after officers fatally shoot gunman in Queens, police say",
+    "date": "2026-12-08"
+   }
   }
  ],
  "headlines": [
@@ -400,7 +440,7 @@
   },
   {
    "id": "nyc-queens-gas-station-robbery",
-   "title": "Armed robbery of Queens gas station (Dec. 15)",
+   "title": "Armed robbery of Queens gas station (Dec. 8)",
    "area": "Queens",
    "opened": "2026-12-16",
    "storyIds": [
