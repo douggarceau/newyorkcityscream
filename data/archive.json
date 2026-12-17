@@ -172,5 +172,69 @@
    "erin morley soprano",
    "carnegie hall december 2026"
   ]
+ },
+ {
+  "slug": "andrea-bocelli-madison-square-garden-2026-12-16",
+  "topic": "music",
+  "date": "2026-12-14",
+  "until": "2026-12-16",
+  "minutes": 1,
+  "title": "Andrea Bocelli Brings the Romanza Tour to Madison Square Garden",
+  "dek": "The tenor's 30th anniversary tour stops at Madison Square Garden on Wednesday, December 16, at 8:00 pm.",
+  "body": [
+   "Andrea Bocelli plays Madison Square Garden on Wednesday, December 16, at 8:00 pm. The show is at 7th Avenue and 32nd Street, New York, NY 10001, in Midtown. The JamBase listing gives tickets from $417.35.",
+   "The date is part of the Romanza 30th Anniversary tour. Ticketmaster's listing for the show carries that tour name and shows a price range from $417.35 to $741.05. The listing does not state a doors time.",
+   "The tour was announced in January 2026, according to a Pollstar report dated January 29, 2026. The show page also links to a later report that the tour has added dates into 2027."
+  ],
+  "sources": [
+   {
+    "outlet": "JamBase",
+    "title": "Andrea Bocelli, Madison Square Garden, Dec 16, 2026",
+    "date": "2026-12-12",
+    "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216"
+   },
+   {
+    "outlet": "Pollstar",
+    "title": "Andrea Bocelli Announces U.S., Euro Dates For 2026 Romanza 30th Anniversary World Tour",
+    "date": "2026-01-29",
+    "url": "https://news.pollstar.com/2026/01/29/andrea-bocellie-announces-u-s-euro-dates-for-2026-romanza-30th-anniversary-world-tour/"
+   }
+  ]
+ },
+ {
+  "slug": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
+  "topic": "culture",
+  "date": "2026-12-12",
+  "until": "2026-12-16",
+  "title": "Brad Bird's Ray Gunn reaches Netflix on December 18",
+  "dek": "The animated detective film, voiced by Sam Rockwell and Scarlett Johansson, moves from a limited theatrical run to streaming next week.",
+  "body": [
+   "Ray Gunn, the animated science-fiction detective film from director Brad Bird, begins streaming worldwide on Netflix on December 18, according to Netflix's Tudum site. The film has been playing in select theaters since December 4, including limited engagements in 70mm, What's on Netflix reported.",
+   "## The story",
+   "The film is set in Metropia, a retrofuturistic city where humans and aliens live side by side, Netflix said. Sam Rockwell voices Raymond Gunn, a private eye who is drawn into a case involving aliens, a murder and a multimedia star named Venus Nova, voiced by Scarlett Johansson. Tom Waits voices Ray's one-eyed alien partner, Eye-Ra. Netflix describes the picture as a blend of detective noir and science-fiction adventure, and said Bird's short pitch for it was The Maltese Falcon meets Buck Rogers.",
+   "## The cast",
+   "What's on Netflix lists Matt Berry as the villain Francis \"Slugsy\" Xavier and Alan Tudyk as Barry Vogel. Bird voices two of Slugsy's alien henchmen. The supporting cast also includes Bobby Cannavale, Michelle Rodriguez, Aasif Mandvi, Kathryn Hunter, John Ratzenberger and Patton Oswalt, the outlet reported. Johansson performs an original song, \"Too Much To Ask,\" which is being put forward for Academy Award consideration, according to What's on Netflix, citing Variety.",
+   "## The filmmaker and the studio",
+   "Bird directed The Incredibles and Ratatouille, both Academy Award winners, and The Iron Giant. Ray Gunn was produced by Skydance Animation. What's on Netflix reported that Bird had tried to get the project made for more than 30 years. The film screened at the London Film Festival in October before its theatrical release.",
+   "## What viewers will see",
+   "The film is rated PG and runs just under two hours, What's on Netflix reported. Its trailer shows Ray framed for murder, hover-bike chases and blaster fights through Metropia's skyline of flying cars and towers, set to a reworked version of the Sneaker Pimps song \"6 Underground.\"",
+   "## What comes next",
+   "Netflix subscribers can stream Ray Gunn starting Friday, December 18. Neither Netflix nor What's on Netflix has published a list of the theaters showing the film."
+  ],
+  "sources": [
+   {
+    "outlet": "Netflix Tudum",
+    "title": "Ray Gunn Trailer: Brad Bird Defies Expectations of What an Animated Film Can Be",
+    "date": "2026-11-12",
+    "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
+   },
+   {
+    "outlet": "What's on Netflix",
+    "title": "Brad Bird's 'Ray Gunn' Gets First Trailer and a Limited 70mm Theatrical Release",
+    "date": "2026-09-23",
+    "url": "https://www.whats-on-netflix.com/news/ray-gunn-trailer-limited-70mm-theatrical-release/"
+   }
+  ],
+  "minutes": 2
  }
 ]

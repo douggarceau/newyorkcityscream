@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-16T13:50:00-05:00",
+ "asof": "2026-12-17T04:50:00-05:00",
  "items": [
   {
    "h": "Earth, Wind & Fire tickets go on sale Friday for two Beacon Theatre dates",
@@ -141,16 +141,6 @@
    "rank": 3
   },
   {
-   "h": "Brad Bird's Ray Gunn reaches Netflix on December 18",
-   "sum": "The animated detective film, voiced by Sam Rockwell and Scarlett Johansson, moves from a limited theatrical run to streaming next week.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
-   "story": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
-   "town": "National",
-   "date": "2026-12-12",
-   "rank": 3
-  },
-  {
    "h": "OpenAI releases GPT-6.3 Astra, a model that can work for a day",
    "sum": "The new flagship reads video and audio directly and adds a persistent mode that lets it work on one problem for hours, at the same price as its predecessor.",
    "outlet": "New York City Scream",
@@ -169,17 +159,6 @@
    "town": "National",
    "date": "2026-12-13",
    "rank": 3
-  },
-  {
-   "h": "Andrea Bocelli Plays Madison Square Garden on Wednesday",
-   "sum": "The Romanza 30th Anniversary show starts at 8:00 pm, with tickets from $417.35.",
-   "outlet": "New York City Scream",
-   "url": "?story=andrea-bocelli-madison-square-garden-2026-12-16",
-   "story": "andrea-bocelli-madison-square-garden-2026-12-16",
-   "box": true,
-   "town": "Midtown",
-   "date": "2026-12-14",
-   "rank": 2
   },
   {
    "h": "Foo Fighters book Citi Field, Fenway Park and T-Mobile Park for 2027",
