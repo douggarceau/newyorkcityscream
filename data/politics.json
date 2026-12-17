@@ -54,6 +54,29 @@
    }
   },
   {
+   "id": "nyc-pol-1214-prediction-markets",
+   "date": "2026-12-14",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Council questions prediction market executives under oath about marketing to New Yorkers",
+   "body": [
+    "The City Council held an oversight hearing on the marketing practices of prediction market platforms, questioning executives from Kalshi, Polymarket, Novig, Coinbase and Gemini Titan under oath, the Council said Dec. 14. Speaker Julie Menin convened the hearing with Council Members Shekar Krishnan and Harvey Epstein, who lead the oversight and consumer protection committees. According to the Council, no panelist raised a hand when Menin asked whether their companies suspend accounts that show signs of compulsive gambling, and she raised the possibility of using the Council's subpoena power.",
+    "A report by the Council's Oversight and Investigations Division said New York City users ages 18 to 20 accounted for 4 percent of trading volume on Kalshi and 17 percent of losses. Pending proposals would require disclosures in advertisements, a Health Department study and an annual public education campaign. The Council did not announce a vote date. In early December, a state Supreme Court justice temporarily barred Kalshi from letting New Yorkers under 21 trade on sports, citing the Council's preliminary findings, the Council said."
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/14/3439/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-prediction-markets.svg",
+    "alt": "Graphic: Council questions prediction markets, New York City Council",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
    "id": "nyc-pol-1211-council-revenue-forecast",
    "date": "2026-12-11",
    "kind": "City Council",
@@ -99,6 +122,29 @@
    "photo": {
     "src": "img/graphics/politics-nyc-delivery-protection-act.svg",
     "alt": "Graphic: Delivery Protection Act vote, Intro 518 · Stated Meeting",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1216-school-programs",
+   "date": "2026-12-16",
+   "kind": "Schools",
+   "headline": "Mamdani and Samuels announce eight unscreened specialty programs for every school district",
+   "body": [
+    "Mayor Zohran Mamdani and Schools Chancellor Kamar Samuels announced Dec. 16 that every school district will get eight new programs with no screened admissions, for a total of 256 by 2029, according to the Mayor's Office. They will cover science and technology, the arts, International Baccalaureate and world or dual language study. “Every New York City kid deserves the world's best education, regardless of where they live,” Mamdani said.",
+    "Beginning in the 2027-28 school year, incoming sixth graders who show readiness will be enrolled automatically on a path to Algebra I in eighth grade, phased in over four years. The city's reading and math curriculums, NYC Reads and NYC Solves, are to reach every school by 2029, and 17 district working groups will develop proposals on school integration, including merging schools that are too small.",
+    "United Federation of Teachers President Michael Mulgrew said, “If educators are overwhelmed by a chaotic, flawed rollout, we can't help our students.” Public Advocate Jumaane Williams said his office would provide oversight of the plan."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/-best-in-class---mayor-mamdani-and-public-schools-chancellor-sam"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-school-programs.svg",
+    "alt": "Graphic: School programs in every district, Mayor's Office · NYC Public Schools",
     "credit": "New York City Scream",
     "graphic": true
    }
@@ -180,7 +226,7 @@
    ],
    "status": "open",
    "watch": "Dec. 17 Stated Meeting vote count; mayor's signature or veto; effective date and licensing rules",
-   "next": "Council vote Dec. 17, 2026",
+   "next": "Council vote was set for Dec. 17, 2026; no result published when checked that afternoon. Confirm the vote count next.",
    "sources": [
     "https://council.nyc.gov/press/2026/12/10/3422/"
    ]
@@ -236,9 +282,10 @@
    ],
    "status": "open",
    "watch": "Listening session dates; preliminary report (90 days); final report (120 days)",
-   "next": "Preliminary report due by mid-March 2027",
+   "next": "Preliminary report due 90 days after the task force's first meeting; final plan due 120 days after it",
    "sources": [
-    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-first-ever-citywide-task-force-to-preven"
+    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-first-ever-citywide-task-force-to-preven",
+    "https://www.nyc.gov/mayors-office/news/2026/12/executive-order-no--26"
    ]
   },
   {
@@ -267,6 +314,34 @@
    "next": "Design completion summer 2028",
    "sources": [
     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-unveils-transformational-redesign-of-manhattan-s-i"
+   ]
+  },
+  {
+   "id": "nyc-prediction-markets",
+   "title": "Council inquiry into prediction market marketing",
+   "opened": "2026-12-14",
+   "storyIds": [
+    "nyc-pol-1214-prediction-markets"
+   ],
+   "status": "open",
+   "watch": "Votes on advertising disclosure, study and education bills; any subpoenas; the state court case over Kalshi and users under 21",
+   "next": "No vote date announced",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/14/3439/"
+   ]
+  },
+  {
+   "id": "nyc-school-programs",
+   "title": "School program expansion and district integration proposals",
+   "opened": "2026-12-16",
+   "storyIds": [
+    "nyc-pol-1216-school-programs"
+   ],
+   "status": "open",
+   "watch": "District working group proposals; school mergers; funding; algebra enrollment policy",
+   "next": "Further education announcements; algebra policy begins 2027-28",
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/12/-best-in-class---mayor-mamdani-and-public-schools-chancellor-sam"
    ]
   }
  ]
