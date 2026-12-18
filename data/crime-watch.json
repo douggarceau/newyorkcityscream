@@ -1,7 +1,35 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1217-fordham-subway-stabbing",
+   "date": "2026-12-17",
+   "kind": "Homicide",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Person of interest in fatal Bronx subway stabbing taken into custody at Newark airport",
+   "body": [
+    "A 23-year-old man described by police as a person of interest in the Dec. 4 fatal stabbing of a 37-year-old Bronx man at the Fordham Road subway station was taken into custody on Dec. 17 at Newark Liberty International Airport as he tried to board a flight, News 12 and ABC7 New York reported. He is being held in New Jersey pending extradition to New York. As of Thursday afternoon he had not been arrested or charged in the death, News 12 reported, and police have not released his name.",
+    "Police said an argument between two couples began aboard a train in Manhattan and continued into the Bronx, where it turned violent at the station near East 188th Street and the Grand Concourse during rush hour on Dec. 4. The 37-year-old was stabbed several times in the torso and was taken to St. Barnabas Hospital, where he died. ABC7 reported that the dispute began over a seat on the train and that U.S. Marshals and the NYPD Warrants Squad took the man into custody."
+   ],
+   "sources": [
+    [
+     "News 12 The Bronx",
+     "https://bronx.news12.com/2026/12/17/person-of-interest-in-deadly-bronx-subway-stabbing-taken-into-custody-at-newark-airport/5TMutTGLY4xyiqMw2xkbCF"
+    ],
+    [
+     "ABC7 New York",
+     "https://abc7ny.com/post/bronx-deadly-subway-stabbing-person-interest-custody/20172975/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1216-queens-gas-station",
    "date": "2026-12-16",
@@ -455,6 +483,27 @@
    "next": "",
    "sources": [
     "https://brooklyn.news12.com/2026/12/16/nypd-bodycam-video-shows-arrest-of-bronx-man-accused-in-armed-queens-gas-station-robbery/5P4i7kIcEH388NOAqUfr5D"
+   ]
+  },
+  {
+   "id": "nyc-fordham-subway-stabbing",
+   "title": "Fatal stabbing at the Fordham Road subway station (Dec. 4)",
+   "area": "Bronx",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "nyc-1217-fordham-subway-stabbing"
+   ],
+   "status": "open: person of interest in custody in New Jersey pending extradition; not charged as of Dec. 17",
+   "watch": [
+    "extradition",
+    "arrest and charges",
+    "arraignment",
+    "Bronx DA and NYPD statements"
+   ],
+   "next": "Extradition to New York",
+   "sources": [
+    "https://bronx.news12.com/2026/12/17/person-of-interest-in-deadly-bronx-subway-stabbing-taken-into-custody-at-newark-airport/5TMutTGLY4xyiqMw2xkbCF",
+    "https://abc7ny.com/post/bronx-deadly-subway-stabbing-person-interest-custody/20172975/"
    ]
   }
  ]
