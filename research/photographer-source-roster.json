@@ -1,12 +1,12 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-18",
   "description": "Initial source registry. Public professional evidence only; do not infer private information or handles. Existing imported links have not been independently reverified in this batch. New records have public source evidence of local professional activity. Unconfirmed social links remain pending. This is a research roster, not a published public directory or a claim of a newsworthy event.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 15,
-    "total": 15
+    "new_evidence_reviewed": 17,
+    "total": 17
   },
   "records": [
     {
@@ -19,7 +19,7 @@
         "https://www.marmarphoto.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "live events and artist portraits"
       ],
@@ -28,7 +28,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-mark-marshall",
+      "verified_specialties": [
+        "live events and artist portraits"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "DeShaun A. Craddock",
@@ -40,7 +46,7 @@
         "https://www.dac.photography/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "live music photography"
       ],
@@ -49,7 +55,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-deshaun-a-craddock",
+      "verified_specialties": [
+        "live music photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Ehud Lazin",
@@ -61,7 +73,7 @@
         "https://www.ehudlazin.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert photography and videography"
       ],
@@ -70,7 +82,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-ehud-lazin",
+      "verified_specialties": [
+        "concert photography and videography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Grace Kim",
@@ -82,7 +100,7 @@
         "https://www.gracekimphoto.com/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "music photojournalism and events"
       ],
@@ -91,7 +109,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-grace-kim",
+      "verified_specialties": [
+        "music photojournalism and events"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Leyda Luz",
@@ -103,7 +127,7 @@
         "https://www.leydaluz.com/aboutme"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concerts, documentary and nightlife"
       ],
@@ -112,7 +136,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-leyda-luz",
+      "verified_specialties": [
+        "concerts, documentary and nightlife"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Edwina Hay",
@@ -124,7 +154,7 @@
         "https://edwinahay.squarespace.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "music, events and portraits"
       ],
@@ -133,7 +163,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-edwina-hay",
+      "verified_specialties": [
+        "music, events and portraits"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Sachyn Mital",
@@ -145,7 +181,7 @@
         "https://www.sachynmital.com/about/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "music journalism and concert photography"
       ],
@@ -154,7 +190,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-sachyn-mital",
+      "verified_specialties": [
+        "music journalism and concert photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Christian Wade",
@@ -166,7 +208,7 @@
         "https://www.christianwade.me/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert photography"
       ],
@@ -175,7 +217,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-christian-wade",
+      "verified_specialties": [
+        "concert photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Loren Wohl",
@@ -187,7 +235,7 @@
         "https://lorenwohl.com/contact/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "portrait and live music photography"
       ],
@@ -196,7 +244,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-loren-wohl",
+      "verified_specialties": [
+        "portrait and live music photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Bryna Ross",
@@ -208,7 +262,7 @@
         "https://www.brynarossphotography.com/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert and band portraits"
       ],
@@ -217,7 +271,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-bryna-ross",
+      "verified_specialties": [
+        "concert and band portraits"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Greg Cristman (Greg C)",
@@ -229,7 +289,7 @@
         "https://gregcphotography.com/about-greg-c-photography/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert and event photography"
       ],
@@ -238,7 +298,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-greg-cristman-greg-c",
+      "verified_specialties": [
+        "concert and event photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Mike Benigno",
@@ -250,7 +316,7 @@
         "https://www.mikebenigno.com/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "music photography"
       ],
@@ -259,7 +325,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-mike-benigno",
+      "verified_specialties": [
+        "music photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Michael Strickland",
@@ -271,7 +343,7 @@
         "https://strickles.photos/about"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "live music and concert photography"
       ],
@@ -280,7 +352,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-michael-strickland",
+      "verified_specialties": [
+        "live music and concert photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Joe Papeo",
@@ -292,7 +370,7 @@
         "https://www.irocktheshot.com/about/"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "concert, event and portrait photography"
       ],
@@ -301,7 +379,13 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-joe-papeo",
+      "verified_specialties": [
+        "concert, event and portrait photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
     },
     {
       "public_professional_name": "Zinnia Siegel",
@@ -313,7 +397,7 @@
         "https://www.showgraphers.com/photographer/zinnia-siegel"
       ],
       "public_social_urls": [],
-      "status": "public_portfolio_evidence_reviewed_social_urls_pending",
+      "status": "official_public_website_rechecked_social_urls_pending_verification",
       "specialties": [
         "underground and DIY concert photography"
       ],
@@ -322,7 +406,67 @@
         1
       ],
       "entity_type": "photographer_or_public_photography_brand",
-      "verification_date": "2026-12-16"
+      "verification_date": "2026-12-16",
+      "canonical_id": "nyc-photographer-zinnia-siegel",
+      "verified_specialties": [
+        "underground and DIY concert photography"
+      ],
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "nyc-photographer-valerie-magan",
+      "public_professional_name": "Valerie Magan",
+      "entity_type": "photographer",
+      "hub": "nyc",
+      "actual_city_state": "Brooklyn, NY",
+      "category_ids": [
+        1
+      ],
+      "specialties": [
+        "concert, festival and music editorial photography"
+      ],
+      "verified_specialties": [
+        "concert, festival and music editorial photography"
+      ],
+      "official_urls": [
+        "https://www.valeriemaganphoto.com/contact"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.valeriemaganphoto.com/contact"
+      ],
+      "verification_date": "2026-12-18",
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "status": "verified_official_public_portfolio_social_urls_pending_verification",
+      "last_news_date": null
+    },
+    {
+      "canonical_id": "nyc-photographer-alec-castillo",
+      "public_professional_name": "Alec Castillo",
+      "entity_type": "photographer_and_musician",
+      "hub": "nyc",
+      "actual_city_state": "Brooklyn, NY",
+      "category_ids": [
+        1
+      ],
+      "specialties": [
+        "documentary, live music, editorial and portrait photography"
+      ],
+      "verified_specialties": [
+        "documentary, live music, editorial and portrait photography"
+      ],
+      "official_urls": [
+        "https://www.aleccastillo.com/about"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.aleccastillo.com/about"
+      ],
+      "verification_date": "2026-12-18",
+      "last_checked_at": "2026-12-18T08:20:00-05:00",
+      "status": "verified_official_public_portfolio_social_urls_pending_verification",
+      "last_news_date": null
     }
   ]
 }
