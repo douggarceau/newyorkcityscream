@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-16",
+  "last_verified": "2026-12-18",
   "events": [
     {
       "id": "empire-tattoo27",
@@ -19,9 +19,10 @@
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.empirestatetattooexpo.com/info/"
+        "https://www.empirestatetattooexpo.com/info/",
+        "https://www.empirestatetattooexpo.com/"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-18",
       "timezone": "America/New_York"
     },
     {
