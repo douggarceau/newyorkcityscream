@@ -1,7 +1,60 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-18",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "nyc-pol-1217-delivery-act-passes",
+   "date": "2026-12-17",
+   "kind": "City Council",
+   "council": true,
+   "follows": [
+    "nyc-pol-1210-delivery-protection-act"
+   ],
+   "headline": "City Council passes the Delivery Protection Act, requiring delivery companies such as Amazon to hold a city license",
+   "body": [
+    "The New York City Council passed Intro 518-A, the Delivery Protection Act, at its Dec. 17 Stated Meeting, the Council announced. The bill, sponsored by Council Member Tiffany Cabán, requires operators of certain warehouses and storage facilities that deliver goods to customers in the city to hold a business license from the Department of Consumer and Worker Protection. Facilities used mainly for groceries or pharmaceuticals are excluded. License conditions include directly employing delivery workers or contracting with carriers, safety training, and protection from retaliation for workers who report safety problems. The department can enforce the law, and individuals can sue under a private right of action. The Council's release did not give a vote count.",
+    "“For too long, the last-mile industry has operated like the Wild West in our city, putting workers and the public in danger,” Cabán said. Speaker Julie Menin said “this Council has proven that it is not backing down on the issues that matter to New Yorkers.” Before the vote, Amazon spokesperson Kelly Nantel said the bill “would put more than 40 small delivery businesses and over 5,000 local jobs at risk,” amNewYork reported Dec. 10. Mayor Zohran Mamdani backed the revised bill, which now goes to him for his signature."
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/17/3448/"
+    ],
+    [
+     "amNewYork",
+     "https://www.amny.com/politics/amazon-new-rules-nyc-delivery-protection-act/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-delivery-act-passes.svg",
+    "alt": "Graphic: Delivery Protection Act passes, Intro 518-A, New York City Council, Dec. 17, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1217-legionnaires-sche",
+   "date": "2026-12-17",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Council passes Legionnaires' disease prevention bills and expands property tax relief for older and disabled homeowners",
+   "body": [
+    "The New York City Council on Dec. 17 passed a package of bills aimed at preventing Legionnaires' disease, according to a Council release. Int. 1094-A, sponsored by Council Member Lynn Schulman, creates a two-year pilot for reporting high Legionella levels. Int. 1006-A, sponsored by Council Member Maloney, requires cooling towers to be cleaned and disinfected twice a year, and Int. 1017-A, sponsored by Council Member Thomas-Henry, requires an analysis by the Department of Health and Mental Hygiene.",
+    "The Council also passed two property tax relief bills. Int. 1010-A, sponsored by Council Member Christopher Marte, raises the income limit for the Senior Citizen Homeowners' Exemption and the Disabled Homeowners' Exemption from $50,000 to $75,000 starting July 1, 2027. Int. 934-A, sponsored by Council Member Felder, raises the maximum senior homeowners' exemption from 50% to 65% on the same date. “As the end of the year rapidly approaches, the Council is closing out an incredibly productive year,” Speaker Julie Menin said."
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/17/3448/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-legionnaires-sche.svg",
+    "alt": "Graphic: Legionnaires and tax relief bills, New York City Council, passed Dec. 17, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-pol-1210-adams-coib-fine",
    "date": "2026-12-10",
@@ -222,13 +275,15 @@
    "title": "Delivery Protection Act (Intro 518)",
    "opened": "2026-12-10",
    "storyIds": [
-    "nyc-pol-1210-delivery-protection-act"
+    "nyc-pol-1210-delivery-protection-act",
+    "nyc-pol-1217-delivery-act-passes"
    ],
    "status": "open",
-   "watch": "Dec. 17 Stated Meeting vote count; mayor's signature or veto; effective date and licensing rules",
-   "next": "Council vote was set for Dec. 17, 2026; no result published when checked that afternoon. Confirm the vote count next.",
+   "watch": "Mayor's signature; licensing rules from the Department of Consumer and Worker Protection; effective date; any legal challenge",
+   "next": "Passed Dec. 17, 2026 (vote count not published in the Council release). Next: mayor's signature and DCWP rules.",
    "sources": [
-    "https://council.nyc.gov/press/2026/12/10/3422/"
+    "https://council.nyc.gov/press/2026/12/10/3422/",
+    "https://council.nyc.gov/press/2026/12/17/3448/"
    ]
   },
   {
@@ -342,6 +397,20 @@
    "next": "Further education announcements; algebra policy begins 2027-28",
    "sources": [
     "https://www.nyc.gov/mayors-office/news/2026/12/-best-in-class---mayor-mamdani-and-public-schools-chancellor-sam"
+   ]
+  },
+  {
+   "id": "nyc-legionnaires-sche",
+   "title": "Legionnaires' prevention package and senior and disabled homeowner exemptions",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "nyc-pol-1217-legionnaires-sche"
+   ],
+   "status": "open",
+   "watch": "Mayor's signature; pilot launch; July 1, 2027 exemption changes",
+   "next": "Mayor's signature",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/17/3448/"
    ]
   }
  ]
