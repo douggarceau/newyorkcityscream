@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "nyc-pol-1218-priority-corridors",
+   "date": "2026-12-18",
+   "kind": "Mayor",
+   "headline": "Mamdani pledges safety upgrades on all 195 Vision Zero Priority Corridors",
+   "body": [
+    "Mayor Zohran Mamdani and Department of Transportation Commissioner Mike Flynn announced Dec. 18 that the city will deliver safety upgrades on every untreated high-crash corridor among its 195 Vision Zero Priority Corridors, according to the Mayor's Office. The corridors cover 553.9 miles and account for at least half of the traffic deaths and serious injuries in each borough from 2021 through 2025, the release said. Planned work ranges from full street redesigns to targeted fixes such as all-way stops, new traffic signals and hardened daylighting at intersections. The release set the timeline as the next three years and listed the end of 2029 as the completion date.",
+    "“We know which streets are most dangerous for New Yorkers,” Mamdani said in the release. Flynn said, “We know where the danger is, and we are committed to making these streets safer.” Queens Borough President Donovan Richards Jr. said the work would reach “more than five dozen Queens corridors,” and Manhattan Borough President Brad Hoylman-Sigal pointed to 24 Manhattan avenues and boulevards on the list."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-safety-upgrades-for-new-york-city-s-most"
+    ],
+    [
+     "News 12",
+     "https://brooklyn.news12.com/2026/12/18/mayor-mamdani-announces-safety-upgrades-for-195-of-citys-most-dangerous-street-corridors/3fD2vf9oq8orUbKM9OQ5Ag"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-priority-corridors.svg",
+    "alt": "Graphic: Safety upgrades for 195 dangerous corridors, Mayor's Office and NYC DOT, Dec. 18, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1217-2k-timeline",
+   "date": "2026-12-17",
+   "kind": "Mayor",
+   "headline": "City moves 2-K applications up four months as the program grows to 12,000 seats",
+   "body": [
+    "Mayor Zohran Mamdani announced Dec. 17 that applications for 12,000 no-cost 2-K child care seats starting in fall 2027 will open Feb. 11 and close March 12, four months earlier than this year's cycle, according to the Mayor's Office. Families will receive offers in June 2027, nearly two months earlier than in 2026. The program will cover 22 school districts in all five boroughs, including every district in the Bronx and Staten Island, and is open to children born in 2025, with priority for families in participating districts. The city said it received more than 5,700 applications for the first 2,000 seats this year, and Gov. Kathy Hochul's office cited $1.2 billion in state funding.",
+    "“For many families, the process of finding child care begins now, which is why we're moving up the application timeline,” Mamdani said. Council Member Jennifer Gutiérrez said, “Families shouldn't have to struggle coordinating different application deadlines that add unnecessary stress and confusion.” Families can apply through MySchools, by calling 718-935-2009 or at a Family Welcome Center."
+   ],
+   "sources": [
+    [
+     "NYC Mayor's Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-announces-earlier-application-timeline-for-12-000-"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-2k-timeline.svg",
+    "alt": "Graphic: 2-K applications move earlier, 12,000 seats, Mayor's Office, Dec. 17, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-pol-1217-delivery-act-passes",
    "date": "2026-12-17",
