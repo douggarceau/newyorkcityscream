@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-18",
+ "asof": "2026-12-19",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1216-bronx-gun-indictment",
+   "date": "2026-12-16",
+   "kind": "Major arrest",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Bronx man indicted on 200 counts, accused of selling 34 guns to undercover officer",
+   "body": [
+    "A Bronx man was arraigned Dec. 16 on a 200-count indictment accusing him of selling 34 firearms, including pistols, revolvers and untraceable ghost guns, to an undercover NYPD officer, News 12 reported. Devin Hernandez, 29, is charged with multiple counts of criminal sale of a firearm, criminal possession of a weapon and criminal possession of ammunition.",
+    "Prosecutors allege the sales took place in the Bronx between March 3 and Sept. 15, 2026, at prices of $1,000 to $1,500 a gun. “I commend the NYPD, and this officer in particular, for bringing an end to this alleged trafficker's criminal operation,” Bronx District Attorney Darcel D. Clark said. Bail was set in cash and bond amounts, and Hernandez is due back in court Jan. 11, according to the report."
+   ],
+   "sources": [
+    [
+     "News 12 The Bronx (via NewsBreak)",
+     "https://www.newsbreak.com/news-12-1587832/5076654120956-bronx-man-indicted-for-allegedly-selling-34-firearms-to-an-undercover-nypd-officer"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1217-fordham-subway-stabbing",
    "date": "2026-12-17",
@@ -283,6 +307,15 @@
  "statements": [
   {
    "date": "2026-12-16",
+   "area": "Bronx",
+   "headline": "Bronx DA on 200-count gun-trafficking indictment",
+   "url": "https://www.newsbreak.com/news-12-1587832/5076654120956-bronx-man-indicted-for-allegedly-selling-34-firearms-to-an-undercover-nypd-officer",
+   "who": "Bronx District Attorney Darcel D. Clark",
+   "source": "News 12",
+   "quote": "I commend the NYPD, and this officer in particular, for bringing an end to this alleged trafficker's criminal operation."
+  },
+  {
+   "date": "2026-12-16",
    "area": "Citywide",
    "headline": "NYPD to add 200 more officers to the subways next week",
    "url": "https://www.amny.com/news/nypd-surge-cops-subways-jacky-liang-murder/",
@@ -504,6 +537,25 @@
    "sources": [
     "https://bronx.news12.com/2026/12/17/person-of-interest-in-deadly-bronx-subway-stabbing-taken-into-custody-at-newark-airport/5TMutTGLY4xyiqMw2xkbCF",
     "https://abc7ny.com/post/bronx-deadly-subway-stabbing-person-interest-custody/20172975/"
+   ]
+  },
+  {
+   "id": "nyc-bronx-gun-trafficking",
+   "title": "Bronx gun-trafficking indictment (34 guns sold to undercover officer)",
+   "area": "Bronx",
+   "opened": "2026-12-19",
+   "storyIds": [
+    "nyc-1216-bronx-gun-indictment"
+   ],
+   "status": "open: indicted on 200 counts; arraigned Dec. 16",
+   "watch": [
+    "plea",
+    "trial date",
+    "Bronx DA statements"
+   ],
+   "next": "2027-01-11 court date",
+   "sources": [
+    "https://www.newsbreak.com/news-12-1587832/5076654120956-bronx-man-indicted-for-allegedly-selling-34-firearms-to-an-undercover-nypd-officer"
    ]
   }
  ]
