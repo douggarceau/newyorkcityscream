@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-19",
+  "last_verified": "2026-12-20",
   "events": [
     {
       "id": "empire-tattoo27",
@@ -10,11 +10,11 @@
       "event_type": "Convention",
       "venue": "Westchester County Center",
       "actual_city_state": "White Plains, NY",
-      "event_start": "2027-04-30",
-      "event_end": "2027-05-02",
+      "event_start": "2027-04-30T16:00:00",
+      "event_end": "2027-05-02T19:00:00",
       "official_event_url": "https://www.empirestatetattooexpo.com/info/",
       "primary_ticket_url": null,
-      "ticket_status": "On sale now — organizer says Eventbrite or at the door",
+      "ticket_status": "Organizer says Eventbrite or door; linked Eventbrite page is the ended 2026 edition, so the 2027 primary ticket URL is unresolved",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
@@ -22,8 +22,9 @@
         "https://www.empirestatetattooexpo.com/info/",
         "https://www.empirestatetattooexpo.com/"
       ],
-      "verified_at": "2026-12-18",
-      "timezone": "America/New_York"
+      "verified_at": "2026-12-20",
+      "timezone": "America/New_York",
+      "notes": "Friday 4 PM–midnight; Saturday noon–midnight; Sunday noon–7 PM. Do not treat the expired 2026 Eventbrite page as a 2027 ticket link."
     },
     {
       "id": "leon27",
@@ -90,6 +91,33 @@
       ],
       "verified_at": "2026-12-16",
       "notes": "Ages 14+ recommended; date may change due to playoffs.",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "slayyyter27",
+      "event_name": "Slayyyter: wor$t man in the world tour",
+      "event_type": "Concert",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-06-21T20:00:00",
+      "event_end": "2027-06-22T22:30:00",
+      "performance_dates": [
+        "2027-06-21",
+        "2027-06-22"
+      ],
+      "official_event_url": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
+      "primary_ticket_url": "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431?venueId=483329",
+      "ticket_status": "On sale now; dates subject to playoff scheduling",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.slayyyter.com/tour",
+        "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
+        "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431?venueId=483329"
+      ],
+      "verified_at": "2026-12-19",
+      "notes": "Official sources confirm both 8 PM shows with The Dare. Sale-start timestamps conflict across official ticket pages, so no on-sale timestamp is asserted.",
       "timezone": "America/New_York"
     },
     {
@@ -182,33 +210,6 @@
         "2027-08-28",
         "2027-08-30"
       ],
-      "timezone": "America/New_York"
-    },
-    {
-      "id": "slayyyter27",
-      "event_name": "Slayyyter: wor$t man in the world tour",
-      "event_type": "Concert",
-      "venue": "Madison Square Garden",
-      "actual_city_state": "New York, NY",
-      "event_start": "2027-06-21T20:00:00",
-      "event_end": "2027-06-22T22:30:00",
-      "performance_dates": [
-        "2027-06-21",
-        "2027-06-22"
-      ],
-      "official_event_url": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
-      "primary_ticket_url": "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431?venueId=483329",
-      "ticket_status": "On sale now; dates subject to playoff scheduling",
-      "general_on_sale_start": null,
-      "presale_start": null,
-      "presale_end": null,
-      "source_urls": [
-        "https://www.slayyyter.com/tour",
-        "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
-        "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431?venueId=483329"
-      ],
-      "verified_at": "2026-12-19",
-      "notes": "Official sources confirm both 8 PM shows with The Dare. Sale-start timestamps conflict across official ticket pages, so no on-sale timestamp is asserted.",
       "timezone": "America/New_York"
     }
   ]
