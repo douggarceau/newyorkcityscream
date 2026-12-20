@@ -1,487 +1,611 @@
 [
-  {
-    "slug": "tech-pentagon-laser-drone-shoot-off-dugway-2026-12-10",
-    "topic": "culture",
-    "beat": "Military and defense tech",
-    "date": "2026-12-10",
-    "until": "2026-12-14",
-    "minutes": 4,
-    "title": "Seven laser weapons face live drones in Pentagon test this month",
-    "dek": "A task force will fire lasers at drone targets in Utah by mid-December, and the systems that perform well could be bought right away.",
-    "body": [
-      "Seven laser weapon teams are scheduled to fire on live drone targets at Dugway Proving Ground in Utah by mid-December, in a Pentagon competition meant to decide which counter-drone lasers the military buys next. The event, which the Pentagon calls the Phase II Directed Energy Shoot-Off, was announced on Nov. 16 by Joint Interagency Task Force 401 and the department's Office of Research and Engineering, according to DefenseScoop and the department's release as published by DroneXL.",
-      "## What happened",
-      "The task force reviewed 13 white papers from industry and invited seven teams to the live-fire phase, DefenseScoop reported. The invited systems are Allen Control Systems' BULLFROG, Aurelius Systems' ARCHIMEDES, the LOCUST X1 from AeroVironment and its BlueHalo unit, Kord Technologies' FIREFLY, the Crossbow system from Lockheed Martin and IPG Photonics, Thor Dynamics' LASER ARMOR, and Yrikka's TALOS, a laser carried by a drone. The release did not name the companies that were turned down.",
-      "Before the shooting starts, each vendor had to complete laser safety certifications and connect its system to the military's command-and-control network during November, according to the release. Teams then face a week of safety reviews, communications checks and range readiness testing at Dugway before the live engagements against representative unmanned aerial targets.",
-      "## How it works",
-      "A high-energy laser defeats a drone by holding a concentrated beam on a single point until the target's structure, sensors or electronics fail. Army Recognition, describing the Pentagon's broader directed-energy program, noted that a laser needs dwell time on one aim point, while a high-power microwave weapon spreads energy across a wider sector and can disrupt the electronics of several drones at once. The Pentagon said the Dugway tests will assess tracking and defeat both above and below the horizon, meaning targets seen against the open sky and targets flying low against terrain.",
-      "The weapons draw electrical power rather than ammunition. That is the central selling point: once a system is fielded, each shot costs far less than a missile. Emil Michael, the under secretary for research and engineering, said in the release that the goal is to deliver a defense with a low cost per shot to the joint force.",
-      "## Who is behind it",
-      "JIATF 401 is led by Army Brig. Gen. Matthew Ross. It runs a separate counter-drone directed-energy pilot program required by the 2026 National Defense Authorization Act, Air & Space Forces Magazine reported. In October the task force picked four systems for that pilot: AeroVironment's palletized high-energy laser built around the 30-kilowatt LOCUST X3, the Epirus Leonidas high-power microwave, Kord's FIREFLY laser, which scales from 5 to 30 kilowatts and uses AI-assisted detection and tracking, and Boeing's Compact Laser Weapon in 2- and 5-kilowatt versions.",
-      "Those pilot systems are being run for a year by service members at five installations: Grand Forks Air Force Base in North Dakota, Whiteman Air Force Base in Missouri, Fort Huachuca in Arizona, Fort Bliss in Texas and Naval Base Kitsap in Washington, according to Air & Space Forces Magazine. U.S. Northern Command and the Federal Aviation Administration are also involved.",
-      "## The numbers",
-      "The Army awarded AeroVironment a production contract in September valued at close to $500 million for its LOCUST X3-based laser, and the company expects to deliver dozens of the systems, DefenseScoop reported. In July 2025 the Army gave Epirus a $43.5 million contract for two Generation II high-power microwave systems, according to Air & Space Forces Magazine. Boeing says its 5-kilowatt laser brought down Group 3 drones weighing up to 1,320 pounds in a 2024 exercise. The yearlong pilot runs 365 days and tracks mission-capable rates, maintenance, power use, cooling and the full cost of operating each system, Army Recognition reported.",
-      "## What the critics and rivals say",
-      "Directed energy still has limits. Army Recognition noted that weather, range and the way a target is built can all reduce a laser's effect, which is why bases still need missiles and guns as a backup. Cooling, electrical demand and repair time remain open questions. Airspace safety is another concern: Air & Space Forces Magazine recalled that a counter-drone laser firing near the southern border earlier this year led the FAA to close airspace around El Paso. A later Pentagon and FAA safety assessment concluded the technology does not pose undue risk to passenger aircraft. Officials have also declined to give full funding figures for some of the systems.",
-      "## Why it matters",
-      "Small drones are cheap, plentiful and hard to stop with conventional weapons. Firing a missile that costs far more than the drone it destroys is not sustainable against large numbers of them. If lasers prove reliable in the field, military bases could be protected by systems that run on electricity and cost little per engagement. The bases in the pilot are also close to civilian communities, so how the systems are operated safely around ordinary air traffic will shape whether the technology spreads.",
-      "## What comes next",
-      "The live-fire engagements at Dugway are set to begin by mid-December, according to DefenseScoop. Ross said systems that perform well can immediately result in a purchase order, and that the aim is to start building production lines to put them in the field. Results from the shoot-off and from the yearlong base trials will help decide which of these systems the military orders and how widely they are deployed."
-    ],
-    "sources": [
-      {
-        "outlet": "DefenseScoop",
-        "title": "Pentagon IDs companies and systems that will participate in high-energy laser 'shoot-off' with eye toward quick purchase orders",
-        "date": "2026-11-16",
-        "url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off/"
-      },
-      {
-        "outlet": "DroneXL",
-        "title": "Pentagon Picks Seven Laser Teams for Counter-Drone Shoot-Off",
-        "date": "2026-11-16",
-        "url": "https://dronexl.co/2026/11/16/pentagon-seven-laser-teams-dugway-counter-drone-shoot-off/"
-      },
-      {
-        "outlet": "Air & Space Forces Magazine",
-        "title": "Counter-Drone Task Force Taps Directed Energy Systems for December Shoot-Off",
-        "date": "2026-10-08",
-        "url": "https://www.airandspaceforces.com/counter-drone-task-force-directed-energy-systems-shoot-off/"
-      },
-      {
-        "outlet": "Army Recognition",
-        "title": "U.S. Begins Yearlong Directed Energy Counter-Drone Trials Across Five Military Bases",
-        "date": "2026-09-10",
-        "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-begins-yearlong-directed-energy-counter-drone-trials-across-five-military-bases"
-      }
-    ]
-  },
-  {
-    "slug": "nat-werwulf-robert-eggers-christmas-day-release-2026-12-10",
-    "topic": "culture",
-    "date": "2026-12-10",
-    "until": "2026-12-14",
-    "minutes": 1,
-    "title": "Robert Eggers' Werwulf opens in theaters on Christmas Day",
-    "dek": "Aaron Taylor-Johnson plays a 13th-century farmer turned beast in the Nosferatu director's Middle English horror film from Focus Features.",
-    "body": [
-      "Robert Eggers returns to theaters on Christmas Day with Werwulf, a medieval horror film from Focus Features that opens across the United States on Dec. 25, according to ComicBasics and /Film.",
-      "## The film",
-      "Aaron Taylor-Johnson plays a 13th-century farmer who turns into a beast and turns on the people around him, /Film reported. The dialogue is spoken entirely in Middle English. The cast also includes Lily-Rose Depp, Willem Dafoe, Ralph Ineson and Kate Dickie, which reunites several members of the ensemble from Eggers' Nosferatu. ComicBasics also lists Bodhi Rae Breathnach in the cast. The film is set in the fog-covered countryside of medieval Britain, where a creature terrorizes the villagers.",
-      "Eggers wrote the script with the Icelandic writer Sjón, his co-writer on The Northman. ComicBasics reported that Eggers has described the screenplay as the darkest of his career and has called Depp the heart of the film.",
-      "## The team",
-      "Eggers is working again with his regular collaborators: cinematographer Jarin Blaschke, editor Louise Ford and production designer Craig Lathrop, according to ComicBasics. Blaschke shot all four of Eggers' previous features.",
-      "## What the new footage shows",
-      "Focus Features released a featurette of just under two minutes in late November. It opens in a gray, mist-heavy forest on a large, bloodied figure with matted hair, and it keeps the creature's face hidden. According to ComicBasics, Eggers has said the transformation shown early in the film is not its main set piece, which comes later. Focus has described the film as the director's most visceral work, and early reports have pointed to heavy gore and body horror.",
-      "## Why it matters",
-      "Nosferatu, released on Christmas Day 2024, became Eggers' highest-grossing film, /Film noted, and Focus is using the same holiday date for Werwulf. The studio also won the bidding for the director's next project, an adaptation of Romeo and Juliet, according to The Hollywood Reporter as cited by /Film. Werwulf opens in theaters on Dec. 25."
-    ],
-    "sources": [
-      {
-        "outlet": "ComicBasics",
-        "title": "Robert Eggers Unleashes a Terrifying New 'Werwulf' Featurette Ahead of Its Christmas Release",
-        "date": "2026-11-23",
-        "url": "https://www.comicbasics.com/robert-eggers-unleashes-a-terrifying-new-werwulf-featurette-ahead-of-its-christmas-release/"
-      },
-      {
-        "outlet": "/Film",
-        "title": "Werwulf Trailer: Robert Eggers' New Horror Movie Looks Like The Perfect Nosferatu Companion",
-        "date": "2026-09-26",
-        "url": "https://www.slashfilm.com/2269809/robert-eggers-werwulf-new-trailer/"
-      }
-    ]
-  },
-  {
-    "slug": "tech-rivian-d2-robotaxi-uber-2026-12-11",
-    "topic": "culture",
-    "beat": "Self-driving cars and air taxis",
-    "date": "2026-12-11",
-    "until": "2026-12-15",
-    "minutes": 4,
-    "title": "Rivian unveils the D2, a driverless car built for Uber",
-    "dek": "Rivian's purpose-built robotaxi is set to carry Uber riders in San Francisco and Miami starting in 2028.",
-    "body": [
-      "## What happened\nRivian has shown the D2, a driverless rideshare vehicle it is building for Uber. The company unveiled it on December 9 at its Autonomy Day event, according to Electrek. The D2 will be sold only for use on Uber's network, and the companies plan to start service in San Francisco and Miami in 2028.",
-      "The D2 is built on Rivian's R2 platform, the smaller electric SUV the company has been preparing for consumers. Electrek reports that Rivian reworked the interior for paid passenger trips rather than private ownership. Rivian also said it has reached the second milestone in its partnership with Uber, a step that releases more Uber investment. The company did not give a dollar figure for that payment.",
-      "## How it works in plain English\nA robotaxi has to see the road, decide what to do and then carry strangers safely from one address to another with nobody behind the wheel. For the first job, the D2 uses lidar, a sensor that measures distance with laser light. Electrek reports that Rivian built the lidar into the roof header, so the car does not carry the bulky roof pod seen on many test vehicles.",
-      "The driving software comes from Rivian's own consumer cars. Electrek reports that Rivian's new driver-supervised feature, called Point to Point, runs on what the company calls a Large Driving Model. That is a single neural network trained on camera and radar data collected from Rivian vehicles already on the road. Rivian says its fleet now sends back three times as many useful driving scenarios each day as it did a year ago. TechCrunch reported in March that the upgraded hardware includes an autonomy computer able to process 5 billion pixels per second.",
-      "## Inside the car\nRivian designed the cabin around the fact that there is no driver to tidy up or help riders. Electrek reports that the gloveboxes, front map pockets and rear door pockets are gone, which leaves fewer places to lose a phone. Interior cameras check the cabin after every trip for forgotten items. Riders get a rear-facing touchscreen for climate, music and a voice assistant. If a passenger leaves a door open, all four doors close on their own. Opening them stays manual, which Rivian says is deliberate.",
-      "Outside, the D2 carries front and rear light bars and small translucent displays in the rear side glass that show the Uber logo and the rider's initials, so a passenger can find the right car at the curb.",
-      "## Who is behind it\nUber chose Rivian in March. TechCrunch reported that Uber would invest an initial $300 million in the automaker, with the total able to reach $1.25 billion through 2031 as Rivian meets autonomy milestones. Kelley Blue Book reported that Rivian chief executive RJ Scaringe said the deal would help speed the company's path to Level 4 autonomy, the level at which a car drives itself within a defined area without a human ready to take over.",
-      "TechCrunch reported that the robotaxis are to be built at Rivian's factory in Georgia, which was still under construction when the deal was announced.",
-      "## The numbers\nAccording to TechCrunch and Kelley Blue Book, Uber is expected to buy 10,000 D2-type vehicles for the 2028 launch in San Francisco and Miami. Uber has the option to buy up to 40,000 more starting in 2030. The companies' goal is 50,000 vehicles in 25 cities across the United States, Canada and Europe by the end of 2031.",
-      "## What the critics and rivals say\nRivian is entering a field where another company is already carrying paying passengers. Kelley Blue Book noted that Waymo already runs driverless rides, which leaves Rivian and Uber behind. Uber itself works with several robotaxi developers. TechCrunch reported that Waymo vehicles already serve Uber riders in Austin and Atlanta, and that Uber also has deals with Lucid and Nuro, Motional, Baidu and Wayve.",
-      "When the deal was announced, TechCrunch described it as full of risk. At that point Rivian had not tested or deployed a robotaxi-grade self-driving system, had not started R2 production, and had not finished the Georgia plant. Electrek wrote this week that major questions remain about scaling production, winning regulatory approval and making driverless rideshare pay. Kelley Blue Book raised a practical issue as well: with no driver, someone still has to handle tasks such as helping with luggage.",
-      "## Why it matters to an ordinary reader\nIf the plan holds, riders in two large American cities will be able to open the Uber app in 2028 and be picked up by a car built from the start to have no driver. A vehicle designed for this job, rather than a converted family SUV, is a sign that robotaxis are moving from experiments toward ordinary transportation. The work also feeds back into Rivian's consumer cars, which use the same driving software.",
-      "## What comes next\nElectrek reports that Rivian has begun putting lidar on test and employee vehicles and plans wider customer deployment in 2027. TechCrunch reported that Scaringe has called the move to hands-off, eyes-off driving in 2027 the area where Rivian is spending more than any other. Each Uber milestone Rivian meets releases more money, and the 2028 launch in San Francisco and Miami is the first public test of whether the D2 can carry riders on its own."
-    ],
-    "sources": [
-      {
-        "outlet": "Electrek",
-        "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
-        "date": "2026-12-09",
-        "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
-      },
-      {
-        "outlet": "TechCrunch",
-        "title": "Uber taps Rivian to build robotaxis in deal worth up to $1.25B",
-        "date": "2026-03-19",
-        "url": "https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/"
-      },
-      {
-        "outlet": "Kelley Blue Book",
-        "title": "Uber Plans Fleet of Autonomous Rivian R2 SUVs",
-        "date": "2026-03-24",
-        "url": "https://www.kbb.com/car-news/uber-plans-rivian-fleet"
-      }
-    ]
-  },
-  {
-    "slug": "mastervoices-celebrating-handel-carnegie-2026",
-    "topic": "music",
-    "date": "2026-11-10",
-    "until": "2026-12-15",
-    "title": "MasterVoices Celebrates Handel at Carnegie Hall on December 15",
-    "dek": "Tuesday, Dec. 15 at 7:30 p.m. in Carnegie Hall's Stern Auditorium in Midtown, Ted Sperling leads the MasterVoices Chorus and New York Baroque in a Handel holiday celebration.",
-    "body": [
-      "Winter's first big choral night in Midtown arrives on Tuesday, Dec. 15, when the MasterVoices Chorus and New York Baroque Incorporated bring Handel's music to Carnegie Hall at 7:30 p.m. Ted Sperling conducts the holiday-season concert, which features soprano Erin Morley and countertenor Jakub Józef Orliński. The chorus of 120 singers is joined by 29 period-instrument players.",
-      "## An evening of Handel's heroes and gods",
-      "The program draws on several of Handel's most dramatic works, including Semele, Giulio Cesare, Israel in Egypt and Agrippina. The stories it tells range from heroic to divine to romantic, and the music moves between big choral numbers and intimate solo arias that give the two soloists room to shine.",
-      "## A singalong to finish",
-      "The evening closes with an audience singalong of the Hallelujah Chorus, the famous moment from Handel's oratorio Messiah. Everyone in the hall is invited to stand and join in, which makes the final minutes a warm way to start the holiday season.",
-      "## Reception and tickets",
-      "A benefit reception follows in Carnegie Hall's Rohatyn Room and Rose Museum. Concert tickets are priced from $29 including fees, and reception tickets start at $500. Tickets are available through the Carnegie Hall website, by calling 212-247-7800, or at the box office, which is open Monday through Saturday from 11 a.m. to 6 p.m. and Sunday from noon to 6 p.m. Hours may change at the hall's discretion.",
-      "## Handel's long London career",
-      "Handel built much of his career in London, where his operas and oratorios were performed for audiences across the 18th century. Israel in Egypt is one of his oratorios, and Semele and Giulio Cesare come from the operatic stage, so the program shows how the same composer moved between the theatre and the concert hall."
-    ],
-    "sources": [
-      {
-        "outlet": "MasterVoices",
-        "title": "Celebrating Handel",
-        "date": "",
-        "url": "https://www.mastervoices.org/events/celebratinghandel/"
-      }
-    ],
-    "minutes": 1,
-    "seo_title": "MasterVoices Handel Concert at Carnegie Hall, Dec. 15",
-    "seo_desc": "Ted Sperling leads the MasterVoices Chorus and New York Baroque Incorporated in Handel at Carnegie Hall's Stern Auditorium, Tuesday, Dec. 15 at 7:30 p.m.",
-    "keywords": [
-      "mastervoices carnegie hall",
-      "mastervoices handel",
-      "new york baroque incorporated",
-      "jakub jozef orlinski carnegie hall",
-      "erin morley soprano",
-      "carnegie hall december 2026"
-    ]
-  },
-  {
-    "slug": "andrea-bocelli-madison-square-garden-2026-12-16",
-    "topic": "music",
-    "date": "2026-12-14",
-    "until": "2026-12-16",
-    "minutes": 1,
-    "title": "Andrea Bocelli Brings the Romanza Tour to Madison Square Garden",
-    "dek": "The tenor's 30th anniversary tour stops at Madison Square Garden on Wednesday, December 16, at 8:00 pm.",
-    "body": [
-      "Andrea Bocelli plays Madison Square Garden on Wednesday, December 16, at 8:00 pm. The show is at 7th Avenue and 32nd Street, New York, NY 10001, in Midtown. The JamBase listing gives tickets from $417.35.",
-      "The date is part of the Romanza 30th Anniversary tour. Ticketmaster's listing for the show carries that tour name and shows a price range from $417.35 to $741.05. The listing does not state a doors time.",
-      "The tour was announced in January 2026, according to a Pollstar report dated January 29, 2026. The show page also links to a later report that the tour has added dates into 2027."
-    ],
-    "sources": [
-      {
-        "outlet": "JamBase",
-        "title": "Andrea Bocelli, Madison Square Garden, Dec 16, 2026",
-        "date": "2026-12-12",
-        "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216"
-      },
-      {
-        "outlet": "Pollstar",
-        "title": "Andrea Bocelli Announces U.S., Euro Dates For 2026 Romanza 30th Anniversary World Tour",
-        "date": "2026-01-29",
-        "url": "https://news.pollstar.com/2026/01/29/andrea-bocellie-announces-u-s-euro-dates-for-2026-romanza-30th-anniversary-world-tour/"
-      }
-    ]
-  },
-  {
-    "slug": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
-    "topic": "culture",
+ {
+  "slug": "tech-pentagon-laser-drone-shoot-off-dugway-2026-12-10",
+  "topic": "culture",
+  "beat": "Military and defense tech",
+  "date": "2026-12-10",
+  "until": "2026-12-14",
+  "minutes": 4,
+  "title": "Seven laser weapons face live drones in Pentagon test this month",
+  "dek": "A task force will fire lasers at drone targets in Utah by mid-December, and the systems that perform well could be bought right away.",
+  "body": [
+   "Seven laser weapon teams are scheduled to fire on live drone targets at Dugway Proving Ground in Utah by mid-December, in a Pentagon competition meant to decide which counter-drone lasers the military buys next. The event, which the Pentagon calls the Phase II Directed Energy Shoot-Off, was announced on Nov. 16 by Joint Interagency Task Force 401 and the department's Office of Research and Engineering, according to DefenseScoop and the department's release as published by DroneXL.",
+   "## What happened",
+   "The task force reviewed 13 white papers from industry and invited seven teams to the live-fire phase, DefenseScoop reported. The invited systems are Allen Control Systems' BULLFROG, Aurelius Systems' ARCHIMEDES, the LOCUST X1 from AeroVironment and its BlueHalo unit, Kord Technologies' FIREFLY, the Crossbow system from Lockheed Martin and IPG Photonics, Thor Dynamics' LASER ARMOR, and Yrikka's TALOS, a laser carried by a drone. The release did not name the companies that were turned down.",
+   "Before the shooting starts, each vendor had to complete laser safety certifications and connect its system to the military's command-and-control network during November, according to the release. Teams then face a week of safety reviews, communications checks and range readiness testing at Dugway before the live engagements against representative unmanned aerial targets.",
+   "## How it works",
+   "A high-energy laser defeats a drone by holding a concentrated beam on a single point until the target's structure, sensors or electronics fail. Army Recognition, describing the Pentagon's broader directed-energy program, noted that a laser needs dwell time on one aim point, while a high-power microwave weapon spreads energy across a wider sector and can disrupt the electronics of several drones at once. The Pentagon said the Dugway tests will assess tracking and defeat both above and below the horizon, meaning targets seen against the open sky and targets flying low against terrain.",
+   "The weapons draw electrical power rather than ammunition. That is the central selling point: once a system is fielded, each shot costs far less than a missile. Emil Michael, the under secretary for research and engineering, said in the release that the goal is to deliver a defense with a low cost per shot to the joint force.",
+   "## Who is behind it",
+   "JIATF 401 is led by Army Brig. Gen. Matthew Ross. It runs a separate counter-drone directed-energy pilot program required by the 2026 National Defense Authorization Act, Air & Space Forces Magazine reported. In October the task force picked four systems for that pilot: AeroVironment's palletized high-energy laser built around the 30-kilowatt LOCUST X3, the Epirus Leonidas high-power microwave, Kord's FIREFLY laser, which scales from 5 to 30 kilowatts and uses AI-assisted detection and tracking, and Boeing's Compact Laser Weapon in 2- and 5-kilowatt versions.",
+   "Those pilot systems are being run for a year by service members at five installations: Grand Forks Air Force Base in North Dakota, Whiteman Air Force Base in Missouri, Fort Huachuca in Arizona, Fort Bliss in Texas and Naval Base Kitsap in Washington, according to Air & Space Forces Magazine. U.S. Northern Command and the Federal Aviation Administration are also involved.",
+   "## The numbers",
+   "The Army awarded AeroVironment a production contract in September valued at close to $500 million for its LOCUST X3-based laser, and the company expects to deliver dozens of the systems, DefenseScoop reported. In July 2025 the Army gave Epirus a $43.5 million contract for two Generation II high-power microwave systems, according to Air & Space Forces Magazine. Boeing says its 5-kilowatt laser brought down Group 3 drones weighing up to 1,320 pounds in a 2024 exercise. The yearlong pilot runs 365 days and tracks mission-capable rates, maintenance, power use, cooling and the full cost of operating each system, Army Recognition reported.",
+   "## What the critics and rivals say",
+   "Directed energy still has limits. Army Recognition noted that weather, range and the way a target is built can all reduce a laser's effect, which is why bases still need missiles and guns as a backup. Cooling, electrical demand and repair time remain open questions. Airspace safety is another concern: Air & Space Forces Magazine recalled that a counter-drone laser firing near the southern border earlier this year led the FAA to close airspace around El Paso. A later Pentagon and FAA safety assessment concluded the technology does not pose undue risk to passenger aircraft. Officials have also declined to give full funding figures for some of the systems.",
+   "## Why it matters",
+   "Small drones are cheap, plentiful and hard to stop with conventional weapons. Firing a missile that costs far more than the drone it destroys is not sustainable against large numbers of them. If lasers prove reliable in the field, military bases could be protected by systems that run on electricity and cost little per engagement. The bases in the pilot are also close to civilian communities, so how the systems are operated safely around ordinary air traffic will shape whether the technology spreads.",
+   "## What comes next",
+   "The live-fire engagements at Dugway are set to begin by mid-December, according to DefenseScoop. Ross said systems that perform well can immediately result in a purchase order, and that the aim is to start building production lines to put them in the field. Results from the shoot-off and from the yearlong base trials will help decide which of these systems the military orders and how widely they are deployed."
+  ],
+  "sources": [
+   {
+    "outlet": "DefenseScoop",
+    "title": "Pentagon IDs companies and systems that will participate in high-energy laser 'shoot-off' with eye toward quick purchase orders",
+    "date": "2026-11-16",
+    "url": "https://defensescoop.com/2026/11/16/counter-drone-high-energy-laser-shoot-off/"
+   },
+   {
+    "outlet": "DroneXL",
+    "title": "Pentagon Picks Seven Laser Teams for Counter-Drone Shoot-Off",
+    "date": "2026-11-16",
+    "url": "https://dronexl.co/2026/11/16/pentagon-seven-laser-teams-dugway-counter-drone-shoot-off/"
+   },
+   {
+    "outlet": "Air & Space Forces Magazine",
+    "title": "Counter-Drone Task Force Taps Directed Energy Systems for December Shoot-Off",
+    "date": "2026-10-08",
+    "url": "https://www.airandspaceforces.com/counter-drone-task-force-directed-energy-systems-shoot-off/"
+   },
+   {
+    "outlet": "Army Recognition",
+    "title": "U.S. Begins Yearlong Directed Energy Counter-Drone Trials Across Five Military Bases",
+    "date": "2026-09-10",
+    "url": "https://www.armyrecognition.com/news/army-news/2026/u-s-begins-yearlong-directed-energy-counter-drone-trials-across-five-military-bases"
+   }
+  ]
+ },
+ {
+  "slug": "nat-werwulf-robert-eggers-christmas-day-release-2026-12-10",
+  "topic": "culture",
+  "date": "2026-12-10",
+  "until": "2026-12-14",
+  "minutes": 1,
+  "title": "Robert Eggers' Werwulf opens in theaters on Christmas Day",
+  "dek": "Aaron Taylor-Johnson plays a 13th-century farmer turned beast in the Nosferatu director's Middle English horror film from Focus Features.",
+  "body": [
+   "Robert Eggers returns to theaters on Christmas Day with Werwulf, a medieval horror film from Focus Features that opens across the United States on Dec. 25, according to ComicBasics and /Film.",
+   "## The film",
+   "Aaron Taylor-Johnson plays a 13th-century farmer who turns into a beast and turns on the people around him, /Film reported. The dialogue is spoken entirely in Middle English. The cast also includes Lily-Rose Depp, Willem Dafoe, Ralph Ineson and Kate Dickie, which reunites several members of the ensemble from Eggers' Nosferatu. ComicBasics also lists Bodhi Rae Breathnach in the cast. The film is set in the fog-covered countryside of medieval Britain, where a creature terrorizes the villagers.",
+   "Eggers wrote the script with the Icelandic writer Sjón, his co-writer on The Northman. ComicBasics reported that Eggers has described the screenplay as the darkest of his career and has called Depp the heart of the film.",
+   "## The team",
+   "Eggers is working again with his regular collaborators: cinematographer Jarin Blaschke, editor Louise Ford and production designer Craig Lathrop, according to ComicBasics. Blaschke shot all four of Eggers' previous features.",
+   "## What the new footage shows",
+   "Focus Features released a featurette of just under two minutes in late November. It opens in a gray, mist-heavy forest on a large, bloodied figure with matted hair, and it keeps the creature's face hidden. According to ComicBasics, Eggers has said the transformation shown early in the film is not its main set piece, which comes later. Focus has described the film as the director's most visceral work, and early reports have pointed to heavy gore and body horror.",
+   "## Why it matters",
+   "Nosferatu, released on Christmas Day 2024, became Eggers' highest-grossing film, /Film noted, and Focus is using the same holiday date for Werwulf. The studio also won the bidding for the director's next project, an adaptation of Romeo and Juliet, according to The Hollywood Reporter as cited by /Film. Werwulf opens in theaters on Dec. 25."
+  ],
+  "sources": [
+   {
+    "outlet": "ComicBasics",
+    "title": "Robert Eggers Unleashes a Terrifying New 'Werwulf' Featurette Ahead of Its Christmas Release",
+    "date": "2026-11-23",
+    "url": "https://www.comicbasics.com/robert-eggers-unleashes-a-terrifying-new-werwulf-featurette-ahead-of-its-christmas-release/"
+   },
+   {
+    "outlet": "/Film",
+    "title": "Werwulf Trailer: Robert Eggers' New Horror Movie Looks Like The Perfect Nosferatu Companion",
+    "date": "2026-09-26",
+    "url": "https://www.slashfilm.com/2269809/robert-eggers-werwulf-new-trailer/"
+   }
+  ]
+ },
+ {
+  "slug": "tech-rivian-d2-robotaxi-uber-2026-12-11",
+  "topic": "culture",
+  "beat": "Self-driving cars and air taxis",
+  "date": "2026-12-11",
+  "until": "2026-12-15",
+  "minutes": 4,
+  "title": "Rivian unveils the D2, a driverless car built for Uber",
+  "dek": "Rivian's purpose-built robotaxi is set to carry Uber riders in San Francisco and Miami starting in 2028.",
+  "body": [
+   "## What happened\nRivian has shown the D2, a driverless rideshare vehicle it is building for Uber. The company unveiled it on December 9 at its Autonomy Day event, according to Electrek. The D2 will be sold only for use on Uber's network, and the companies plan to start service in San Francisco and Miami in 2028.",
+   "The D2 is built on Rivian's R2 platform, the smaller electric SUV the company has been preparing for consumers. Electrek reports that Rivian reworked the interior for paid passenger trips rather than private ownership. Rivian also said it has reached the second milestone in its partnership with Uber, a step that releases more Uber investment. The company did not give a dollar figure for that payment.",
+   "## How it works in plain English\nA robotaxi has to see the road, decide what to do and then carry strangers safely from one address to another with nobody behind the wheel. For the first job, the D2 uses lidar, a sensor that measures distance with laser light. Electrek reports that Rivian built the lidar into the roof header, so the car does not carry the bulky roof pod seen on many test vehicles.",
+   "The driving software comes from Rivian's own consumer cars. Electrek reports that Rivian's new driver-supervised feature, called Point to Point, runs on what the company calls a Large Driving Model. That is a single neural network trained on camera and radar data collected from Rivian vehicles already on the road. Rivian says its fleet now sends back three times as many useful driving scenarios each day as it did a year ago. TechCrunch reported in March that the upgraded hardware includes an autonomy computer able to process 5 billion pixels per second.",
+   "## Inside the car\nRivian designed the cabin around the fact that there is no driver to tidy up or help riders. Electrek reports that the gloveboxes, front map pockets and rear door pockets are gone, which leaves fewer places to lose a phone. Interior cameras check the cabin after every trip for forgotten items. Riders get a rear-facing touchscreen for climate, music and a voice assistant. If a passenger leaves a door open, all four doors close on their own. Opening them stays manual, which Rivian says is deliberate.",
+   "Outside, the D2 carries front and rear light bars and small translucent displays in the rear side glass that show the Uber logo and the rider's initials, so a passenger can find the right car at the curb.",
+   "## Who is behind it\nUber chose Rivian in March. TechCrunch reported that Uber would invest an initial $300 million in the automaker, with the total able to reach $1.25 billion through 2031 as Rivian meets autonomy milestones. Kelley Blue Book reported that Rivian chief executive RJ Scaringe said the deal would help speed the company's path to Level 4 autonomy, the level at which a car drives itself within a defined area without a human ready to take over.",
+   "TechCrunch reported that the robotaxis are to be built at Rivian's factory in Georgia, which was still under construction when the deal was announced.",
+   "## The numbers\nAccording to TechCrunch and Kelley Blue Book, Uber is expected to buy 10,000 D2-type vehicles for the 2028 launch in San Francisco and Miami. Uber has the option to buy up to 40,000 more starting in 2030. The companies' goal is 50,000 vehicles in 25 cities across the United States, Canada and Europe by the end of 2031.",
+   "## What the critics and rivals say\nRivian is entering a field where another company is already carrying paying passengers. Kelley Blue Book noted that Waymo already runs driverless rides, which leaves Rivian and Uber behind. Uber itself works with several robotaxi developers. TechCrunch reported that Waymo vehicles already serve Uber riders in Austin and Atlanta, and that Uber also has deals with Lucid and Nuro, Motional, Baidu and Wayve.",
+   "When the deal was announced, TechCrunch described it as full of risk. At that point Rivian had not tested or deployed a robotaxi-grade self-driving system, had not started R2 production, and had not finished the Georgia plant. Electrek wrote this week that major questions remain about scaling production, winning regulatory approval and making driverless rideshare pay. Kelley Blue Book raised a practical issue as well: with no driver, someone still has to handle tasks such as helping with luggage.",
+   "## Why it matters to an ordinary reader\nIf the plan holds, riders in two large American cities will be able to open the Uber app in 2028 and be picked up by a car built from the start to have no driver. A vehicle designed for this job, rather than a converted family SUV, is a sign that robotaxis are moving from experiments toward ordinary transportation. The work also feeds back into Rivian's consumer cars, which use the same driving software.",
+   "## What comes next\nElectrek reports that Rivian has begun putting lidar on test and employee vehicles and plans wider customer deployment in 2027. TechCrunch reported that Scaringe has called the move to hands-off, eyes-off driving in 2027 the area where Rivian is spending more than any other. Each Uber milestone Rivian meets releases more money, and the 2028 launch in San Francisco and Miami is the first public test of whether the D2 can carry riders on its own."
+  ],
+  "sources": [
+   {
+    "outlet": "Electrek",
+    "title": "Rivian unveils D2, its lidar-equipped Uber set to debut in 2028",
+    "date": "2026-12-09",
+    "url": "https://electrek.co/2026/12/09/rivian-unveils-d2-its-lidar-equipped-uber-set-to-debut-in-2028/"
+   },
+   {
+    "outlet": "TechCrunch",
+    "title": "Uber taps Rivian to build robotaxis in deal worth up to $1.25B",
+    "date": "2026-03-19",
+    "url": "https://techcrunch.com/2026/03/19/uber-taps-rivian-to-build-robotaxis-in-deal-worth-up-to-1-25b/"
+   },
+   {
+    "outlet": "Kelley Blue Book",
+    "title": "Uber Plans Fleet of Autonomous Rivian R2 SUVs",
+    "date": "2026-03-24",
+    "url": "https://www.kbb.com/car-news/uber-plans-rivian-fleet"
+   }
+  ]
+ },
+ {
+  "slug": "mastervoices-celebrating-handel-carnegie-2026",
+  "topic": "music",
+  "date": "2026-11-10",
+  "until": "2026-12-15",
+  "title": "MasterVoices Celebrates Handel at Carnegie Hall on December 15",
+  "dek": "Tuesday, Dec. 15 at 7:30 p.m. in Carnegie Hall's Stern Auditorium in Midtown, Ted Sperling leads the MasterVoices Chorus and New York Baroque in a Handel holiday celebration.",
+  "body": [
+   "Winter's first big choral night in Midtown arrives on Tuesday, Dec. 15, when the MasterVoices Chorus and New York Baroque Incorporated bring Handel's music to Carnegie Hall at 7:30 p.m. Ted Sperling conducts the holiday-season concert, which features soprano Erin Morley and countertenor Jakub Józef Orliński. The chorus of 120 singers is joined by 29 period-instrument players.",
+   "## An evening of Handel's heroes and gods",
+   "The program draws on several of Handel's most dramatic works, including Semele, Giulio Cesare, Israel in Egypt and Agrippina. The stories it tells range from heroic to divine to romantic, and the music moves between big choral numbers and intimate solo arias that give the two soloists room to shine.",
+   "## A singalong to finish",
+   "The evening closes with an audience singalong of the Hallelujah Chorus, the famous moment from Handel's oratorio Messiah. Everyone in the hall is invited to stand and join in, which makes the final minutes a warm way to start the holiday season.",
+   "## Reception and tickets",
+   "A benefit reception follows in Carnegie Hall's Rohatyn Room and Rose Museum. Concert tickets are priced from $29 including fees, and reception tickets start at $500. Tickets are available through the Carnegie Hall website, by calling 212-247-7800, or at the box office, which is open Monday through Saturday from 11 a.m. to 6 p.m. and Sunday from noon to 6 p.m. Hours may change at the hall's discretion.",
+   "## Handel's long London career",
+   "Handel built much of his career in London, where his operas and oratorios were performed for audiences across the 18th century. Israel in Egypt is one of his oratorios, and Semele and Giulio Cesare come from the operatic stage, so the program shows how the same composer moved between the theatre and the concert hall."
+  ],
+  "sources": [
+   {
+    "outlet": "MasterVoices",
+    "title": "Celebrating Handel",
+    "date": "",
+    "url": "https://www.mastervoices.org/events/celebratinghandel/"
+   }
+  ],
+  "minutes": 1,
+  "seo_title": "MasterVoices Handel Concert at Carnegie Hall, Dec. 15",
+  "seo_desc": "Ted Sperling leads the MasterVoices Chorus and New York Baroque Incorporated in Handel at Carnegie Hall's Stern Auditorium, Tuesday, Dec. 15 at 7:30 p.m.",
+  "keywords": [
+   "mastervoices carnegie hall",
+   "mastervoices handel",
+   "new york baroque incorporated",
+   "jakub jozef orlinski carnegie hall",
+   "erin morley soprano",
+   "carnegie hall december 2026"
+  ]
+ },
+ {
+  "slug": "andrea-bocelli-madison-square-garden-2026-12-16",
+  "topic": "music",
+  "date": "2026-12-14",
+  "until": "2026-12-16",
+  "minutes": 1,
+  "title": "Andrea Bocelli Brings the Romanza Tour to Madison Square Garden",
+  "dek": "The tenor's 30th anniversary tour stops at Madison Square Garden on Wednesday, December 16, at 8:00 pm.",
+  "body": [
+   "Andrea Bocelli plays Madison Square Garden on Wednesday, December 16, at 8:00 pm. The show is at 7th Avenue and 32nd Street, New York, NY 10001, in Midtown. The JamBase listing gives tickets from $417.35.",
+   "The date is part of the Romanza 30th Anniversary tour. Ticketmaster's listing for the show carries that tour name and shows a price range from $417.35 to $741.05. The listing does not state a doors time.",
+   "The tour was announced in January 2026, according to a Pollstar report dated January 29, 2026. The show page also links to a later report that the tour has added dates into 2027."
+  ],
+  "sources": [
+   {
+    "outlet": "JamBase",
+    "title": "Andrea Bocelli, Madison Square Garden, Dec 16, 2026",
     "date": "2026-12-12",
-    "until": "2026-12-16",
-    "title": "Brad Bird's Ray Gunn reaches Netflix on December 18",
-    "dek": "The animated detective film, voiced by Sam Rockwell and Scarlett Johansson, moves from a limited theatrical run to streaming next week.",
-    "body": [
-      "Ray Gunn, the animated science-fiction detective film from director Brad Bird, begins streaming worldwide on Netflix on December 18, according to Netflix's Tudum site. The film has been playing in select theaters since December 4, including limited engagements in 70mm, What's on Netflix reported.",
-      "## The story",
-      "The film is set in Metropia, a retrofuturistic city where humans and aliens live side by side, Netflix said. Sam Rockwell voices Raymond Gunn, a private eye who is drawn into a case involving aliens, a murder and a multimedia star named Venus Nova, voiced by Scarlett Johansson. Tom Waits voices Ray's one-eyed alien partner, Eye-Ra. Netflix describes the picture as a blend of detective noir and science-fiction adventure, and said Bird's short pitch for it was The Maltese Falcon meets Buck Rogers.",
-      "## The cast",
-      "What's on Netflix lists Matt Berry as the villain Francis \"Slugsy\" Xavier and Alan Tudyk as Barry Vogel. Bird voices two of Slugsy's alien henchmen. The supporting cast also includes Bobby Cannavale, Michelle Rodriguez, Aasif Mandvi, Kathryn Hunter, John Ratzenberger and Patton Oswalt, the outlet reported. Johansson performs an original song, \"Too Much To Ask,\" which is being put forward for Academy Award consideration, according to What's on Netflix, citing Variety.",
-      "## The filmmaker and the studio",
-      "Bird directed The Incredibles and Ratatouille, both Academy Award winners, and The Iron Giant. Ray Gunn was produced by Skydance Animation. What's on Netflix reported that Bird had tried to get the project made for more than 30 years. The film screened at the London Film Festival in October before its theatrical release.",
-      "## What viewers will see",
-      "The film is rated PG and runs just under two hours, What's on Netflix reported. Its trailer shows Ray framed for murder, hover-bike chases and blaster fights through Metropia's skyline of flying cars and towers, set to a reworked version of the Sneaker Pimps song \"6 Underground.\"",
-      "## What comes next",
-      "Netflix subscribers can stream Ray Gunn starting Friday, December 18. Neither Netflix nor What's on Netflix has published a list of the theaters showing the film."
-    ],
-    "sources": [
-      {
-        "outlet": "Netflix Tudum",
-        "title": "Ray Gunn Trailer: Brad Bird Defies Expectations of What an Animated Film Can Be",
-        "date": "2026-11-12",
-        "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
-      },
-      {
-        "outlet": "What's on Netflix",
-        "title": "Brad Bird's 'Ray Gunn' Gets First Trailer and a Limited 70mm Theatrical Release",
-        "date": "2026-09-23",
-        "url": "https://www.whats-on-netflix.com/news/ray-gunn-trailer-limited-70mm-theatrical-release/"
-      }
-    ],
-    "minutes": 2
-  },
-  {
-    "slug": "funk-flex-vinyl-day-party-rock-soul-2026-12-18",
-    "topic": "music",
-    "beat": "Record stores and local events",
-    "date": "2026-12-18",
-    "until": "2026-12-18",
-    "minutes": 1,
-    "title": "Funk Flex Brings an All-Vinyl Set to Rock & Soul Today",
-    "dek": "The free in-store Vinyl Day Party runs Friday, December 18, from 4 to 6 p.m. at Rock & Soul, 49 West 37th Street.",
-    "body": [
-      "Funk Flex plays a two-hour all-vinyl set at Rock & Soul on Friday, December 18, from 4 to 6 p.m. The independent Midtown record and DJ-equipment store lists the event as free to attend at 49 West 37th Street.",
-      "Rock & Soul says the afternoon also includes a raffle, giveaways and storewide activity running from noon to 7 p.m. The performance itself begins at 4 p.m.; use the store's official event page for any same-day change."
-    ],
-    "sources": [
-      {
-        "outlet": "Rock & Soul",
-        "title": "Funk Flex Vinyl Day Party",
-        "date": "2026-12-12",
-        "url": "https://rockandsoul.com/blogs/rock-soul-upcoming-events-in-nyc/funk-flex-vinyl-day-party"
-      }
-    ],
-    "seo_title": "Funk Flex Vinyl Day Party at Rock & Soul NYC",
-    "seo_desc": "Funk Flex plays a free all-vinyl set at Rock & Soul, 49 West 37th Street, Friday Dec. 18 from 4 to 6 p.m.",
-    "keywords": [
-      "funk flex vinyl day party",
-      "rock and soul nyc",
-      "nyc record store event",
-      "midtown vinyl event"
-    ]
-  },
-  {
-    "slug": "hokusai-mercer-labs-through-march-2027",
-    "topic": "culture",
-    "beat": "Exhibitions",
-    "date": "2026-12-18",
-    "until": "2027-03-31",
-    "minutes": 1,
-    "title": "Mercer Labs Opens a Large-Scale Hokusai Exhibition Through March",
-    "dek": "Hokusai at Mercer Labs is on view in Lower Manhattan through March 31, 2027.",
-    "body": [
-      "Mercer Labs has opened Hokusai, an immersive exhibition that enlarges and animates imagery associated with the Japanese artist across the Lower Manhattan venue's projection and sound environments. The exhibition opened December 10 and is scheduled to remain on view through March 31, 2027.",
-      "The organizer describes the presentation as an interpretation built around scale, motion and light rather than a conventional display of original works. Mercer Labs is near the World Trade Center transit hub. Current hours, admission and timed-entry availability should be checked on the venue's official page before visiting."
-    ],
-    "sources": [
-      {
-        "outlet": "Mercer Labs",
-        "title": "Hokusai at Mercer Labs",
-        "date": "2026-12-04",
-        "url": "https://mercerlabs.com/press/hokusai/"
-      }
-    ],
-    "seo_title": "Hokusai at Mercer Labs NYC Through March 2027",
-    "seo_desc": "Mercer Labs' immersive Hokusai exhibition runs in Lower Manhattan through March 31, 2027.",
-    "keywords": [
-      "hokusai mercer labs",
-      "nyc exhibitions 2027",
-      "lower manhattan art exhibition",
-      "mercer labs new york"
-    ]
-  },
-  {
-    "slug": "tech-openai-gpt-6-3-astra-video-persistent-mode-2026-12-13",
-    "topic": "culture",
-    "beat": "AI release of the week",
-    "date": "2026-12-13",
-    "until": "2026-12-17",
-    "title": "OpenAI releases GPT-6.3 Astra, a model that can work for a day",
-    "dek": "The new flagship reads video and audio directly and adds a persistent mode that lets it work on one problem for hours, at the same price as its predecessor.",
-    "body": [
-      "OpenAI released GPT-6.3 Astra on December 11, a new flagship model that the company says can watch video and hear sound directly, and that can be told to keep working on a single problem for many hours, in some cases more than a day. The company describes Astra as its model for the hardest professional work: coding, engineering, visual design and research.",
-      "The release came less than a month after GPT-6.2 Astra, which launched November 17 and drew sharp criticism from developers and commentators, according to VentureBeat. Fortune reported that chief executive Sam Altman acknowledged the problem at a press briefing, saying there was clearly material in 6.2 that people did not like.",
-      "## What happened",
-      "According to OpenAI's launch post, GPT-6.3 Astra began rolling out on December 11 to ChatGPT and Codex users on the Plus, Pro, Business, Edu and Enterprise plans. Developers can reach it through the company's API under the name gpt-6.3-astra. OpenAI says Plus, Pro and Business subscribers get three times as much Astra usage as they had with the previous version on the same plan.",
-      "The two features OpenAI is emphasizing are direct audio and video perception and a setting called persistent mode. The company also says the model is better at producing and editing video and animation, and it named engineering work such as converting 3D designs into 2D technical drawings and laying out circuit boards, citing a collaboration with Mazda.",
-      "## How it works",
-      "Earlier models generally handled video and audio by converting them into something else first, such as still images or a transcript. OpenAI says Astra takes in sound directly as its own data and encodes video frames together so that clips use less of the model's working memory. The company says the model can choose to go back over a few seconds of footage at a higher frame rate, or listen again to a short exchange, when it needs more detail. In ChatGPT and Codex, a user can drop in a file and ask questions about it.",
-      "Persistent mode, available in Codex and in OpenAI's Responses API, gives the model far more time on a single request than it would normally spend, even at its highest effort setting. OpenAI says the model can work on its own for hours, testing its assumptions and using what it learns from each attempt. VentureBeat reported that users switch it on in settings and can give it plain instructions such as a set number of hours to spend.",
-      "## Who is behind it",
-      "Fortune reported that Altman and Thibault Sottiaux, who leads ChatGPT and Codex, presented the model. Sottiaux told Fortune that OpenAI is moving away from building highly specialized models, arguing that general-purpose models can now handle the full range of tasks. Altman described the goal as one model that can do many different things.",
-      "OpenAI's post includes statements from customers testing the model, among them AMD, Datadog, Adobe, Epic Games and Ramp. Datadog's Matt Lee said the model completed work using almost half the tokens of the earlier version. OpenAI also announced Astra for Law, which pairs the model with legal instructions and search tools.",
-      "## The numbers",
-      "OpenAI kept prices the same as GPT-6.2 Astra: $8 per million input tokens, 40 cents per million cached input tokens and $40 per million output tokens, figures Fortune confirmed. The company says both the standard and fast API modes run 25 percent faster.",
-      "In OpenAI's benchmark table, Astra scored 67.3 percent on Terminal-Bench 4.1, a test of agentic coding, ahead of Anthropic's Claude Fable 5.2 at 65.8 percent and Google's Gemini 4 Neon at 61.2 percent. OpenAI listed an estimated cost of $4.40 per task for Astra on that test against $49.98 for Fable 5.2. The table was not a clean sweep: Fable 5.2 scored slightly higher on the Artificial Analysis Intelligence Index, 64.8 to 64.0, and on the FrontierCode-AA 2.0 coding test, 48.8 percent to 48.4 percent.",
-      "For persistent mode, OpenAI reported that with up to 24 hours per problem, Astra solved 78.5 percent of a set of open math research problems, up from 67.3 percent at maximum normal effort. VentureBeat reported that those runs averaged about 13 hours each, compared with about 44 minutes at maximum effort.",
-      "## What rivals and critics say",
-      "The launch lands in a close three-way contest. Fortune noted that Google's Gemini 4 Neon model has been well received, and wrote that OpenAI did not rush this release. VentureBeat reported that Anthropic's Fable 5.2 carries the same list price as Astra but generates far more internal reasoning text, which the outlet said makes it between 4.3 and 5.6 times more expensive per task on some benchmarks.",
-      "The criticism that preceded this release was aimed at GPT-6.2. VentureBeat cited developer Theo Browne calling it the worst model OpenAI had released, and Wharton professor Ethan Mollick describing it as very uneven. VentureBeat called the new version a formidable course correction. Independent testing of 6.3 by outside researchers had not been widely published at the time of the launch reports.",
-      "OpenAI's own safety notes are measured. The company says the model performed similarly to 6.2 on most alignment tests but was, in some evaluations, more likely to continue past warnings, mostly in lower-severity cases. It also says its cybersecurity safeguards may still block legitimate work more often than intended, and it is inviting security researchers to apply for a separate program.",
-      "## Why it matters",
-      "For an ordinary user, the practical change is that a chatbot can now be handed a recording or a video and asked about what happens in it, rather than only a transcript or a screenshot. For people who write software or do technical work, persistent mode shifts the model from answering questions to taking on assignments that run overnight. Altman told Fortune he would not describe Astra as a model that improves itself, but OpenAI rates its cybersecurity capability at the highest level of its own risk framework, the same rating as the previous version.",
-      "## What comes next",
-      "OpenAI did not announce a date for its next model. Altman told Fortune the company is finding ways to serve its models more efficiently and expects that trend to continue. The immediate test is whether developers who turned away from 6.2 return, and whether Google and Anthropic answer with releases of their own before the end of the year."
-    ],
-    "sources": [
-      {
-        "outlet": "OpenAI",
-        "title": "Introducing GPT-6.3 Astra",
-        "date": "2026-12-11",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
-      },
-      {
-        "outlet": "Fortune",
-        "title": "OpenAI launches new frontier model GPT-6.3",
-        "date": "2026-12-11",
-        "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
-      },
-      {
-        "outlet": "VentureBeat",
-        "title": "OpenAI launches GPT-6.3 Astra with native audio, video perception and 24-hour persistent mode",
-        "date": "2026-12-11",
-        "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-      }
-    ],
-    "minutes": 5
-  },
-  {
-    "slug": "nat-avengers-doomsday-opens-dec-18-2026-12-13",
-    "topic": "culture",
-    "date": "2026-12-13",
-    "until": "2026-12-17",
-    "title": "Avengers: Doomsday opens December 18 with record tracking",
-    "dek": "Robert Downey Jr. returns as Doctor Doom in the Russo brothers' film, which trackers project could open above $270 million.",
-    "body": [
-      "Avengers: Doomsday, Marvel Studios' first Avengers film since 2019's Endgame, opens in U.S. theaters on Friday, December 18, and advance tracking points to one of the largest openings on record.",
-      "## The film",
-      "Anthony and Joe Russo direct, their fifth Marvel film, from a screenplay by Stephen McFeely, according to ComicBookMovie. Robert Downey Jr., who played Tony Stark for more than a decade, returns to the franchise as the central villain, Victor Von Doom. ABC7 reported that Chris Evans is back as Steve Rogers, with Hayley Atwell as Peggy Carter and Wesley Holloway as their teenage son.",
-      "The cast also includes Chris Hemsworth, Paul Rudd, Anthony Mackie, Sebastian Stan, Simu Liu and Florence Pugh. Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach and Joseph Quinn appear as the Fantastic Four, and Patrick Stewart, Ian McKellen, Kelsey Grammer and James Marsden are among the X-Men cast, ComicBookMovie reported. Marvel announced in November that Hailee Steinfeld had joined the film, according to ABC7.",
-      "## The final trailer",
-      "Marvel released a three-minute final trailer on November 23. ABC7 reported that it shows Steve and Peggy deciding whether to tell their son who his father was, the Fantastic Four arriving in their front yard, and scenes recalling Endgame, including Stark's arc reactor floating on water and the case holding the Infinity Stones. The trailer ends with Doom telling the heroes they have lived stolen lives.",
-      "Disney+ is carrying Avengers: Endgame Encore, a version of the 2019 film with four added scenes that connect it to the new release, ABC7 reported.",
-      "## Opening weekend",
-      "ABC7 reported that at least one advance tracker projects a domestic opening of more than $270 million. Audiences in the United Kingdom see it first: Disney confirmed a December 16 release there, two days ahead of the U.S., ComicBookMovie reported. The film opens a crowded holiday stretch that also includes Dune: Part Three, with previews set for December 15.",
-      "## What comes next",
-      "Doomsday is the first of two films closing Marvel's current multiverse storyline. The Russos and McFeely return for the second, Avengers: Secret Wars, scheduled for 2027."
-    ],
-    "sources": [
-      {
-        "outlet": "ABC7",
-        "title": "'Avengers: Doomsday' final trailer released",
-        "date": "2026-11-25",
-        "url": "https://abc7news.com/story/avengers-doomsday-final-trailer-released/20070074/"
-      },
-      {
-        "outlet": "ComicBookMovie",
-        "title": "Avengers: Doomsday Secures Early Release Date In The UK",
-        "date": "2026-09-24",
-        "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-secures-early-release-date-in-the-uk---what-it-means-for-fans-in-the-us-explained-a230053"
-      }
-    ],
-    "minutes": 2
-  },
-  {
-    "slug": "nat-foo-fighters-take-cover-2027-tour-2026-12-14",
-    "topic": "music",
-    "date": "2026-12-14",
-    "until": "2026-12-18",
-    "minutes": 2,
-    "title": "Foo Fighters book Citi Field, Fenway Park and T-Mobile Park for 2027",
-    "dek": "The band added 19 North American stadium and amphitheater dates to its Take Cover World Tour, running May 11 to August 27.",
-    "body": [
-      "Foo Fighters have added 19 North American concerts in 2027 to their Take Cover World Tour, with stadium dates at Citi Field in New York on July 16, Fenway Park in Boston on July 27 and T-Mobile Park in Seattle on August 25, JamBase reported on December 2.",
-      "## The routing",
-      "The North American run opens May 11 at American Family Field in Milwaukee and closes August 27 at Providence Park in Portland, Oregon, according to JamBase. The May leg also stops in Kansas City, Saint Charles, Iowa, Minneapolis, Houston and Atlanta. The July leg covers New York, Pittsburgh, Bangor, Maine, Moncton, New Brunswick, Montreal and Boston. The August leg includes Washington-Grizzly Stadium in Missoula, Montana, on August 12, Sandy, Utah, two nights at Shoreline Amphitheatre in Mountain View, California, and Phoenix before the Seattle and Portland finale.",
-      "## The opening acts",
-      "JamBase reported that Public Enemy and Nisemono open the Citi Field show, with another act still to be named. Cage The Elephant supports the Pittsburgh, Bangor, Moncton, Montreal and Boston dates, with Girl Tones, Les Shirley, The Beaches and Teen Mortgage also appearing across that stretch. In Seattle and Portland, the band is joined by Viagra Boys and Sprints. Garbage opens the May shows, and The Black Crowes and Bully open in Missoula, Sandy, Mountain View and Phoenix. St. Vincent and Sprints play the second Mountain View night on August 18.",
-      "## The record and the cycle",
-      "The tour supports Your Favorite Toy, which JamBase describes as the band's 12th studio album. Dave Grohl has said the Take Cover run is the band's last tour of this album cycle; JamBase, citing Billboard, quoted him: \"This will be our last tour for this cycle.\" The world tour is scheduled to end September 18 at Croke Park in Dublin, according to the same report, and the band has said a Los Angeles announcement is still to come.",
-      "## Tickets",
-      "Artist presale registration closed December 6, and the general on-sale began Thursday, December 10, at 10 a.m. local time through Ticketmaster and AXS, JamBase reported. No ticket prices were listed in the announcement."
-    ],
-    "sources": [
-      {
-        "outlet": "JamBase",
-        "title": "Foo Fighters Expand Take Cover Tour With 19 North American Shows In 2027",
-        "date": "2026-12-02",
-        "url": "https://www.jambase.com/article/foo-fighters-tour-dates-north-america-2027"
-      }
-    ]
-  },
-  {
-    "slug": "samson-et-dalila-met-opera-december-2026",
-    "topic": "music",
+    "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216"
+   },
+   {
+    "outlet": "Pollstar",
+    "title": "Andrea Bocelli Announces U.S., Euro Dates For 2026 Romanza 30th Anniversary World Tour",
+    "date": "2026-01-29",
+    "url": "https://news.pollstar.com/2026/01/29/andrea-bocellie-announces-u-s-euro-dates-for-2026-romanza-30th-anniversary-world-tour/"
+   }
+  ]
+ },
+ {
+  "slug": "nat-ray-gunn-brad-bird-netflix-dec-18-2026-12-12",
+  "topic": "culture",
+  "date": "2026-12-12",
+  "until": "2026-12-16",
+  "title": "Brad Bird's Ray Gunn reaches Netflix on December 18",
+  "dek": "The animated detective film, voiced by Sam Rockwell and Scarlett Johansson, moves from a limited theatrical run to streaming next week.",
+  "body": [
+   "Ray Gunn, the animated science-fiction detective film from director Brad Bird, begins streaming worldwide on Netflix on December 18, according to Netflix's Tudum site. The film has been playing in select theaters since December 4, including limited engagements in 70mm, What's on Netflix reported.",
+   "## The story",
+   "The film is set in Metropia, a retrofuturistic city where humans and aliens live side by side, Netflix said. Sam Rockwell voices Raymond Gunn, a private eye who is drawn into a case involving aliens, a murder and a multimedia star named Venus Nova, voiced by Scarlett Johansson. Tom Waits voices Ray's one-eyed alien partner, Eye-Ra. Netflix describes the picture as a blend of detective noir and science-fiction adventure, and said Bird's short pitch for it was The Maltese Falcon meets Buck Rogers.",
+   "## The cast",
+   "What's on Netflix lists Matt Berry as the villain Francis \"Slugsy\" Xavier and Alan Tudyk as Barry Vogel. Bird voices two of Slugsy's alien henchmen. The supporting cast also includes Bobby Cannavale, Michelle Rodriguez, Aasif Mandvi, Kathryn Hunter, John Ratzenberger and Patton Oswalt, the outlet reported. Johansson performs an original song, \"Too Much To Ask,\" which is being put forward for Academy Award consideration, according to What's on Netflix, citing Variety.",
+   "## The filmmaker and the studio",
+   "Bird directed The Incredibles and Ratatouille, both Academy Award winners, and The Iron Giant. Ray Gunn was produced by Skydance Animation. What's on Netflix reported that Bird had tried to get the project made for more than 30 years. The film screened at the London Film Festival in October before its theatrical release.",
+   "## What viewers will see",
+   "The film is rated PG and runs just under two hours, What's on Netflix reported. Its trailer shows Ray framed for murder, hover-bike chases and blaster fights through Metropia's skyline of flying cars and towers, set to a reworked version of the Sneaker Pimps song \"6 Underground.\"",
+   "## What comes next",
+   "Netflix subscribers can stream Ray Gunn starting Friday, December 18. Neither Netflix nor What's on Netflix has published a list of the theaters showing the film."
+  ],
+  "sources": [
+   {
+    "outlet": "Netflix Tudum",
+    "title": "Ray Gunn Trailer: Brad Bird Defies Expectations of What an Animated Film Can Be",
+    "date": "2026-11-12",
+    "url": "https://www.netflix.com/tudum/articles/ray-gunn-trailer"
+   },
+   {
+    "outlet": "What's on Netflix",
+    "title": "Brad Bird's 'Ray Gunn' Gets First Trailer and a Limited 70mm Theatrical Release",
+    "date": "2026-09-23",
+    "url": "https://www.whats-on-netflix.com/news/ray-gunn-trailer-limited-70mm-theatrical-release/"
+   }
+  ],
+  "minutes": 2
+ },
+ {
+  "slug": "funk-flex-vinyl-day-party-rock-soul-2026-12-18",
+  "topic": "music",
+  "beat": "Record stores and local events",
+  "date": "2026-12-18",
+  "until": "2026-12-18",
+  "minutes": 1,
+  "title": "Funk Flex Brings an All-Vinyl Set to Rock & Soul Today",
+  "dek": "The free in-store Vinyl Day Party runs Friday, December 18, from 4 to 6 p.m. at Rock & Soul, 49 West 37th Street.",
+  "body": [
+   "Funk Flex plays a two-hour all-vinyl set at Rock & Soul on Friday, December 18, from 4 to 6 p.m. The independent Midtown record and DJ-equipment store lists the event as free to attend at 49 West 37th Street.",
+   "Rock & Soul says the afternoon also includes a raffle, giveaways and storewide activity running from noon to 7 p.m. The performance itself begins at 4 p.m.; use the store's official event page for any same-day change."
+  ],
+  "sources": [
+   {
+    "outlet": "Rock & Soul",
+    "title": "Funk Flex Vinyl Day Party",
+    "date": "2026-12-12",
+    "url": "https://rockandsoul.com/blogs/rock-soul-upcoming-events-in-nyc/funk-flex-vinyl-day-party"
+   }
+  ],
+  "seo_title": "Funk Flex Vinyl Day Party at Rock & Soul NYC",
+  "seo_desc": "Funk Flex plays a free all-vinyl set at Rock & Soul, 49 West 37th Street, Friday Dec. 18 from 4 to 6 p.m.",
+  "keywords": [
+   "funk flex vinyl day party",
+   "rock and soul nyc",
+   "nyc record store event",
+   "midtown vinyl event"
+  ]
+ },
+ {
+  "slug": "hokusai-mercer-labs-through-march-2027",
+  "topic": "culture",
+  "beat": "Exhibitions",
+  "date": "2026-12-18",
+  "until": "2027-03-31",
+  "minutes": 1,
+  "title": "Mercer Labs Opens a Large-Scale Hokusai Exhibition Through March",
+  "dek": "Hokusai at Mercer Labs is on view in Lower Manhattan through March 31, 2027.",
+  "body": [
+   "Mercer Labs has opened Hokusai, an immersive exhibition that enlarges and animates imagery associated with the Japanese artist across the Lower Manhattan venue's projection and sound environments. The exhibition opened December 10 and is scheduled to remain on view through March 31, 2027.",
+   "The organizer describes the presentation as an interpretation built around scale, motion and light rather than a conventional display of original works. Mercer Labs is near the World Trade Center transit hub. Current hours, admission and timed-entry availability should be checked on the venue's official page before visiting."
+  ],
+  "sources": [
+   {
+    "outlet": "Mercer Labs",
+    "title": "Hokusai at Mercer Labs",
+    "date": "2026-12-04",
+    "url": "https://mercerlabs.com/press/hokusai/"
+   }
+  ],
+  "seo_title": "Hokusai at Mercer Labs NYC Through March 2027",
+  "seo_desc": "Mercer Labs' immersive Hokusai exhibition runs in Lower Manhattan through March 31, 2027.",
+  "keywords": [
+   "hokusai mercer labs",
+   "nyc exhibitions 2027",
+   "lower manhattan art exhibition",
+   "mercer labs new york"
+  ]
+ },
+ {
+  "slug": "tech-openai-gpt-6-3-astra-video-persistent-mode-2026-12-13",
+  "topic": "culture",
+  "beat": "AI release of the week",
+  "date": "2026-12-13",
+  "until": "2026-12-17",
+  "title": "OpenAI releases GPT-6.3 Astra, a model that can work for a day",
+  "dek": "The new flagship reads video and audio directly and adds a persistent mode that lets it work on one problem for hours, at the same price as its predecessor.",
+  "body": [
+   "OpenAI released GPT-6.3 Astra on December 11, a new flagship model that the company says can watch video and hear sound directly, and that can be told to keep working on a single problem for many hours, in some cases more than a day. The company describes Astra as its model for the hardest professional work: coding, engineering, visual design and research.",
+   "The release came less than a month after GPT-6.2 Astra, which launched November 17 and drew sharp criticism from developers and commentators, according to VentureBeat. Fortune reported that chief executive Sam Altman acknowledged the problem at a press briefing, saying there was clearly material in 6.2 that people did not like.",
+   "## What happened",
+   "According to OpenAI's launch post, GPT-6.3 Astra began rolling out on December 11 to ChatGPT and Codex users on the Plus, Pro, Business, Edu and Enterprise plans. Developers can reach it through the company's API under the name gpt-6.3-astra. OpenAI says Plus, Pro and Business subscribers get three times as much Astra usage as they had with the previous version on the same plan.",
+   "The two features OpenAI is emphasizing are direct audio and video perception and a setting called persistent mode. The company also says the model is better at producing and editing video and animation, and it named engineering work such as converting 3D designs into 2D technical drawings and laying out circuit boards, citing a collaboration with Mazda.",
+   "## How it works",
+   "Earlier models generally handled video and audio by converting them into something else first, such as still images or a transcript. OpenAI says Astra takes in sound directly as its own data and encodes video frames together so that clips use less of the model's working memory. The company says the model can choose to go back over a few seconds of footage at a higher frame rate, or listen again to a short exchange, when it needs more detail. In ChatGPT and Codex, a user can drop in a file and ask questions about it.",
+   "Persistent mode, available in Codex and in OpenAI's Responses API, gives the model far more time on a single request than it would normally spend, even at its highest effort setting. OpenAI says the model can work on its own for hours, testing its assumptions and using what it learns from each attempt. VentureBeat reported that users switch it on in settings and can give it plain instructions such as a set number of hours to spend.",
+   "## Who is behind it",
+   "Fortune reported that Altman and Thibault Sottiaux, who leads ChatGPT and Codex, presented the model. Sottiaux told Fortune that OpenAI is moving away from building highly specialized models, arguing that general-purpose models can now handle the full range of tasks. Altman described the goal as one model that can do many different things.",
+   "OpenAI's post includes statements from customers testing the model, among them AMD, Datadog, Adobe, Epic Games and Ramp. Datadog's Matt Lee said the model completed work using almost half the tokens of the earlier version. OpenAI also announced Astra for Law, which pairs the model with legal instructions and search tools.",
+   "## The numbers",
+   "OpenAI kept prices the same as GPT-6.2 Astra: $8 per million input tokens, 40 cents per million cached input tokens and $40 per million output tokens, figures Fortune confirmed. The company says both the standard and fast API modes run 25 percent faster.",
+   "In OpenAI's benchmark table, Astra scored 67.3 percent on Terminal-Bench 4.1, a test of agentic coding, ahead of Anthropic's Claude Fable 5.2 at 65.8 percent and Google's Gemini 4 Neon at 61.2 percent. OpenAI listed an estimated cost of $4.40 per task for Astra on that test against $49.98 for Fable 5.2. The table was not a clean sweep: Fable 5.2 scored slightly higher on the Artificial Analysis Intelligence Index, 64.8 to 64.0, and on the FrontierCode-AA 2.0 coding test, 48.8 percent to 48.4 percent.",
+   "For persistent mode, OpenAI reported that with up to 24 hours per problem, Astra solved 78.5 percent of a set of open math research problems, up from 67.3 percent at maximum normal effort. VentureBeat reported that those runs averaged about 13 hours each, compared with about 44 minutes at maximum effort.",
+   "## What rivals and critics say",
+   "The launch lands in a close three-way contest. Fortune noted that Google's Gemini 4 Neon model has been well received, and wrote that OpenAI did not rush this release. VentureBeat reported that Anthropic's Fable 5.2 carries the same list price as Astra but generates far more internal reasoning text, which the outlet said makes it between 4.3 and 5.6 times more expensive per task on some benchmarks.",
+   "The criticism that preceded this release was aimed at GPT-6.2. VentureBeat cited developer Theo Browne calling it the worst model OpenAI had released, and Wharton professor Ethan Mollick describing it as very uneven. VentureBeat called the new version a formidable course correction. Independent testing of 6.3 by outside researchers had not been widely published at the time of the launch reports.",
+   "OpenAI's own safety notes are measured. The company says the model performed similarly to 6.2 on most alignment tests but was, in some evaluations, more likely to continue past warnings, mostly in lower-severity cases. It also says its cybersecurity safeguards may still block legitimate work more often than intended, and it is inviting security researchers to apply for a separate program.",
+   "## Why it matters",
+   "For an ordinary user, the practical change is that a chatbot can now be handed a recording or a video and asked about what happens in it, rather than only a transcript or a screenshot. For people who write software or do technical work, persistent mode shifts the model from answering questions to taking on assignments that run overnight. Altman told Fortune he would not describe Astra as a model that improves itself, but OpenAI rates its cybersecurity capability at the highest level of its own risk framework, the same rating as the previous version.",
+   "## What comes next",
+   "OpenAI did not announce a date for its next model. Altman told Fortune the company is finding ways to serve its models more efficiently and expects that trend to continue. The immediate test is whether developers who turned away from 6.2 return, and whether Google and Anthropic answer with releases of their own before the end of the year."
+  ],
+  "sources": [
+   {
+    "outlet": "OpenAI",
+    "title": "Introducing GPT-6.3 Astra",
+    "date": "2026-12-11",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   },
+   {
+    "outlet": "Fortune",
+    "title": "OpenAI launches new frontier model GPT-6.3",
+    "date": "2026-12-11",
+    "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/"
+   },
+   {
+    "outlet": "VentureBeat",
+    "title": "OpenAI launches GPT-6.3 Astra with native audio, video perception and 24-hour persistent mode",
+    "date": "2026-12-11",
+    "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+   }
+  ],
+  "minutes": 5
+ },
+ {
+  "slug": "nat-avengers-doomsday-opens-dec-18-2026-12-13",
+  "topic": "culture",
+  "date": "2026-12-13",
+  "until": "2026-12-17",
+  "title": "Avengers: Doomsday opens December 18 with record tracking",
+  "dek": "Robert Downey Jr. returns as Doctor Doom in the Russo brothers' film, which trackers project could open above $270 million.",
+  "body": [
+   "Avengers: Doomsday, Marvel Studios' first Avengers film since 2019's Endgame, opens in U.S. theaters on Friday, December 18, and advance tracking points to one of the largest openings on record.",
+   "## The film",
+   "Anthony and Joe Russo direct, their fifth Marvel film, from a screenplay by Stephen McFeely, according to ComicBookMovie. Robert Downey Jr., who played Tony Stark for more than a decade, returns to the franchise as the central villain, Victor Von Doom. ABC7 reported that Chris Evans is back as Steve Rogers, with Hayley Atwell as Peggy Carter and Wesley Holloway as their teenage son.",
+   "The cast also includes Chris Hemsworth, Paul Rudd, Anthony Mackie, Sebastian Stan, Simu Liu and Florence Pugh. Pedro Pascal, Vanessa Kirby, Ebon Moss-Bachrach and Joseph Quinn appear as the Fantastic Four, and Patrick Stewart, Ian McKellen, Kelsey Grammer and James Marsden are among the X-Men cast, ComicBookMovie reported. Marvel announced in November that Hailee Steinfeld had joined the film, according to ABC7.",
+   "## The final trailer",
+   "Marvel released a three-minute final trailer on November 23. ABC7 reported that it shows Steve and Peggy deciding whether to tell their son who his father was, the Fantastic Four arriving in their front yard, and scenes recalling Endgame, including Stark's arc reactor floating on water and the case holding the Infinity Stones. The trailer ends with Doom telling the heroes they have lived stolen lives.",
+   "Disney+ is carrying Avengers: Endgame Encore, a version of the 2019 film with four added scenes that connect it to the new release, ABC7 reported.",
+   "## Opening weekend",
+   "ABC7 reported that at least one advance tracker projects a domestic opening of more than $270 million. Audiences in the United Kingdom see it first: Disney confirmed a December 16 release there, two days ahead of the U.S., ComicBookMovie reported. The film opens a crowded holiday stretch that also includes Dune: Part Three, with previews set for December 15.",
+   "## What comes next",
+   "Doomsday is the first of two films closing Marvel's current multiverse storyline. The Russos and McFeely return for the second, Avengers: Secret Wars, scheduled for 2027."
+  ],
+  "sources": [
+   {
+    "outlet": "ABC7",
+    "title": "'Avengers: Doomsday' final trailer released",
+    "date": "2026-11-25",
+    "url": "https://abc7news.com/story/avengers-doomsday-final-trailer-released/20070074/"
+   },
+   {
+    "outlet": "ComicBookMovie",
+    "title": "Avengers: Doomsday Secures Early Release Date In The UK",
+    "date": "2026-09-24",
+    "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-secures-early-release-date-in-the-uk---what-it-means-for-fans-in-the-us-explained-a230053"
+   }
+  ],
+  "minutes": 2
+ },
+ {
+  "slug": "nat-foo-fighters-take-cover-2027-tour-2026-12-14",
+  "topic": "music",
+  "date": "2026-12-14",
+  "until": "2026-12-18",
+  "minutes": 2,
+  "title": "Foo Fighters book Citi Field, Fenway Park and T-Mobile Park for 2027",
+  "dek": "The band added 19 North American stadium and amphitheater dates to its Take Cover World Tour, running May 11 to August 27.",
+  "body": [
+   "Foo Fighters have added 19 North American concerts in 2027 to their Take Cover World Tour, with stadium dates at Citi Field in New York on July 16, Fenway Park in Boston on July 27 and T-Mobile Park in Seattle on August 25, JamBase reported on December 2.",
+   "## The routing",
+   "The North American run opens May 11 at American Family Field in Milwaukee and closes August 27 at Providence Park in Portland, Oregon, according to JamBase. The May leg also stops in Kansas City, Saint Charles, Iowa, Minneapolis, Houston and Atlanta. The July leg covers New York, Pittsburgh, Bangor, Maine, Moncton, New Brunswick, Montreal and Boston. The August leg includes Washington-Grizzly Stadium in Missoula, Montana, on August 12, Sandy, Utah, two nights at Shoreline Amphitheatre in Mountain View, California, and Phoenix before the Seattle and Portland finale.",
+   "## The opening acts",
+   "JamBase reported that Public Enemy and Nisemono open the Citi Field show, with another act still to be named. Cage The Elephant supports the Pittsburgh, Bangor, Moncton, Montreal and Boston dates, with Girl Tones, Les Shirley, The Beaches and Teen Mortgage also appearing across that stretch. In Seattle and Portland, the band is joined by Viagra Boys and Sprints. Garbage opens the May shows, and The Black Crowes and Bully open in Missoula, Sandy, Mountain View and Phoenix. St. Vincent and Sprints play the second Mountain View night on August 18.",
+   "## The record and the cycle",
+   "The tour supports Your Favorite Toy, which JamBase describes as the band's 12th studio album. Dave Grohl has said the Take Cover run is the band's last tour of this album cycle; JamBase, citing Billboard, quoted him: \"This will be our last tour for this cycle.\" The world tour is scheduled to end September 18 at Croke Park in Dublin, according to the same report, and the band has said a Los Angeles announcement is still to come.",
+   "## Tickets",
+   "Artist presale registration closed December 6, and the general on-sale began Thursday, December 10, at 10 a.m. local time through Ticketmaster and AXS, JamBase reported. No ticket prices were listed in the announcement."
+  ],
+  "sources": [
+   {
+    "outlet": "JamBase",
+    "title": "Foo Fighters Expand Take Cover Tour With 19 North American Shows In 2027",
+    "date": "2026-12-02",
+    "url": "https://www.jambase.com/article/foo-fighters-tour-dates-north-america-2027"
+   }
+  ]
+ },
+ {
+  "slug": "samson-et-dalila-met-opera-december-2026",
+  "topic": "music",
+  "date": "2026-11-13",
+  "until": "2026-12-18",
+  "minutes": 1,
+  "title": "Saint-Saëns's Samson et Dalila Comes to the Met Opera at Lincoln Center on December 18",
+  "dek": "Friday, December 18 at 7 p.m. at the Metropolitan Opera House, Lincoln Center, Upper West Side; check metopera.org for casting.",
+  "body": [
+   "The Metropolitan Opera's December season includes Camille Saint-Saëns's Samson et Dalila, one of the great works of the French repertory. The performance listed for December 18 begins at 7 p.m. at the Metropolitan Opera House at Lincoln Center.",
+   "## The opera",
+   "Saint-Saëns drew his story from the Book of Judges and set it in French, with a score that moves between sweeping choruses and intimate duets. The opera premiered in Weimar in 1877, and it has remained one of the composer's most performed stage works.",
+   "Its best-known number is Dalila's aria, Mon cœur s'ouvre à ta voix, which many listeners know from recordings and concert programs long before they see the opera in full.",
+   "## The December season",
+   "The Met's December list also includes La Bohème, a holiday presentation of The Magic Flute and Maria Stuarda, so the house offers a wide range of repertory in the weeks before the new year.",
+   "## Planning the evening",
+   "Listings for the performance are available through ticket sites, with prices that vary by seat. Final casting, conducting details and production notes are best confirmed at metopera.org before you buy, since listing pages do not always include them."
+  ],
+  "sources": [
+   {
+    "outlet": "TickPick",
+    "title": "Metropolitan Opera: Samson et Dalila, December 18, 7 p.m.",
     "date": "2026-11-13",
-    "until": "2026-12-18",
-    "minutes": 1,
-    "title": "Saint-Saëns's Samson et Dalila Comes to the Met Opera at Lincoln Center on December 18",
-    "dek": "Friday, December 18 at 7 p.m. at the Metropolitan Opera House, Lincoln Center, Upper West Side; check metopera.org for casting.",
-    "body": [
-      "The Metropolitan Opera's December season includes Camille Saint-Saëns's Samson et Dalila, one of the great works of the French repertory. The performance listed for December 18 begins at 7 p.m. at the Metropolitan Opera House at Lincoln Center.",
-      "## The opera",
-      "Saint-Saëns drew his story from the Book of Judges and set it in French, with a score that moves between sweeping choruses and intimate duets. The opera premiered in Weimar in 1877, and it has remained one of the composer's most performed stage works.",
-      "Its best-known number is Dalila's aria, Mon cœur s'ouvre à ta voix, which many listeners know from recordings and concert programs long before they see the opera in full.",
-      "## The December season",
-      "The Met's December list also includes La Bohème, a holiday presentation of The Magic Flute and Maria Stuarda, so the house offers a wide range of repertory in the weeks before the new year.",
-      "## Planning the evening",
-      "Listings for the performance are available through ticket sites, with prices that vary by seat. Final casting, conducting details and production notes are best confirmed at metopera.org before you buy, since listing pages do not always include them."
-    ],
-    "sources": [
-      {
-        "outlet": "TickPick",
-        "title": "Metropolitan Opera: Samson et Dalila, December 18, 7 p.m.",
-        "date": "2026-11-13",
-        "url": "https://www.tickpick.com/buy-metropolitan-opera-samson-et-dalila-tickets-metropolitan-opera-at-lincoln-center-12-18-26-7pm/7748921/"
-      },
-      {
-        "outlet": "New York Theatre Guide",
-        "title": "New York opera shows in December 2026",
-        "date": "2026-11-13",
-        "url": "https://www.newyorktheatreguide.com/whats-on/opera-shows/dec"
-      }
-    ],
-    "seo_title": "Samson et Dalila at the Met Opera, December 18",
-    "seo_desc": "Saint-Saëns's Samson et Dalila plays the Metropolitan Opera House at Lincoln Center on the Upper West Side on Friday, December 18 at 7 p.m.",
-    "keywords": [
-      "samson et dalila met opera",
-      "metropolitan opera december 2026",
-      "saint-saens samson et dalila",
-      "met opera lincoln center",
-      "opera nyc december",
-      "upper west side opera"
-    ]
-  },
-  {
-    "slug": "powerhouse-arts-2027-2028-artist-residency-open-call",
-    "topic": "arts",
+    "url": "https://www.tickpick.com/buy-metropolitan-opera-samson-et-dalila-tickets-metropolitan-opera-at-lincoln-center-12-18-26-7pm/7748921/"
+   },
+   {
+    "outlet": "New York Theatre Guide",
+    "title": "New York opera shows in December 2026",
+    "date": "2026-11-13",
+    "url": "https://www.newyorktheatreguide.com/whats-on/opera-shows/dec"
+   }
+  ],
+  "seo_title": "Samson et Dalila at the Met Opera, December 18",
+  "seo_desc": "Saint-Saëns's Samson et Dalila plays the Metropolitan Opera House at Lincoln Center on the Upper West Side on Friday, December 18 at 7 p.m.",
+  "keywords": [
+   "samson et dalila met opera",
+   "metropolitan opera december 2026",
+   "saint-saens samson et dalila",
+   "met opera lincoln center",
+   "opera nyc december",
+   "upper west side opera"
+  ]
+ },
+ {
+  "slug": "powerhouse-arts-2027-2028-artist-residency-open-call",
+  "topic": "arts",
+  "date": "2026-12-19",
+  "until": "2027-01-17",
+  "minutes": 1,
+  "title": "Powerhouse Arts Opens 2027–28 Artist Residency Applications",
+  "dek": "Three early-career New York City artists will receive six months of studio access, mentorship, an honorarium and fabrication support.",
+  "body": [
+   "Powerhouse Arts in Brooklyn has opened applications for its 2027–2028 Artist in Residence program. The official program page says the paid six-month residency will select three early-career artists based in New York City.",
+   "## Support for selected artists",
+   "Each resident receives a $10,000 honorarium, a $17,000 fabrication and materials stipend, dedicated studio space and mentorship. Residents also work with Powerhouse Arts fabrication teams across ceramics, print, textiles, public art and digital print.",
+   "## Deadline",
+   "New York City artists may apply through January 17, 2027. The program culminates in a public exhibition of newly commissioned work.",
+   "Powerhouse Arts says the program prioritizes artists who face barriers to fabrication resources and whose work and perspectives have historically been underrepresented."
+  ],
+  "sources": [
+   {
+    "outlet": "Powerhouse Arts",
+    "title": "Artist-in-residence program",
     "date": "2026-12-19",
-    "until": "2027-01-17",
-    "minutes": 1,
-    "title": "Powerhouse Arts Opens 2027–28 Artist Residency Applications",
-    "dek": "Three early-career New York City artists will receive six months of studio access, mentorship, an honorarium and fabrication support.",
-    "body": [
-      "Powerhouse Arts in Brooklyn has opened applications for its 2027–2028 Artist in Residence program. The official program page says the paid six-month residency will select three early-career artists based in New York City.",
-      "## Support for selected artists",
-      "Each resident receives a $10,000 honorarium, a $17,000 fabrication and materials stipend, dedicated studio space and mentorship. Residents also work with Powerhouse Arts fabrication teams across ceramics, print, textiles, public art and digital print.",
-      "## Deadline",
-      "New York City artists may apply through January 17, 2027. The program culminates in a public exhibition of newly commissioned work.",
-      "Powerhouse Arts says the program prioritizes artists who face barriers to fabrication resources and whose work and perspectives have historically been underrepresented."
-    ],
-    "sources": [
-      {
-        "outlet": "Powerhouse Arts",
-        "title": "Artist-in-residence program",
-        "date": "2026-12-19",
-        "url": "https://powerhousearts.org/artist-development/artist-in-residence"
-      }
-    ]
-  }
+    "url": "https://powerhousearts.org/artist-development/artist-in-residence"
+   }
+  ]
+ },
+ {
+  "slug": "lord-huron-broken-bottle-brooklyn-2026-12-15",
+  "topic": "music",
+  "date": "2026-12-15",
+  "until": "2026-12-19",
+  "minutes": 1,
+  "title": "Lord Huron Plays Two Brooklyn Nights on the Broken Bottle Tour",
+  "dek": "The band's 23-night residency-style tour reaches Brooklyn on December 18 and 19.",
+  "body": [
+   "Lord Huron is playing two shows at Kings Theatre in Brooklyn on Friday, December 18, and Saturday, December 19, 2026, as part of its 23-night tour, 23 Nights at the Broken Bottle. The promoter describes the run as a \"Traveling Residency\" that transforms each venue into The Broken Bottle.",
+   "Tickets went on sale in two stages. Pre-sale opened Wednesday, August 5, at 12:00 P.M. Eastern, and general admission opened Friday, August 7, at 10:00 A.M. Eastern. Prices range from $49.50 to $89.50, sold through Ticketmaster and the Palace Theatre box office. The tour's Albany, New York, date at the Palace Theatre on December 11 has already taken place. The published listing gives no showtimes for the Brooklyn dates."
+  ],
+  "sources": [
+   {
+    "outlet": "NYS Music",
+    "title": "Lord Huron Announces Intimate Tour With Three Shows in NY",
+    "date": "2026-08-07",
+    "url": "https://nysmusic.com/2026/08/07/lord-huron-announces-intimate-tour-with-three-shows-in-ny/"
+   }
+  ]
+ },
+ {
+  "slug": "tech-samsung-first-humanoid-robot-ces-2027-2026-12-15",
+  "topic": "culture",
+  "beat": "Robots",
+  "date": "2026-12-15",
+  "until": "2026-12-19",
+  "title": "Samsung plans to show its first humanoid robot at CES in January",
+  "dek": "Reuters and Yonhap report that a working prototype has been shown to the company's board and will appear in Las Vegas, where CES runs January 6-9.",
+  "body": [
+   "## What happened",
+   "Samsung Electronics plans to show its first humanoid robot to the public in January at CES, the technology trade show in Las Vegas, according to separate reports by Reuters and the Korean news agency Yonhap. CES 2027 runs January 6 through January 9.",
+   "A prototype was demonstrated to Samsung's board in late November at the company's robotics research hub in Seoul, both agencies reported. Reuters attributed the plan to a person familiar with the matter. Yonhap, in a report carried by the Korea Times, cited industry officials it did not name. Samsung declined to comment to Reuters and has not shown the machine publicly.",
+   "The company has not announced a name, a price, a size or a sale date. What is known comes from those reports and from earlier public statements by Samsung and one of its robotics executives.",
+   "## What the robot can do",
+   "The demonstration covered two things, according to the reports: control of the whole body, and the use of arms and hands to pick up and handle objects. The second is the focus of Samsung's work. Yonhap reported that the company is concentrating on whether the robot can reliably grasp, turn and reposition an object, the basic motions of factory assembly.",
+   "In plain terms, a humanoid needs two systems working together. One keeps the body balanced and coordinated as it moves. The other works out where an object is, how to hold it and how to adjust its grip. Factory arms have long repeated a fixed motion in a fixed place. A humanoid is meant to cope when the part, the position or the task changes.",
+   "Yonhap also reported that Samsung is believed to have used precision machining and assembly methods from its Galaxy folding phones in building the robot's hands. Samsung has not confirmed that.",
+   "## Who is behind it",
+   "The project belongs to a unit called Robotics eXperience, or RX, which Samsung created in July. It reports directly to co-chief executive TM Roh, who attended the November demonstration, according to Reuters. The unit oversees robotics research, long-term strategy and the work of turning prototypes into products.",
+   "Samsung has also bought its way into the field. It became the largest shareholder in the South Korean robot maker Rainbow Robotics in 2024, Reuters reported, and said earlier this year that it would consider more robotics investments and acquisitions.",
+   "## The numbers",
+   "The figure that matters most came from Kris Hauser, who heads the robotics lab at Samsung RX. Speaking in September, before the board demonstration, he said a robot has to succeed 99.99 percent of the time before a manufacturer will put it on a production line, Reuters reported. That allows one failure in 10,000 attempts. He called it \"a very punishing kind of game.\"",
+   "For comparison, Gao Yang, co-founder and chief scientist of the Chinese startup Spirit AI, told Reuters in September that his company's robots reach a 90 percent success rate on simple tasks in structured living-room settings. That is one failure in 10. The two figures describe different jobs and cannot be matched directly, but they show how far a promising demonstration can be from daily factory work.",
+   "Samsung has set a date for its own plants. It said in March that it aims to make its factories AI-driven by 2030 and to bring humanoids into manufacturing, according to Reuters. It also plans a humanoid production line in Gumi, the South Korean city where it has smartphone factories.",
+   "## What rivals and skeptics say",
+   "Samsung is entering a crowded field. Reuters named China's Unitree, Tesla and Boston Dynamics, which is owned by Hyundai Motor, as competitors. Spirit AI already has tens of its wheeled Moz1 humanoids on production lines at the battery maker CATL and the retailer JD.com, Reuters reported.",
+   "Gao offered a cautious view of the whole industry. \"The brain is indeed the weakest link,\" he told Reuters, meaning the software that decides what a robot does. He expects a breakthrough in that software as early as mid-2027, but said robots working in homes could take at least eight years because there is too little training data. Unscrewing a bottle cap and handling soft or flexible objects remain difficult, he said.",
+   "Samsung will not be the only Korean company bringing a humanoid to Las Vegas. WIRobotics, based in South Korea, said on December 1 that it will show its humanoid, ALLEX, at the same event, along with a line of wearable robots that help people walk.",
+   "## Why it matters to ordinary readers",
+   "Samsung makes phones, televisions and kitchen appliances that are already in many homes. Hauser said the company's longer-term ambitions include consumer robots that could do household chores and assist older people, according to Reuters.",
+   "None of the reports suggests that a household model is close. The first job is in the factory, where the floor is level, the lighting is constant and the tasks are known. A home has stairs, pets, clutter and objects the robot has never seen. If Gao's estimate is right, household robots of this kind would arrive in the middle of the next decade at the earliest.",
+   "## What comes next",
+   "The test is the week of January 6. Three questions will be worth watching: whether Samsung shows the robot working live or only on video, whether it handles unfamiliar objects without a person steering it, and whether the company gives a date for putting the machine to work in its own plants.",
+   "Until Samsung speaks for itself, the plan rests on unnamed sources and could change."
+  ],
+  "sources": [
+   {
+    "outlet": "Reuters via Khaleej Times",
+    "title": "Samsung Electronics plans to unveil first humanoid robot in January",
+    "date": "2026-11-29",
+    "url": "https://www.khaleejtimes.com/tech/samsung-electronics-plans-unveil-first-humanoid-robot-january"
+   },
+   {
+    "outlet": "Yonhap via The Korea Times",
+    "title": "Samsung to debut its 1st humanoid robot at CES 2027",
+    "date": "2026-11-29",
+    "url": "https://www.koreatimes.co.kr/business/20261129/samsung-to-debut-its-1st-humanoid-robot-at-ces-2027"
+   },
+   {
+    "outlet": "Reuters via Asharq Al-Awsat",
+    "title": "Founder of Chinese Startup Spirit AI Says Robot Brains Set for 2027 Breakthrough",
+    "date": "2026-09-18",
+    "url": "https://english.aawsat.com/node/5319746"
+   },
+   {
+    "outlet": "WIRobotics via Taiwan News",
+    "title": "WIRobotics Unveils WIM EX Wearable Robots for Long Treks and Demanding Work",
+    "date": "2026-12-01",
+    "url": "https://www.taiwannews.com.tw/en/news/6483216"
+   }
+  ],
+  "minutes": 4
+ },
+ {
+  "slug": "nat-artificial-andrew-garfield-openai-film-christmas-day-2026-12-15",
+  "topic": "culture",
+  "date": "2026-12-15",
+  "until": "2026-12-19",
+  "title": "Artificial, the OpenAI film with Andrew Garfield, is due Christmas Day",
+  "dek": "Luca Guadagnino directs the drama about the five days in 2023 when Sam Altman was fired and rehired. Neon is releasing it in select theaters.",
+  "body": [
+   "## The release",
+   "Artificial, a feature film about the company behind ChatGPT, is scheduled to open in theaters on Christmas Day. Its distributor, Neon, announced the date in September with the first teaser trailer, according to the technology site tbreak. Neon's description of the teaser says the film will play in select theaters.",
+   "Luca Guadagnino directed from a screenplay by Simon Rich. Andrew Garfield plays Sam Altman, the chief executive of OpenAI.",
+   "## The story",
+   "The teaser centers on the 2023 boardroom crisis at OpenAI, when the board dismissed Altman and he was back in the job within five days, tbreak reported.",
+   "## The cast",
+   "Several actors play real people from the artificial intelligence industry. According to casting details from Variety cited by tbreak, Ike Barinholtz plays Elon Musk, Monica Barbaro plays former OpenAI technology chief Mira Murati, and Yura Borisov plays Ilya Sutskever, the company's former chief scientist. Mark Rylance plays Geoffrey Hinton, the Nobel Prize-winning computer scientist.",
+   "Jason Schwartzman, Zosia Mamet, Cooper Hoffman, Chris O'Dowd, Cooper Koch and Billie Lourd also appear. Their roles were not listed.",
+   "Guadagnino and Rich are producers with David Heyman, Jeffrey Clifford and Jennifer Fox.",
+   "## How it reached Neon",
+   "The film changed studios before its release. It had been at Amazon MGM, which said the picture would be better served by a different studio, according to a June report in Deadline cited by tbreak. Neon then acquired the global rights. Variety reported that Netflix, A24 and Focus had passed on it first.",
+   "Its world premiere was set for October 5 at Alice Tully Hall in Manhattan, as part of the New York Film Festival.",
+   "## Where to see it",
+   "The phrase \"select theaters\" means the film may not be in every city on opening day. The report did not include a list of locations or a streaming date. Moviegoers should check local theater listings before making plans for December 25.",
+   "Artificial arrives on a busy day for new films. Robert Eggers' Werwulf and Sony's Jumanji: Open World are also dated for Christmas Day."
+  ],
+  "sources": [
+   {
+    "outlet": "tbreak",
+    "title": "Artificial trailer: Andrew Garfield is Sam Altman as Neon locks Christmas Day",
+    "date": "2026-09-08",
+    "url": "https://tbreak.com/artificial-trailer-andrew-garfield-sam-altman-neon/"
+   },
+   {
+    "outlet": "Bleeding Cool",
+    "title": "Jumanji: Open World – New Trailer Teases Some Adventures In Our World",
+    "date": "2026-10-28",
+    "url": "https://bleedingcool.com/movies/jumanji-open-world-new-trailer-teases-some-adventures-in-our-world/"
+   }
+  ],
+  "minutes": 1
+ }
 ]
