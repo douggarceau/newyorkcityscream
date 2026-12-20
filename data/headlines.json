@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-20T04:55:00-05:00",
+ "asof": "2026-12-20T13:47:00-05:00",
  "items": [
   {
    "h": "Earth, Wind & Fire tickets go on sale Friday for two Beacon Theatre dates",
@@ -206,6 +206,26 @@
    "town": "National",
    "date": "2026-12-20",
    "rank": 3
+  },
+  {
+   "h": "John Mulaney Plays Nine New York Venues in Nine Nights in January",
+   "sum": "The Mister Whatever tour stops at rooms from the Comedy Cellar to Madison Square Garden from January 7 through 15, 2027.",
+   "outlet": "New York City Scream",
+   "url": "?story=mulaney-takes-manhattan-nine-nights-2027",
+   "story": "mulaney-takes-manhattan-nine-nights-2027",
+   "town": "Manhattan",
+   "date": "2026-12-20",
+   "rank": 5
+  },
+  {
+   "h": "Slayyyter Announces Madison Square Garden Show for June 21, 2027",
+   "sum": "The singer's Wor$t Girl in the World Tour stops at Madison Square Garden with an 8 p.m. start listed on Ticketmaster.",
+   "outlet": "New York City Scream",
+   "url": "?story=slayyyter-madison-square-garden-june-2027",
+   "story": "slayyyter-madison-square-garden-june-2027",
+   "town": "Manhattan",
+   "date": "2026-12-20",
+   "rank": 5
   }
  ]
 }
