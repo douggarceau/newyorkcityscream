@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-20",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1217-mott-haven-ag-decision",
+   "date": "2026-12-17",
+   "kind": "Police shooting review",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Attorney General will not charge NYPD detective in fatal Mott Haven apartment shooting",
+   "body": [
+    "The New York State Attorney General's Office will not file criminal charges against an NYPD detective who shot and killed a 44-year-old man inside a Mott Haven apartment in April, News 12 The Bronx reported Dec. 17. According to the report, the office “determined prosecutors could not disprove that the shooting was legally justified.” The detective has not been named in the coverage.",
+    "Officers had gone to the apartment to arrest the man on an alleged parole violation, News 12 reported. Investigators said he pointed what appeared to be a gun at the officers, and a detective opened fire, killing him. The object was later found to be an imitation gun, and the encounter was recorded on police body cameras, according to the report."
+   ],
+   "sources": [
+    [
+     "News 12 The Bronx, Dec. 17, 2026",
+     "https://bronx.news12.com/2026/12/17/ny-attorney-general-declines-to-file-charges-against-nypd-detective-in-deadly-mott-haven-shooting/3PQENigOQdVcfEVhRgvon8"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1216-bronx-gun-indictment",
    "date": "2026-12-16",
