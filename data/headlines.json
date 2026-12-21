@@ -1,6 +1,26 @@
 {
- "asof": "2026-12-21T04:50:00-05:00",
+ "asof": "2026-12-21T13:50:00-05:00",
  "items": [
+  {
+   "h": "The Met Opens Across Wine-Dark Seas on Art Beyond Ancient Greece",
+   "sum": "The Metropolitan Museum of Art's Across Wine-Dark Seas brings more than 180 objects from 29 lenders to Fifth Avenue, tracing the cross-cultural roots of ancient Greek art.",
+   "outlet": "New York City Scream",
+   "url": "?story=met-across-wine-dark-seas-2026",
+   "story": "met-across-wine-dark-seas-2026",
+   "town": "Midtown",
+   "date": "2026-12-21",
+   "rank": 5
+  },
+  {
+   "h": "Rachel Zegler Leads Evita on Broadway From February 27",
+   "sum": "Jamie Lloyd's revival of Evita begins previews at the Winter Garden Theatre on February 27, 2027, with Rachel Zegler in the title role.",
+   "outlet": "New York City Scream",
+   "url": "?story=evita-broadway-winter-garden-zegler-2027",
+   "story": "evita-broadway-winter-garden-zegler-2027",
+   "town": "Theater District",
+   "date": "2026-12-21",
+   "rank": 5
+  },
   {
    "h": "Earth, Wind & Fire tickets go on sale Friday for two Beacon Theatre dates",
    "sum": "The Beacon Theatre has confirmed June 25 and 26, 2027 performances, with the public ticket sale scheduled for December 18 at 10 a.m. Eastern.",
@@ -9,96 +29,6 @@
    "town": "Manhattan",
    "date": "2026-12-16",
    "rank": 4
-  },
-  {
-   "h": "Google gives Gemini an agent that shops, calls and watches email",
-   "sum": "The new Agent tab began rolling out Monday at no charge in the United States and three other countries, and it asks permission before it pays for anything.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-google-gemini-agent-daily-tasks-2026-12-16",
-   "story": "tech-google-gemini-agent-daily-tasks-2026-12-16",
-   "town": "National",
-   "date": "2026-12-16",
-   "rank": 3
-  },
-  {
-   "h": "Windhand books 17-date U.S. tour ahead of first album in nine years",
-   "sum": "The Richmond doom metal band plays Cambridge and Brooklyn in June and Seattle in September 2027, with Early Moods opening.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-windhand-2027-us-tour-new-album-2026-12-16",
-   "story": "nat-windhand-2027-us-tour-new-album-2026-12-16",
-   "town": "Brooklyn",
-   "date": "2026-12-16",
-   "rank": 3
-  },
-  {
-   "h": "Kubrick: A Full Retrospective Screens in Astoria Through Dec. 27",
-   "sum": "The Museum of the Moving Image's Stanley Kubrick retrospective runs at the Redstone Theater in Astoria through December 27, timed to a new Criterion box set.",
-   "outlet": "New York City Scream",
-   "url": "?story=kubrick-retrospective-moving-image-2026",
-   "story": "kubrick-retrospective-moving-image-2026",
-   "town": "Astoria, Queens",
-   "date": "2026-11-19",
-   "rank": 3
-  },
-  {
-   "h": "Sense & the City Invites Visitors to Taste, Touch and Hear New York",
-   "sum": "At City Lore Gallery in the East Village, the show runs on weekends from noon to 6 p.m. through January 18, 2027, with admission at no charge.",
-   "outlet": "New York City Scream",
-   "url": "?story=sense-and-the-city-city-lore-gallery-2026",
-   "story": "sense-and-the-city-city-lore-gallery-2026",
-   "town": "East Village",
-   "date": "2026-11-19",
-   "rank": 4
-  },
-  {
-   "h": "Architects of Liberation at MoMA: Modernism in Western Africa",
-   "sum": "On view on the third floor of MoMA's Robert B. Menschel Galleries through January 2, 2027, with about 400 objects from seven countries.",
-   "outlet": "New York City Scream",
-   "url": "?story=moma-architects-of-liberation-2026",
-   "story": "moma-architects-of-liberation-2026",
-   "town": "Midtown",
-   "date": "2026-11-15",
-   "rank": 3
-  },
-  {
-   "h": "Handel's Messiah Returns to Carnegie Hall on Dec. 21",
-   "sum": "Monday, December 21 at 7 p.m. in Stern Auditorium at Carnegie Hall in Midtown, with soloists Jen Zetlan, Daniel Moody, Brian Giebler and Jonathan Woody.",
-   "outlet": "New York City Scream",
-   "url": "?story=osny-messiah-stern-auditorium-2026",
-   "story": "osny-messiah-stern-auditorium-2026",
-   "town": "Midtown",
-   "date": "2026-11-15",
-   "rank": 3
-  },
-  {
-   "h": "It's a Wonderful Life: A Live Radio Play Opens at the Broadhurst",
-   "sum": "Opening night is tonight at the Broadhurst Theatre, with a limited run through January 3, 2027.",
-   "outlet": "New York City Scream",
-   "url": "?story=its-a-wonderful-life-broadhurst-2026",
-   "story": "its-a-wonderful-life-broadhurst-2026",
-   "town": "Theater District",
-   "date": "2026-11-18",
-   "rank": 3
-  },
-  {
-   "h": "Harry Potter in Concert With the New York Philharmonic",
-   "sum": "Sunday, December 20 at 2 PM at David Geffen Hall, with the John Williams score performed live.",
-   "outlet": "New York City Scream",
-   "url": "?story=harry-potter-sorcerers-stone-in-concert-nyphil-geffen-2026",
-   "story": "harry-potter-sorcerers-stone-in-concert-nyphil-geffen-2026",
-   "town": "Upper West Side",
-   "date": "2026-11-18",
-   "rank": 3
-  },
-  {
-   "h": "Phish Takes Over Madison Square Garden for New Year's",
-   "sum": "Four nights from Dec. 30 to Jan. 2, with Jan. 2 billed as the 100th Phish show at the Garden.",
-   "outlet": "New York City Scream",
-   "url": "?story=phish-msg-new-years-run-2026-2027",
-   "story": "phish-msg-new-years-run-2026-2027",
-   "town": "Midtown",
-   "date": "2026-11-25",
-   "rank": 3
   },
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -176,16 +106,6 @@
    "town": "Theater District",
    "date": "2026-12-14",
    "rank": 5
-  },
-  {
-   "h": "New York Today and Tonight: Mercury Lounge Shows and the Met Opening",
-   "sum": "Sunday listings from venue calendars and the NYC Trivia League schedule.",
-   "outlet": "New York City Scream",
-   "url": "?story=today-and-tonight-2026-12-20",
-   "story": "today-and-tonight-2026-12-20",
-   "town": "All five boroughs",
-   "date": "2026-12-20",
-   "rank": 1
   },
   {
    "h": "Mistral releases Mistral 5 Nano and Flash as open-weight previews",
