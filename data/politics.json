@@ -1,7 +1,30 @@
 {
- "asof": "2026-12-19",
+ "asof": "2026-12-21",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "nyc-pol-1215-ulrich-verdict",
+   "date": "2026-12-15",
+   "kind": "Official convicted",
+   "top": true,
+   "headline": "Former Buildings Commissioner Eric Ulrich convicted of bribe receiving and a false disclosure filing",
+   "body": [
+    "Eric Ulrich, a former New York City buildings commissioner and former Queens council member, was convicted Dec. 15 of two counts of third-degree bribe receiving and one count of making a false statement on a financial disclosure form filed with the city's Conflicts of Interest Board, QNS reported. Judge Daniel Conviser of Manhattan Supreme Court delivered the verdict after a seven-week trial held without a jury.",
+    "The judge acquitted Ulrich of the most serious charge, second-degree bribe receiving, and of one count of third-degree bribe receiving and one count of conspiracy, the outlet reported. A co-defendant was found not guilty on all counts. “He abused his position to benefit himself and his friends,” Manhattan District Attorney Alvin Bragg said. Ulrich's lawyer, David Cohen, said he plans to appeal. Sentencing is set for Feb. 23, 2027, and Ulrich faces up to seven years in prison, though probation is possible."
+   ],
+   "sources": [
+    [
+     "QNS",
+     "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-ulrich-verdict.svg",
+    "alt": "Graphic: Ulrich convicted of bribe receiving, Manhattan Supreme Court, verdict Dec. 15, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-pol-1218-priority-corridors",
    "date": "2026-12-18",
@@ -459,6 +482,20 @@
    "next": "Mayor's signature",
    "sources": [
     "https://council.nyc.gov/press/2026/12/17/3448/"
+   ]
+  },
+  {
+   "id": "nyc-ulrich-case",
+   "title": "Eric Ulrich bribery case",
+   "opened": "2026-12-15",
+   "storyIds": [
+    "nyc-pol-1215-ulrich-verdict"
+   ],
+   "status": "open",
+   "watch": "Sentencing; appeal filings; any Conflicts of Interest Board action",
+   "next": "Sentencing Feb. 23, 2027",
+   "sources": [
+    "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/"
    ]
   }
  ]
