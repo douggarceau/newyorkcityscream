@@ -1,7 +1,59 @@
 {
- "asof": "2026-12-20",
+ "asof": "2026-12-21",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1220-river-park-towers",
+   "date": "2026-12-20",
+   "kind": "Homicide",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Man shot and killed at River Park Towers in Morris Heights; police report no arrest",
+   "body": [
+    "A man was shot and killed Sunday evening at the River Park Towers complex in the Morris Heights section of the Bronx, the New York Police Department said. Officers answered a 911 call of an assault shortly after 6 p.m. on Dec. 20 at 10 Richman Plaza and found the man with a gunshot wound to the torso, News 12 reported.",
+    "Paramedics took him in critical condition to St. Barnabas Hospital, where he was pronounced dead a short time later, according to the report. His age was not immediately available. Investigators had not said what led to the shooting or who fired, and no arrest had been reported as of Sunday night."
+   ],
+   "sources": [
+    [
+     "News 12, Dec. 20, 2026",
+     "https://www.newsbreak.com/news-12-1587832/5082217675211-man-shot-and-killed-inside-river-park-towers-in-morris-heights"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1219-burnside-stabbing",
+   "date": "2026-12-19",
+   "kind": "Homicide",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "30-year-old man fatally stabbed on West Burnside Avenue in the Bronx",
+   "body": [
+    "A 30-year-old man was stabbed to death early Saturday in the Morris Heights section of the Bronx, the New York Police Department said. Officers responded at about 2:46 a.m. on Dec. 19 to a 911 call of an assault near West Burnside Avenue and Hennessy Place and found him with a stab wound to the torso, according to FOX 5 New York.",
+    "Emergency medical workers took him to St. Barnabas Hospital, where he was pronounced dead. Police had made no arrests and released no description of a suspect or account of what preceded the stabbing, FOX 5 and PIX11 reported. The investigation was continuing. Police asked anyone with information to call Crime Stoppers at 1-800-577-8477."
+   ],
+   "sources": [
+    [
+     "FOX 5 New York, Dec. 19, 2026",
+     "https://www.fox5ny.com/news/stabbing-fatal-bronx-man-investigation-crime-police"
+    ],
+    [
+     "PIX11 via Yahoo News, Dec. 19, 2026",
+     "https://www.yahoo.com/news/articles/man-killed-early-morning-bronx-124858395.html"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1217-mott-haven-ag-decision",
    "date": "2026-12-17",
@@ -580,6 +632,45 @@
    "next": "2027-01-11 court date",
    "sources": [
     "https://www.newsbreak.com/news-12-1587832/5076654120956-bronx-man-indicted-for-allegedly-selling-34-firearms-to-an-undercover-nypd-officer"
+   ]
+  },
+  {
+   "id": "nyc-river-park-towers-homicide",
+   "title": "River Park Towers fatal shooting (Dec. 20)",
+   "area": "Morris Heights, Bronx",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "nyc-1220-river-park-towers"
+   ],
+   "status": "open: no arrest reported as of Dec. 20",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.newsbreak.com/news-12-1587832/5082217675211-man-shot-and-killed-inside-river-park-towers-in-morris-heights"
+   ]
+  },
+  {
+   "id": "nyc-burnside-homicide",
+   "title": "West Burnside Avenue fatal stabbing (Dec. 19)",
+   "area": "Morris Heights, Bronx",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "nyc-1219-burnside-stabbing"
+   ],
+   "status": "open: no arrest reported as of Dec. 19",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.fox5ny.com/news/stabbing-fatal-bronx-man-investigation-crime-police",
+    "https://www.yahoo.com/news/articles/man-killed-early-morning-bronx-124858395.html"
    ]
   }
  ]
