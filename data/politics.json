@@ -1,7 +1,30 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "nyc-pol-1215-menin-nypd-headcount",
+   "date": "2026-12-15",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Speaker Menin presses for 580 more police officers as Mamdani seeks support for his tax plan",
+   "body": [
+    "City Council Speaker Julie Menin renewed her call Dec. 15 to hire 580 additional NYPD officers in the next city budget and said she wants them deployed in the subway system, amNY reported. Speaking at a Citizens Budget Commission breakfast, Menin did not endorse Mayor Zohran Mamdani's proposal to raise city income taxes on high earners ahead of a briefing on it that day. “I believe we need these 580 police officers,” Menin told reporters. The $125.8 billion budget adopted June 30 kept the department's authorized headcount at 35,000 after the plan to add 580 officers was dropped the night before the deal.",
+    "Mamdani said the day before that the 580-officer plan had been tied to year-round police training and a Bronx reorganization that the department has since carried out without adding headcount. “I don't think that those same number of officers make sense,” he said, according to amNY. His tax plan would raise the city income tax by 2 percentage points on earners making $1 million to $2.5 million and by 3 points above that, along with higher corporate and unincorporated business tax rates; it needs approval from state lawmakers. Menin and Finance Committee Chair Linda Lee are beginning meetings with the Council's budget negotiating team ahead of the preliminary budget early next year."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/menin-cops-mamdani-tax-hikes-nyc-budget/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-menin-nypd.svg",
+    "alt": "Graphic: Menin presses for 580 officers, City Council Speaker, Citizens Budget Commission, Dec. 15, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-pol-1215-ulrich-verdict",
    "date": "2026-12-15",
@@ -390,13 +413,15 @@
    "title": "FY2028 budget gap and revenue forecasts",
    "opened": "2026-12-11",
    "storyIds": [
-    "nyc-pol-1211-council-revenue-forecast"
+    "nyc-pol-1211-council-revenue-forecast",
+    "nyc-pol-1215-menin-nypd-headcount"
    ],
    "status": "open",
    "watch": "Mayor's preliminary budget; Council hearings; OMB revenue revisions",
    "next": "Preliminary budget, early 2027",
    "sources": [
-    "https://council.nyc.gov/press/2026/12/11/3432/"
+    "https://council.nyc.gov/press/2026/12/11/3432/",
+    "https://www.amny.com/news/menin-cops-mamdani-tax-hikes-nyc-budget/"
    ]
   },
   {
