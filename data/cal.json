@@ -1,21 +1,6 @@
 {
- "asof": "2026-12-21T13:50:00-05:00",
+ "asof": "2026-12-22T04:50:00-05:00",
  "events": [
-  {
-   "date": "2026-12-21",
-   "time": "7:00 PM",
-   "artists": "Oratorio Society of New York: Messiah",
-   "venue": "Stern Auditorium / Perelman Stage, Carnegie Hall",
-   "hood": "Midtown",
-   "genre": "classical",
-   "price": "",
-   "ages": "",
-   "url": "https://osny.org/messiah/",
-   "src": "",
-   "hours": "",
-   "address": "881 Seventh Avenue",
-   "blurb": ""
-  },
   {
    "date": "2026-12-30",
    "time": "",
@@ -221,7 +206,7 @@
    "src": "Madison Square Garden",
    "hours": "Doors 7:00 PM",
    "address": "4 Pennsylvania Plaza, New York, NY 10001",
-   "blurb": "Official venue listing; event date may change due to playoffs.",
+   "blurb": "Official venue listing; event date may change.",
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-19",
    "source_url": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
@@ -240,7 +225,7 @@
    "src": "Madison Square Garden",
    "hours": "Doors 7:00 PM",
    "address": "4 Pennsylvania Plaza, New York, NY 10001",
-   "blurb": "Official venue listing; event date may change due to playoffs.",
+   "blurb": "Official venue listing; event date may change.",
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-19",
    "source_url": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
