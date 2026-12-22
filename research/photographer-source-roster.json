@@ -1,12 +1,12 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-20",
-  "description": "Public professional research roster. On 2026-12-19 all 17 official website URLs were attempted: 8 returned authoritative public pages and 9 remained retrieval-pending. Public social accounts were not added without exact official-site evidence. No handles, affiliations, or activity were inferred.",
+  "as_of": "2026-12-22",
+  "description": "Public professional research roster. On 2026-12-22 all 21 stored official URLs for 20 roster members were attempted: 19 URLs returned public pages; Todd Owyoung remained verified through one reachable primary portfolio while a second portfolio endpoint failed; Vilerx Perez's portfolio endpoint and exact official-site social link remained retrieval-pending. One new NYC professional was added from a primary portfolio. No handles, affiliations or activity were inferred.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 17,
-    "total": 20
+    "new_evidence_reviewed": 21,
+    "total": 21
   },
   "records": [
     {
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "live events and artist portraits"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -61,7 +61,7 @@
       "verified_specialties": [
         "live music photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -89,7 +89,7 @@
       "verified_specialties": [
         "concert photography and videography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -117,7 +117,7 @@
       "verified_specialties": [
         "music photojournalism and events"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -145,7 +145,7 @@
       "verified_specialties": [
         "concerts, documentary and nightlife"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -173,7 +173,7 @@
       "verified_specialties": [
         "music, events and portraits"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -201,7 +201,7 @@
       "verified_specialties": [
         "music journalism and concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -229,7 +229,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -257,7 +257,7 @@
       "verified_specialties": [
         "portrait and live music photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -285,7 +285,7 @@
       "verified_specialties": [
         "concert and band portraits"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -313,7 +313,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -341,7 +341,7 @@
       "verified_specialties": [
         "music photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -369,7 +369,7 @@
       "verified_specialties": [
         "live music and concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -397,7 +397,7 @@
       "verified_specialties": [
         "concert, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -425,7 +425,7 @@
       "verified_specialties": [
         "underground and DIY concert photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     },
@@ -452,7 +452,7 @@
         "https://www.valeriemaganphoto.com/contact"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
@@ -480,7 +480,7 @@
         "https://www.aleccastillo.com/about"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
@@ -510,8 +510,8 @@
       "verified_specialties": [
         "concert, festival, tour and musician portrait photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
-      "last_check_state": "verified_primary_official_website",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "official_public_website_reachable",
       "last_news_date": null
     },
     {
@@ -538,8 +538,8 @@
       "verified_specialties": [
         "concert, live music, event and nightlife photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
-      "last_check_state": "verified_primary_official_website",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "official_public_website_reachable",
       "last_news_date": null
     },
     {
@@ -569,9 +569,37 @@
       "verified_specialties": [
         "documentary, portrait, editorial and fashion photography"
       ],
-      "last_checked_at": "2026-12-20T08:55:00-05:00",
-      "last_check_state": "verified_primary_portfolio_and_current_secondary_location_evidence",
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "official_portfolio_retrieval_pending_prior_evidence_preserved",
       "last_news_date": "2026-12-19"
+    },
+    {
+      "public_professional_name": "Marc Millman",
+      "actual_city_state": "New York City, NY",
+      "official_urls": [
+        "https://marc-millman-photos.myshopify.com/"
+      ],
+      "source_evidence_urls": [
+        "https://marc-millman-photos.myshopify.com/"
+      ],
+      "public_social_urls": [],
+      "status": "verified_official_public_website",
+      "specialties": [
+        "concert, venue and live performance photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-22",
+      "canonical_id": "nyc-photographer-marc-millman",
+      "verified_specialties": [
+        "concert, venue and live performance photography"
+      ],
+      "last_checked_at": "2026-12-22T08:46:00-05:00",
+      "last_check_state": "verified_primary_official_website",
+      "last_news_date": null
     }
   ]
 }
