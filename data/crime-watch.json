@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-21",
+ "asof": "2026-12-22",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1221-mdc-indictment",
+   "date": "2026-12-21",
+   "kind": "Assault charges",
+   "area": "Sunset Park, Brooklyn",
+   "dept": "POLICE",
+   "headline": "Seven men indicted, accused of armed ambush on fellow inmates at Brooklyn federal jail",
+   "body": [
+    "A federal grand jury in Brooklyn has indicted seven men accused of attacking fellow inmates with makeshift knives inside the Metropolitan Detention Center in Sunset Park, amNY reported, citing federal prosecutors. The indictment, returned Dec. 18, charges Iberson Jimenez, Enrique Gustavo Boada Yanez, Yorvin Gomez, Kellen Alejandro Jaspe Bustamante, Oscar Olivencia, Juan Jose Polanco Rodriguez and Jeilin Portes Guaba with conspiracy to commit assault with a dangerous weapon, assault with a dangerous weapon and possession of contraband in prison. Each faces up to 10 years in prison if convicted.",
+    "Prosecutors allege that at about 7:20 a.m. on Sept. 6, the men, already held at the jail on other charges, armed themselves, split into groups and entered three cells, then continued the attack into a hallway; several inmates needed medical treatment and some were taken to hospitals. U.S. Attorney Joseph Nocella Jr. said the defendants allegedly “carried out a brazen and coordinated early morning ambush.” James C. Barnacle Jr., assistant director in charge of the FBI's New York office, said, “Those who seek to bring violence into Bureau of Prisons facilities should expect swift consequences.” The defendants are presumed innocent."
+   ],
+   "sources": [
+    [
+     "amNY, Dec. 21, 2026",
+     "https://www.amny.com/police-fire/seven-man-charged-ambush-assault-brooklyn-jail/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-police.svg",
+    "alt": "Crime Watch graphic: red and blue police lights",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1221-bronx-5-train-slashing",
+   "date": "2026-12-21",
+   "kind": "Assault",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Man slashed across the face on Manhattan-bound 5 train in the Bronx; attacker fled at 138th Street",
+   "body": [
+    "A 48-year-old man was slashed across the face aboard a Manhattan-bound 5 train in the Bronx just before 6 a.m. Monday, Dec. 21, amNY reported, citing police. According to a preliminary investigation, the man and another rider had a verbal dispute as the train approached the 138th Street station, and the other rider pulled out a knife and slashed him before getting off at 138th Street and running away.",
+    "The man stayed on the train until the 86th Street station in Manhattan, where he reported the attack, police said. Emergency medical workers took him to Cornell Medical Center in stable condition. No arrest had been made, and police described the attacker as last seen wearing black pants and a gray sweater. Anyone with information is asked to call NYPD Crime Stoppers at 800-577-TIPS."
+   ],
+   "sources": [
+    [
+     "amNY, Dec. 21, 2026",
+     "https://www.amny.com/news/man-slashed-bronx-subway-train-12212026/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1220-river-park-towers",
    "date": "2026-12-20",
@@ -382,6 +430,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-21",
+   "area": "Sunset Park, Brooklyn",
+   "headline": "U.S. Attorney on indictment in Metropolitan Detention Center inmate attack",
+   "url": "https://www.amny.com/police-fire/seven-man-charged-ambush-assault-brooklyn-jail/",
+   "who": "FBI Assistant Director in Charge James C. Barnacle Jr.",
+   "source": "amNY",
+   "quote": "Those who seek to bring violence into Bureau of Prisons facilities should expect swift consequences."
+  },
+  {
    "date": "2026-12-16",
    "area": "Bronx",
    "headline": "Bronx DA on 200-count gun-trafficking indictment",
@@ -671,6 +728,45 @@
    "sources": [
     "https://www.fox5ny.com/news/stabbing-fatal-bronx-man-investigation-crime-police",
     "https://www.yahoo.com/news/articles/man-killed-early-morning-bronx-124858395.html"
+   ]
+  },
+  {
+   "id": "nyc-mdc-inmate-ambush",
+   "title": "Inmate attack at the Metropolitan Detention Center, Brooklyn (Sept. 6)",
+   "area": "Sunset Park, Brooklyn",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "nyc-1221-mdc-indictment"
+   ],
+   "status": "open: seven men indicted Dec. 18 in federal court in Brooklyn",
+   "watch": [
+    "arraignment",
+    "pleas",
+    "trial dates",
+    "U.S. Attorney statements"
+   ],
+   "next": "Arraignment, federal court in Brooklyn",
+   "sources": [
+    "https://www.amny.com/police-fire/seven-man-charged-ambush-assault-brooklyn-jail/"
+   ]
+  },
+  {
+   "id": "nyc-bronx-5-train-slashing",
+   "title": "Slashing on a 5 train in the Bronx (Dec. 21)",
+   "area": "Bronx",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "nyc-1221-bronx-5-train-slashing"
+   ],
+   "status": "open: no arrest as of Dec. 21",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.amny.com/news/man-slashed-bronx-subway-train-12212026/"
    ]
   }
  ]
