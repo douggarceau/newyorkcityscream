@@ -1,0 +1,66 @@
+{
+  "run_date": "2026-12-22",
+  "run_time_et": "08:46",
+  "hub": "nyc",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "categories_loaded": 68,
+    "starting_search_phrases_loaded": 572,
+    "canonical_and_local_blob_match": true
+  },
+  "rotation": {
+    "targeted_public_search_combinations": 17,
+    "focus_category_ids": [
+      1,
+      9,
+      16,
+      18,
+      23,
+      39,
+      67
+    ],
+    "focus_localities": [
+      "Manhattan",
+      "Brooklyn",
+      "White Plains",
+      "Lower East Side"
+    ],
+    "source_types": [
+      "official professional portfolios",
+      "official organizer calendars",
+      "municipal calendars",
+      "official museum pages",
+      "primary ticket pages"
+    ]
+  },
+  "photographer_roster": {
+    "previous_members_checked": 20,
+    "official_urls_attempted": 21,
+    "official_urls_reachable": 19,
+    "official_urls_failed": 2,
+    "people_with_reachable_primary": 19,
+    "official_social_pages_blocked": 1,
+    "new_verified_members": 1,
+    "total_members_after_run": 21
+  },
+  "publishing": {
+    "events_added": 4,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "calendar_total_after_run": 14,
+    "fresh_articles_added": 0,
+    "ticket_watch_entries_added": 0,
+    "category_links_added": 1,
+    "deduplicated_removed": 4
+  },
+  "unresolved": [
+    "Vilerx Perez official portfolio endpoint and exact social page were not retrievable; prior verified evidence was preserved.",
+    "Todd Owyoung's secondary portfolio endpoint failed, but his primary I Shoot Shows portfolio remained reachable."
+  ],
+  "notes": [
+    "No Apify or paid scraping used.",
+    "No public story was manufactured; today’s verified discoveries qualified as calendar/source-index updates.",
+    "NYC master visual/component files were not changed."
+  ]
+}
