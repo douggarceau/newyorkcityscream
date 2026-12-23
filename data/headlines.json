@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T08:55:00-05:00",
+ "asof": "2026-12-23T13:48:00-05:00",
  "items": [
   {
    "h": "Vogue Features NYC Photographer Vilerx Perez’s Reclamation Archive",
@@ -206,6 +206,26 @@
    "town": "National",
    "date": "2026-12-23",
    "rank": 3
+  },
+  {
+   "h": "& Juliet Plays Its Final Broadway Performance on January 3",
+   "sum": "The musical closes at the Stephen Sondheim Theatre after a four-year Broadway run.",
+   "outlet": "New York City Scream",
+   "url": "?story=and-juliet-final-performance-sondheim-2027",
+   "story": "and-juliet-final-performance-sondheim-2027",
+   "town": "Midtown",
+   "date": "2026-12-23",
+   "rank": 5
+  },
+  {
+   "h": "Just in Time Closes on Broadway January 10, Then Starts a Tour",
+   "sum": "The musical's final Broadway performance is at the Circle in the Square Theatre on January 10, 2027.",
+   "outlet": "New York City Scream",
+   "url": "?story=just-in-time-circle-in-the-square-closing-2027",
+   "story": "just-in-time-circle-in-the-square-closing-2027",
+   "town": "Midtown",
+   "date": "2026-12-23",
+   "rank": 5
   }
  ]
 }
