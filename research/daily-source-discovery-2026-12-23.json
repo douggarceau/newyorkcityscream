@@ -1,0 +1,120 @@
+{
+  "run_date": "2026-12-23",
+  "run_time_et": "08:55",
+  "hub": "nyc",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "categories_loaded": 68,
+    "starting_search_phrases_loaded": 572,
+    "canonical_and_local_blob_match": true,
+    "canonical_blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d"
+  },
+  "rotation": {
+    "targeted_public_search_combinations": 7,
+    "focus_category_ids": [
+      1,
+      12,
+      17,
+      50,
+      57
+    ],
+    "focus_localities": [
+      "Manhattan",
+      "Brooklyn",
+      "Bronx",
+      "East Rutherford"
+    ],
+    "source_types": [
+      "official professional portfolios",
+      "official business and studio pages",
+      "municipal residency pages",
+      "official venue and primary ticket pages"
+    ],
+    "note": "All 68 categories and 572 seed phrases were loaded; this run rotated into five undercovered category IDs rather than re-querying every phrase."
+  },
+  "photographer_roster": {
+    "previous_members_checked": 21,
+    "official_primary_urls_attempted": 21,
+    "official_primary_urls_reachable": 20,
+    "official_primary_urls_blocked": 1,
+    "official_social_pages_attempted": 1,
+    "official_social_pages_blocked": 1,
+    "new_verified_members": 1,
+    "total_members_after_run": 22
+  },
+  "publishing": {
+    "fresh_source_linked_headlines_added": 1,
+    "original_full_articles_added": 0,
+    "events_added": 0,
+    "events_updated": 0,
+    "events_cancelled": 0,
+    "calendar_total_after_run": 14,
+    "ticket_watch_entries_added": 0,
+    "category_links_added": 2,
+    "deduplicated_removed": 0
+  },
+  "verified_new_sources": [
+    {
+      "name": "Mel D. Cole",
+      "entity_type": "individual photographer",
+      "category_ids": [
+        1
+      ],
+      "public_url": "https://www.meldcole.com/onstage",
+      "actual_city_state": "New York City, NY"
+    },
+    {
+      "name": "Zampol Productions",
+      "entity_type": "recording studio and engineering team",
+      "category_ids": [
+        12
+      ],
+      "public_url": "https://zampolproductions.com/",
+      "actual_city_state": "New York, NY"
+    },
+    {
+      "name": "New York Vintage",
+      "entity_type": "vintage fashion and styling resource",
+      "category_ids": [
+        17
+      ],
+      "public_url": "https://www.newyorkvintage.com/about/",
+      "actual_city_state": "New York, NY"
+    }
+  ],
+  "fresh_editorial_items": [
+    {
+      "title": "Vogue Features NYC Photographer Vilerx Perez’s Reclamation Archive",
+      "source": "Vogue / PhotoVogue",
+      "source_date": "2026-12-18",
+      "source_url": "https://www.vogue.com/article/reclamation-by-vilerx-perez",
+      "local_connection": "NYC-based photographer; feature includes Brooklyn and Bronx work",
+      "publication_action": "Added as an external source-linked headline; no source image copied."
+    }
+  ],
+  "ticket_watch": {
+    "official_pages_checked": [
+      "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
+      "https://www.msg.com/events-tickets/slayyyter-the-dare-madison-square-garden-june-2027/3B006549F74283E7",
+      "https://www.metlifestadium.com/events/"
+    ],
+    "new_entries": 0,
+    "reason": "Current official listings duplicated existing ticket-watch records or were not newly announced; no stale on-sale item was presented as fresh."
+  },
+  "template_audit": {
+    "network_type_css_blob": "d1b69feea1406d754b9f5b6630146e1ba85091e8",
+    "fpns_js_blob": "255584c91d1fb522fda1f0e19efd4489d5e15e29",
+    "matches_nyc_reference": true,
+    "destructive_replacement": false
+  },
+  "blockers": [
+    "Vilerx Perez's portfolio endpoint was inaccessible, but current identity and NYC connection were corroborated by Vogue.",
+    "The one stored Instagram page was inaccessible to the public research tool; no activity was inferred."
+  ],
+  "notes": [
+    "No Apify or paid scraping used.",
+    "No event or ticket-watch entry was added without a new primary-source basis.",
+    "Existing template, masthead, navigation, shared assets and valid local coverage were preserved."
+  ]
+}
