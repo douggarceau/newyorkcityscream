@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "dept": "NYPD",
  "stories": [
   {
@@ -367,6 +367,54 @@
     "outlet": "CBS New York",
     "title": "2 dead after officers fatally shoot gunman in Queens, police say",
     "date": "2026-12-08"
+   }
+  },
+  {
+   "id": "nyc-1222-astoria-bar-shooting",
+   "date": "2026-12-22",
+   "kind": "Shooting",
+   "area": "Queens",
+   "dept": "NYPD",
+   "headline": "Staten Island man arrested after bystander is shot outside Astoria bar",
+   "body": [
+    "A 43-year-old woman standing outside a bar on Steinway Street in Astoria was struck in the left thigh and left arm when a man fired at another man after an argument at about 8:36 p.m. Tuesday, Dec. 22, amNY reported, citing police sources. According to the report, the gunman had a verbal dispute with the other man outside 31-31 Steinway Street, was overheard saying, “Stay here, I'm gonna be right back,” went into the bar for his jacket, then came back out, pulled a gun and fired. The shots missed the man he was aiming at.",
+    "Officers from the 114th Precinct stopped the alleged shooter as he tried to leave the area and recovered the gun allegedly used, amNY reported. Law enforcement sources identified him as Pedro Martinez, 33, of Staten Island, who faces charges of assault and criminal possession of a weapon. Emergency medical workers took the woman to Elmhurst Hospital, where she was listed in stable condition. Martinez is presumed innocent."
+   ],
+   "sources": [
+    [
+     "amNY, Dec. 23, 2026",
+     "https://www.amny.com/news/queens-shooting-bar-staten-island-man-12222026/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1220-highbridge-homicide",
+   "date": "2026-12-20",
+   "kind": "Homicide",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "19-year-old man shot and killed inside Highbridge apartment; police seek three men who fled",
+   "body": [
+    "A 19-year-old man was shot once in the torso inside an eighth-floor apartment in a Richman Plaza building in Highbridge just after 6 p.m. Sunday, Dec. 20, and died at Saint Barnabas Hospital, amNY reported, citing law enforcement sources. Officers from the 46th Precinct took him to the hospital in a police car. He was believed to have been visiting a friend, according to the report.",
+    "Three young men dressed in black ran from the apartment and left him inside, amNY reported. Police had made no arrest, and detectives were still working to determine what led to the shooting. Anyone with information is asked to call NYPD Crime Stoppers at 800-577-TIPS or, in Spanish, 888-57-PISTA."
+   ],
+   "sources": [
+    [
+     "amNY, Dec. 21, 2026",
+     "https://www.amny.com/news/teen-shot-bronx-12212026/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
    }
   }
  ],
@@ -767,6 +815,45 @@
    "next": "",
    "sources": [
     "https://www.amny.com/news/man-slashed-bronx-subway-train-12212026/"
+   ]
+  },
+  {
+   "id": "nyc-astoria-bar-shooting",
+   "title": "Bystander shot outside Steinway Street bar in Astoria (Dec. 22)",
+   "area": "Queens",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "nyc-1222-astoria-bar-shooting"
+   ],
+   "status": "open: suspect arrested; charges of assault and weapon possession reported",
+   "watch": [
+    "arraignment",
+    "charges",
+    "bail",
+    "Queens District Attorney statements"
+   ],
+   "next": "Queens Criminal Court arraignment",
+   "sources": [
+    "https://www.amny.com/news/queens-shooting-bar-staten-island-man-12222026/"
+   ]
+  },
+  {
+   "id": "nyc-highbridge-homicide",
+   "title": "Richman Plaza fatal shooting in Highbridge (Dec. 20)",
+   "area": "Bronx",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "nyc-1220-highbridge-homicide"
+   ],
+   "status": "open: no arrest reported as of Dec. 21; three men sought",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.amny.com/news/teen-shot-bronx-12212026/"
    ]
   }
  ]
