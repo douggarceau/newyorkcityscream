@@ -116,5 +116,20 @@
     "No Apify or paid scraping used.",
     "No event or ticket-watch entry was added without a new primary-source basis.",
     "Existing template, masthead, navigation, shared assets and valid local coverage were preserved."
+  ],
+  "deployment": {
+    "github_write_verified": true,
+    "public_homepage_checked": true,
+    "public_what_i_cover_checked": true,
+    "desktop_render_width_px": 1363,
+    "category_count_rendered": 68,
+    "navigation_search_calendar_directory_links_present": true,
+    "new_source_links_live": true,
+    "fresh_headline_live": true,
+    "mobile_render": "not independently emulated in the available browser; responsive source and shared asset parity preserved"
+  },
+  "discrepancies": [
+    "One NYC official portfolio endpoint and the stored Instagram page remained blocked.",
+    "The public homepage content timestamp still showed Dec. 22, 1:47 PM even though the newly added Dec. 23 headline was live; the headline feed itself displayed updated Dec. 23."
   ]
 }
