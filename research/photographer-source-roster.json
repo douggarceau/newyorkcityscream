@@ -1,12 +1,12 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-23",
-  "description": "Public professional research roster. On 2026-12-23 all 21 existing primary public portfolio endpoints were attempted: 20 returned public pages and Vilerx Perez's portfolio remained retrieval-blocked. Vilerx Perez's current New York connection and Dec. 18 professional feature were independently verified through Vogue. One new NYC-based concert photographer was added from a primary public portfolio. The one stored Instagram page remained platform-blocked; no activity was inferred.",
+  "as_of": "2026-12-24",
+  "description": "Public professional research roster. Stored public endpoints checked on December 24, 2026. Endpoint retrieval states are recorded for each existing member. A page retrieval alone does not establish new activity.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 22,
-    "total": 22
+    "new_evidence_reviewed": 23,
+    "total": 23
   },
   "records": [
     {
@@ -33,9 +33,16 @@
       "verified_specialties": [
         "live events and artist portraits"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.marmarphoto.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "DeShaun A. Craddock",
@@ -61,9 +68,16 @@
       "verified_specialties": [
         "live music photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.dac.photography/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Ehud Lazin",
@@ -89,9 +103,16 @@
       "verified_specialties": [
         "concert photography and videography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.ehudlazin.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Grace Kim",
@@ -117,9 +138,16 @@
       "verified_specialties": [
         "music photojournalism and events"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.gracekimphoto.com/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Leyda Luz",
@@ -145,9 +173,16 @@
       "verified_specialties": [
         "concerts, documentary and nightlife"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.leydaluz.com/aboutme",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Edwina Hay",
@@ -173,9 +208,16 @@
       "verified_specialties": [
         "music, events and portraits"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://edwinahay.squarespace.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Sachyn Mital",
@@ -201,9 +243,16 @@
       "verified_specialties": [
         "music journalism and concert photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.sachynmital.com/about/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Christian Wade",
@@ -229,9 +278,16 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.christianwade.me/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Loren Wohl",
@@ -257,9 +313,16 @@
       "verified_specialties": [
         "portrait and live music photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://lorenwohl.com/contact/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Bryna Ross",
@@ -285,9 +348,16 @@
       "verified_specialties": [
         "concert and band portraits"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.brynarossphotography.com/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Greg Cristman (Greg C)",
@@ -313,9 +383,16 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://gregcphotography.com/about-greg-c-photography/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Mike Benigno",
@@ -341,9 +418,16 @@
       "verified_specialties": [
         "music photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.mikebenigno.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Michael Strickland",
@@ -369,9 +453,16 @@
       "verified_specialties": [
         "live music and concert photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://strickles.photos/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Joe Papeo",
@@ -397,9 +488,16 @@
       "verified_specialties": [
         "concert, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.irocktheshot.com/about/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Zinnia Siegel",
@@ -425,9 +523,16 @@
       "verified_specialties": [
         "underground and DIY concert photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.showgraphers.com/photographer/zinnia-siegel",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "canonical_id": "nyc-photographer-valerie-magan",
@@ -452,10 +557,17 @@
         "https://www.valeriemaganphoto.com/contact"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.valeriemaganphoto.com/contact",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "canonical_id": "nyc-photographer-alec-castillo",
@@ -480,10 +592,17 @@
         "https://www.aleccastillo.com/about"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
-      "last_check_state": "official_public_website_reachable"
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.aleccastillo.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Todd Owyoung",
@@ -510,9 +629,21 @@
       "verified_specialties": [
         "concert, festival, tour and musician portrait photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
-      "last_check_state": "official_public_website_reachable",
-      "last_news_date": null
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "last_check_state": "official_public_website_partially_reachable",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://ishootshows.com/about/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.toddowyoung.com/",
+          "kind": "public_website",
+          "state": "unresolved"
+        }
+      ]
     },
     {
       "public_professional_name": "Jenya Mironov",
@@ -538,9 +669,16 @@
       "verified_specialties": [
         "concert, live music, event and nightlife photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_check_state": "official_public_website_reachable",
-      "last_news_date": null
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://jpxstudios.com/events/concerts",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Vilerx Perez",
@@ -569,9 +707,21 @@
       "verified_specialties": [
         "documentary, portrait, editorial and fashion photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_check_state": "official_public_website_retrieval_blocked",
-      "last_news_date": "2026-12-18"
+      "last_news_date": "2026-12-18",
+      "last_check_endpoints": [
+        {
+          "url": "https://vilerxperez.com/info",
+          "kind": "public_website",
+          "state": "unresolved"
+        },
+        {
+          "url": "https://www.instagram.com/vilerx/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ]
     },
     {
       "public_professional_name": "Marc Millman",
@@ -597,9 +747,16 @@
       "verified_specialties": [
         "concert, venue and live performance photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_check_state": "official_public_website_reachable",
-      "last_news_date": null
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://marc-millman-photos.myshopify.com/",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
     },
     {
       "public_professional_name": "Mel D. Cole",
@@ -627,7 +784,45 @@
         "music photojournalism",
         "editorial photography"
       ],
-      "last_checked_at": "2026-12-23T08:52:00-05:00",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.meldcole.com/onstage",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
+    },
+    {
+      "public_professional_name": "Janette Beckman",
+      "actual_city_state": "New York, NY",
+      "official_urls": [
+        "https://janettebeckman.com/about/"
+      ],
+      "source_evidence_urls": [
+        "https://janettebeckman.com/about/",
+        "https://www.foam.org/artists/janette-beckman"
+      ],
+      "public_social_urls": [],
+      "status": "verified_public_professional_source",
+      "specialties": [
+        "music photography",
+        "documentary portraiture"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-24",
+      "canonical_id": "nyc-photographer-janette-beckman",
+      "verified_specialties": [
+        "music photography",
+        "documentary portraiture"
+      ],
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable"
     }
