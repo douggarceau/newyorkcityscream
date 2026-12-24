@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-23T13:48:00-05:00",
+ "asof": "2026-12-24T04:58:00-05:00",
  "items": [
   {
    "h": "Vogue Features NYC Photographer Vilerx Perez’s Reclamation Archive",
@@ -31,15 +31,6 @@
    "rank": 5
   },
   {
-   "h": "Earth, Wind & Fire tickets go on sale Friday for two Beacon Theatre dates",
-   "sum": "The Beacon Theatre has confirmed June 25 and 26, 2027 performances, with the public ticket sale scheduled for December 18 at 10 a.m. Eastern.",
-   "outlet": "Beacon Theatre",
-   "url": "https://msg.com/events-tickets/earth-wind-fire-beacon-theatre-june-2027/3B00658BF3F77C8A",
-   "town": "Manhattan",
-   "date": "2026-12-16",
-   "rank": 4
-  },
-  {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
    "sum": "The musical began previews at the St. James Theatre on December 7 and opens January 19, 2027.",
    "outlet": "New York City Scream",
@@ -48,46 +39,6 @@
    "town": "Midtown",
    "date": "2026-12-16",
    "rank": 5
-  },
-  {
-   "h": "Google's Lyria 4 plans a song section by section before making audio",
-   "sum": "Google DeepMind's newest music model drafts a timestamped song plan, then lets users rewrite single sections, swap instruments and translate lyrics.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-google-lyria-4-ai-music-model-2026-12-18",
-   "story": "tech-google-lyria-4-ai-music-model-2026-12-18",
-   "town": "National",
-   "date": "2026-12-18",
-   "rank": 3
-  },
-  {
-   "h": "Greta Van Fleet brings its arena tour to Boston, Brooklyn and Seattle",
-   "sum": "The Michigan rock band's Into The Beginning tour reaches TD Garden on March 5, Barclays Center on March 8 and Climate Pledge Arena on March 24.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-greta-van-fleet-into-the-beginning-tour-boston-brooklyn-seattle-2026-12-18",
-   "story": "nat-greta-van-fleet-into-the-beginning-tour-boston-brooklyn-seattle-2026-12-18",
-   "town": "New York City",
-   "date": "2026-12-18",
-   "rank": 3
-  },
-  {
-   "h": "OpenAI and Anthropic Face Questions on AI That Improves Itself",
-   "sum": "OpenAI says it is not pursuing full recursive self-improvement as the leading labs ship new models in weeks, not months.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-openai-anthropic-recursive-self-improvement-2026-12-19",
-   "story": "tech-openai-anthropic-recursive-self-improvement-2026-12-19",
-   "town": "National",
-   "date": "2026-12-19",
-   "rank": 3
-  },
-  {
-   "h": "Avengers: Doomsday and Dune: Part Three Open on the Same Weekend",
-   "sum": "Forecasters expect the two releases to produce the biggest domestic box office weekend on record.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-avengers-doomsday-dune-part-three-opening-weekend-2026-12-19",
-   "story": "nat-avengers-doomsday-dune-part-three-opening-weekend-2026-12-19",
-   "town": "National",
-   "date": "2026-12-19",
-   "rank": 3
   },
   {
    "h": "JW Anderson Opens Its First New York Flagship in SoHo",
