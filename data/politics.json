@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-24",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -361,6 +361,54 @@
     "credit": "New York City Scream",
     "graphic": true
    }
+  },
+  {
+   "id": "nyc-pol-1223-single-stair",
+   "date": "2026-12-23",
+   "kind": "City Council",
+   "council": true,
+   "headline": "Menin and Riley propose raising the single-stair building limit to eight stories",
+   "body": [
+    "City Council Speaker Julie Menin and Land Use Committee Chair Kevin Riley released a housing plan they call the Proactive Planning Playbook that would raise the city's single-stair limit for residential buildings from six stories to eight, HousingWire reported Dec. 23. Floors could be as large as 3,600 square feet, up from 2,000 square feet under current rules. The Council says the change would open 6,195 small and medium lots that are vacant or underbuilt, and that with two companion code changes they could hold up to 82,000 homes over time without any rezoning.",
+    "The companion changes would let full-floor apartments open directly onto the stairwell in buildings up to eight stories, and would drop the requirement for a trash room on every floor in buildings of up to eight stories with 32 or fewer units. Buildings above six stories would need a standpipe, along with smoke detection in common areas and limits on occupants per floor; the Council says it consulted the Fire Department and firefighter unions. “New York City cannot afford to be reactive in the face of a housing crisis,” Menin said in a statement. The Fire Department objected to an earlier single-stair bill at a September 2025 hearing. The Council plans to introduce the code legislation in January; no bill number or hearing date has been set."
+   ],
+   "sources": [
+    [
+     "HousingWire",
+     "https://www.housingwire.com/articles/nyc-single-stair-code/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-single-stair.svg",
+    "alt": "Graphic: Single-stair code plan, City Council housing proposal, Dec. 23, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1215-levine-savings",
+   "date": "2026-12-15",
+   "kind": "Comptroller",
+   "follows": [
+    "nyc-pol-1211-council-revenue-forecast"
+   ],
+   "headline": "Comptroller Levine urges City Hall to put savings plans in place as he projects slower Wall Street profits",
+   "body": [
+    "City Comptroller Mark Levine said Dec. 14 that Mayor Zohran Mamdani's administration should prepare now for an economic slowdown, The National News Desk reported Dec. 15. Levine's semi-annual report puts tax revenue at $91.2 billion this fiscal year and $92.7 billion next year, about $1.5 billion to $2 billion above City Hall's projection but below the City Council's forecast of $95.3 billion. His office expects securities industry profits to fall to $62.6 billion, down from an earlier expectation of more than $74 billion this year.",
+    "“What we're calling for now is that we prepare for the unknown,” Levine said. “This is what you do when you have uncertainty ahead, and then we prepare by implementing savings plans.” The mayor's office says spending was cut 2.5 percent, but the savings plan has not been made public, the report said. Asked about it, Levine told reporters, “We have no information that's not public on that.” Mamdani has sought more than $8 billion a year in new revenue from higher taxes on wealthy residents and large corporations, which requires action in Albany."
+   ],
+   "sources": [
+    [
+     "The National News Desk via 13WHAM",
+     "https://13wham.com/news/nation-world/nyc-comptroller-warns-mamdani-to-share-plan-to-cut-130-billion-budget-wall-street-economy-city-council-rrt"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-levine-savings.svg",
+    "alt": "Graphic: Comptroller calls for savings plans, Comptroller Mark Levine, Dec. 14, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -374,10 +422,11 @@
    ],
    "status": "open",
    "watch": "Mayor's signature; licensing rules from the Department of Consumer and Worker Protection; effective date; any legal challenge",
-   "next": "Passed Dec. 17, 2026 (vote count not published in the Council release). Next: mayor's signature and DCWP rules.",
+   "next": "Passed Dec. 17, 2026, 41 to 8 (City & State). Amazon said it expects its delivery partners to challenge the law in court; no suit reported yet. Next: mayor's signature and DCWP rules; most rules take effect in about a year.",
    "sources": [
     "https://council.nyc.gov/press/2026/12/10/3422/",
-    "https://council.nyc.gov/press/2026/12/17/3448/"
+    "https://council.nyc.gov/press/2026/12/17/3448/",
+    "https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/"
    ]
   },
   {
@@ -414,14 +463,16 @@
    "opened": "2026-12-11",
    "storyIds": [
     "nyc-pol-1211-council-revenue-forecast",
-    "nyc-pol-1215-menin-nypd-headcount"
+    "nyc-pol-1215-menin-nypd-headcount",
+    "nyc-pol-1215-levine-savings"
    ],
    "status": "open",
    "watch": "Mayor's preliminary budget; Council hearings; OMB revenue revisions",
    "next": "Preliminary budget, early 2027",
    "sources": [
     "https://council.nyc.gov/press/2026/12/11/3432/",
-    "https://www.amny.com/news/menin-cops-mamdani-tax-hikes-nyc-budget/"
+    "https://www.amny.com/news/menin-cops-mamdani-tax-hikes-nyc-budget/",
+    "https://13wham.com/news/nation-world/nyc-comptroller-warns-mamdani-to-share-plan-to-cut-130-billion-budget-wall-street-economy-city-council-rrt"
    ]
   },
   {
@@ -521,6 +572,20 @@
    "next": "Sentencing Feb. 23, 2027",
    "sources": [
     "https://qns.com/2026/12/ulrich-guilty-accepting-bribes/"
+   ]
+  },
+  {
+   "id": "nyc-single-stair",
+   "title": "Single-stair building code change",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "nyc-pol-1223-single-stair"
+   ],
+   "status": "open",
+   "watch": "Introduction of the code bill, Intro number, hearing, Fire Department testimony, vote",
+   "next": "Council plans to introduce the code legislation in January 2027",
+   "sources": [
+    "https://www.housingwire.com/articles/nyc-single-stair-code/"
    ]
   }
  ]
