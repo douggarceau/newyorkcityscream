@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-20",
+  "last_verified": "2026-12-24",
   "events": [
     {
       "id": "empire-tattoo27",
@@ -92,6 +92,33 @@
       "verified_at": "2026-12-16",
       "notes": "Ages 14+ recommended; date may change due to playoffs.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "noah-kahan-metlife-2027",
+      "event_name": "Noah Kahan: The Last Of The Bugs World Tour",
+      "event_type": "Concert",
+      "venue": "MetLife Stadium",
+      "actual_city_state": "East Rutherford, NJ",
+      "event_start": "2027-06-18T18:30:00",
+      "event_end": null,
+      "performance_dates": [
+        "2027-06-18",
+        "2027-06-19"
+      ],
+      "official_event_url": "https://www.metlifestadium.com/events/detail/noah-kahan",
+      "primary_ticket_url": "https://www.ticketmaster.com/noah-kahan-tickets/artist/2385568?venueId=1233",
+      "ticket_status": "Venue lists on sale now. Check Ticketmaster for current inventory.",
+      "general_on_sale_start": "2026-11-12T12:00:00",
+      "presale_start": "2026-11-10T12:00:00",
+      "presale_end": null,
+      "source_urls": [
+        "https://www.metlifestadium.com/events/detail/noah-kahan",
+        "https://www.metlifestadium.com/news/detail/noah-kahan-the-last-of-the-bugs-world-tour-to-make-a-stop-at-metlife-stadium-on-june-18-2027",
+        "https://www.ticketmaster.com/noah-kahan-tickets/artist/2385568?venueId=1233"
+      ],
+      "verified_at": "2026-12-24",
+      "timezone": "America/New_York",
+      "notes": "Both shows start at 6:30 PM ET. The venue’s October 29 announcement lists an artist presale starting November 10 at noon ET and general sale November 12 at noon ET. The June 19 listing was verified separately. Face Value Exchange resale is distinct from primary inventory."
     },
     {
       "id": "slayyyter27",
