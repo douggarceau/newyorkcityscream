@@ -1,0 +1,1216 @@
+{
+  "run_date": "2026-12-24",
+  "hub": "nyc",
+  "radius_miles": 50,
+  "canonical_rules": {
+    "version": "2026-12-16.7",
+    "blob_sha": "144b88f978e3ddf746fc9c7099e7ea6336e1fa7d",
+    "local_copy_matches": true,
+    "shared_discovery_and_template_sections_match": true,
+    "categories_loaded": 68,
+    "keyword_bank_size": 572
+  },
+  "category_rotation": {
+    "categories_queried": 68,
+    "canonical_phrases_executed": 68,
+    "queries": [
+      {
+        "id": 1,
+        "kw": "performance photographer",
+        "loc": "Paterson"
+      },
+      {
+        "id": 2,
+        "kw": "pinup model",
+        "loc": "New Brunswick"
+      },
+      {
+        "id": 3,
+        "kw": "independent musician",
+        "loc": "New Rochelle"
+      },
+      {
+        "id": 4,
+        "kw": "independent filmmaker",
+        "loc": "Freeport"
+      },
+      {
+        "id": 5,
+        "kw": "local interview podcast",
+        "loc": "Brooklyn"
+      },
+      {
+        "id": 6,
+        "kw": "independent music magazine",
+        "loc": "Newark"
+      },
+      {
+        "id": 7,
+        "kw": "radio interview host",
+        "loc": "Ridgewood NJ"
+      },
+      {
+        "id": 8,
+        "kw": "concert venue proprietor",
+        "loc": "Yonkers"
+      },
+      {
+        "id": 9,
+        "kw": "concert promoter",
+        "loc": "Garden City"
+      },
+      {
+        "id": 10,
+        "kw": "record sleeve artist",
+        "loc": "Tarrytown"
+      },
+      {
+        "id": 11,
+        "kw": "album producer",
+        "loc": "Jersey City"
+      },
+      {
+        "id": 12,
+        "kw": "mixing engineer",
+        "loc": "Fort Lee"
+      },
+      {
+        "id": 13,
+        "kw": "punk label",
+        "loc": "Red Bank"
+      },
+      {
+        "id": 14,
+        "kw": "talent management",
+        "loc": "Greenwich"
+      },
+      {
+        "id": 15,
+        "kw": "production technician",
+        "loc": "Oyster Bay"
+      },
+      {
+        "id": 16,
+        "kw": "independent music retailer",
+        "loc": "Staten Island"
+      },
+      {
+        "id": 17,
+        "kw": "vintage fashion designer",
+        "loc": "Elizabeth"
+      },
+      {
+        "id": 18,
+        "kw": "cabaret performer",
+        "loc": "Edison"
+      },
+      {
+        "id": 19,
+        "kw": "music history archive",
+        "loc": "Port Chester"
+      },
+      {
+        "id": 20,
+        "kw": "band fan community",
+        "loc": "Huntington"
+      },
+      {
+        "id": 21,
+        "kw": "car show organizer",
+        "loc": "Queens"
+      },
+      {
+        "id": 22,
+        "kw": "motorcycle paint artist",
+        "loc": "Montclair"
+      },
+      {
+        "id": 23,
+        "kw": "flash tattoo event",
+        "loc": "Morristown"
+      },
+      {
+        "id": 24,
+        "kw": "vintage beauty specialist",
+        "loc": "White Plains"
+      },
+      {
+        "id": 25,
+        "kw": "burlesque costume designer",
+        "loc": "Long Beach NY"
+      },
+      {
+        "id": 26,
+        "kw": "rockabilly dance teacher",
+        "loc": "Manhattan"
+      },
+      {
+        "id": 27,
+        "kw": "cabaret host",
+        "loc": "Hoboken"
+      },
+      {
+        "id": 28,
+        "kw": "cocktail event bartender",
+        "loc": "Hackensack"
+      },
+      {
+        "id": 29,
+        "kw": "band poster printer",
+        "loc": "Long Island City"
+      },
+      {
+        "id": 30,
+        "kw": "show flyer distributor",
+        "loc": "Hempstead"
+      },
+      {
+        "id": 31,
+        "kw": "acoustic house concert",
+        "loc": "Nyack"
+      },
+      {
+        "id": 32,
+        "kw": "teen music showcase",
+        "loc": "New York City"
+      },
+      {
+        "id": 33,
+        "kw": "independent zine publisher",
+        "loc": "Union City"
+      },
+      {
+        "id": 34,
+        "kw": "show flyer designer",
+        "loc": "Asbury Park"
+      },
+      {
+        "id": 35,
+        "kw": "bootleg archive authorized",
+        "loc": "Stamford"
+      },
+      {
+        "id": 36,
+        "kw": "bass repair technician",
+        "loc": "Farmingdale"
+      },
+      {
+        "id": 37,
+        "kw": "band lockout studio",
+        "loc": "Bronx"
+      },
+      {
+        "id": 38,
+        "kw": "roller skate club",
+        "loc": "Paterson"
+      },
+      {
+        "id": 39,
+        "kw": "circus festival",
+        "loc": "New Brunswick"
+      },
+      {
+        "id": 40,
+        "kw": "local artist promotion service",
+        "loc": "New Rochelle"
+      },
+      {
+        "id": 41,
+        "kw": "touring band hospitality network",
+        "loc": "Freeport"
+      },
+      {
+        "id": 42,
+        "kw": "house concert network",
+        "loc": "Brooklyn"
+      },
+      {
+        "id": 43,
+        "kw": "residency venue accommodation",
+        "loc": "Newark"
+      },
+      {
+        "id": 44,
+        "kw": "artist friendly rental listing",
+        "loc": "Ridgewood NJ"
+      },
+      {
+        "id": 45,
+        "kw": "music tour hostel",
+        "loc": "Yonkers"
+      },
+      {
+        "id": 46,
+        "kw": "affordable artist loft",
+        "loc": "Garden City"
+      },
+      {
+        "id": 47,
+        "kw": "artist shared work live program",
+        "loc": "Tarrytown"
+      },
+      {
+        "id": 48,
+        "kw": "income qualified artist apartment",
+        "loc": "Jersey City"
+      },
+      {
+        "id": 49,
+        "kw": "musician touring sublet public listing",
+        "loc": "Fort Lee"
+      },
+      {
+        "id": 50,
+        "kw": "live in artist residency",
+        "loc": "Red Bank"
+      },
+      {
+        "id": 51,
+        "kw": "crew van rental",
+        "loc": "Greenwich"
+      },
+      {
+        "id": 52,
+        "kw": "band equipment rideshare",
+        "loc": "Oyster Bay"
+      },
+      {
+        "id": 53,
+        "kw": "tour bus driver service",
+        "loc": "Staten Island"
+      },
+      {
+        "id": 54,
+        "kw": "tour logistics equipment",
+        "loc": "Elizabeth"
+      },
+      {
+        "id": 55,
+        "kw": "overnight parking facility",
+        "loc": "Edison"
+      },
+      {
+        "id": 56,
+        "kw": "touring route travel advisory",
+        "loc": "Port Chester"
+      },
+      {
+        "id": 57,
+        "kw": "backline rental",
+        "loc": "Huntington"
+      },
+      {
+        "id": 58,
+        "kw": "DIY show exchange",
+        "loc": "Queens"
+      },
+      {
+        "id": 59,
+        "kw": "load-in coordinator",
+        "loc": "Montclair"
+      },
+      {
+        "id": 60,
+        "kw": "music business workshop",
+        "loc": "Morristown"
+      },
+      {
+        "id": 61,
+        "kw": "independent musician production mentor",
+        "loc": "White Plains"
+      },
+      {
+        "id": 62,
+        "kw": "band recording credits",
+        "loc": "Long Beach NY"
+      },
+      {
+        "id": 63,
+        "kw": "band member mix engineer",
+        "loc": "Manhattan"
+      },
+      {
+        "id": 64,
+        "kw": "independent recording group",
+        "loc": "Hoboken"
+      },
+      {
+        "id": 65,
+        "kw": "four track recording",
+        "loc": "Hackensack"
+      },
+      {
+        "id": 66,
+        "kw": "mobile phone photographer",
+        "loc": "Long Island City"
+      },
+      {
+        "id": 67,
+        "kw": "dive bar live bands",
+        "loc": "Hempstead"
+      },
+      {
+        "id": 68,
+        "kw": "weekly gig musician",
+        "loc": "Nyack"
+      }
+    ],
+    "note": "First pass ran one canonical phrase per category and locality, with additional venue, current-event, roster and future ticket searches. The other canonical phrases remain in rotation."
+  },
+  "roster": {
+    "new_individuals": 1,
+    "photographer_records_after_run": 23,
+    "existing_primary_and_secondary_website_endpoints_checked": 23,
+    "website_endpoints_retrieved": 21,
+    "stored_social_endpoints_checked": 1,
+    "unresolved": [
+      {
+        "u": "https://www.toddowyoung.com/",
+        "name": "Todd Owyoung",
+        "type": "photo",
+        "state": "unresolved"
+      },
+      {
+        "u": "https://vilerxperez.com/info",
+        "name": "Vilerx Perez",
+        "type": "photo",
+        "state": "unresolved"
+      },
+      {
+        "u": "https://www.instagram.com/vilerx/",
+        "name": "Vilerx Perez",
+        "type": "photo",
+        "state": "unresolved"
+      }
+    ],
+    "note": "A retrieved portfolio does not establish new activity. Unlisted social accounts and separate calendars were not comprehensively located or checked."
+  },
+  "venue_roster": {
+    "candidates_read": 100,
+    "candidate_specific_searches": 100,
+    "stored_urls_unique": 6,
+    "stored_urls_with_page_retrieved": 6,
+    "stored_candidate_sources": [
+      {
+        "venue": "Madison Square Garden",
+        "url": "https://www.jambase.com/show/andrea-bocelli-madison-square-garden-20261216",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Metropolitan Opera House",
+        "url": "https://www.tickpick.com/buy-metropolitan-opera-samson-et-dalila-tickets-metropolitan-opera-at-lincoln-center-12-18-26-7pm/7748921/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Stern Auditorium / Perelman Stage, Carnegie Hall",
+        "url": "https://osny.org/messiah/",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Barclays Center",
+        "url": "https://www.ticketmaster.com/katt-williams-tickets/artist/909242",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "UBS Arena",
+        "url": "https://www.ticketmaster.com/katt-williams-tickets/artist/909242",
+        "record_source_type": "existing_calendar_record",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Acoustik Garden Lounge",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "ALPHAVILLE",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Nublu",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Desert 5 Spot NY",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "pinkFROG cafe",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Zinc Bar",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Pangea",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Blue Note Jazz Club",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Mercury Lounge",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Smoke Jazz & Supper Club",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sleepwalk",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Cassette",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Birdland Theater",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Pianos: Showroom",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Purgatory",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Brooklyn Music Kitchen",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "54 Below",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Sultan Room",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Bowery Ballroom",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "C'mon Everybody",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Jazz Gallery",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Pianos: The Mezzanine",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Le Poisson Rouge",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Moondog HiFi",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "LIC Bar",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Bronx Music Hall",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Littlefield",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "H0l0",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Marquee New York",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "LISTEN",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Somewhere Nowhere NYC",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Red Eye NY",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Deluxx Fluxx",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Nebula",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "SEA WOLF BUSHWICK",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "TV Eye",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Ornithology Jazz Club",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Elsewhere",
+        "url": "https://roaminnyc.com/live-music/",
+        "record_source_type": "current_event_listing",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Captain’s Bar & Grille",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Clara’s Gramercy",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Clinton Hall — 36th Street",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Cousin Larry’s",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Ding-a-ling",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Double",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Downtown Social",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Drop Off Service",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Eastpoint Bar",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Ernie O’Malleys",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "FancyFree",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Finback Brewery LIC",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Focal Point Beer Co.",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Gaf East",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Gin Mill",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Judy Z’s Sports Tavern & Kitchen",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Keg & Lantern Brewing",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Laurels Cafe & Bar",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lavender Lake",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lion’s Head Tavern",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Nook",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Northern Bell",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Other Half Brewing Co. — Domino Park",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Perfect Pint — East",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Phil Hughes Bar",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Small Change",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sundays Well",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sunswick 35/35",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Talea Beer Co. — Cobble Hill",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Vale Public House",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Washington Commons",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Westbury",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Wheelhouse",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Mom’s Astoria",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "American Whiskey",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Bier & Cheese Collective",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Broadway Tavern",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Brooklyn Brewery",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Ella’s Cafe",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Emmy Squared Pizza — Midtown West",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Farm.One",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Finback Brewery — Brooklyn",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Five Lamps NYC",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Hairy Lemon",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Huntress LIC",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Lily’s",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Other Half Brewing Co. — Gowanus",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Overlook",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Phoenix Bar NYC",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Rockaway Brewing Co.",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Rose’s R&R Bar",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Rossi’s Lounge",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Sadie’s Ward",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "The Skillman",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Stretch Pizza — Domino Park",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Tortoise & Hare",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      },
+      {
+        "venue": "Blondie’s Sports",
+        "url": "https://nyctrivialeague.com/",
+        "record_source_type": "official_organizer_schedule",
+        "stored_endpoint_result": "page_retrieved",
+        "discovery_search": "attempted"
+      }
+    ],
+    "note": "Shared listing or organizer URLs are not distinct verified venue calendars. This run did not complete individual primary-calendar and public-social confirmation for all 100 records."
+  },
+  "verified_new_sources": [
+    {
+      "canonical_id": "nyc-photographer-janette-beckman",
+      "public_professional_name": "Janette Beckman",
+      "entity_type": "individual",
+      "hub": "nyc",
+      "actual_city_state": "New York, NY",
+      "category_ids": [
+        1
+      ],
+      "verified_specialties": [
+        "music photography",
+        "documentary portraiture"
+      ],
+      "official_urls": [
+        "https://janettebeckman.com/about/"
+      ],
+      "source_evidence_urls": [
+        "https://janettebeckman.com/about/",
+        "https://www.foam.org/artists/janette-beckman"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_public_professional_source"
+    },
+    {
+      "canonical_id": "nyc-pirate-studios-brooklyn",
+      "public_professional_name": "Pirate Studios Brooklyn",
+      "entity_type": "organization_or_business",
+      "hub": "nyc",
+      "actual_city_state": "Brooklyn, NY",
+      "category_ids": [
+        37
+      ],
+      "verified_specialties": [
+        "Band rehearsal studios"
+      ],
+      "official_urls": [
+        "https://pirate.com/en/rehearsal-studios/new-york/brooklyn/"
+      ],
+      "source_evidence_urls": [
+        "https://pirate.com/en/rehearsal-studios/new-york/brooklyn/"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_primary_public_source"
+    },
+    {
+      "canonical_id": "nyc-mocada-culture-lab-ii",
+      "public_professional_name": "MoCADA Culture Lab II",
+      "entity_type": "organization_or_business",
+      "hub": "nyc",
+      "actual_city_state": "Brooklyn, NY",
+      "category_ids": [
+        27
+      ],
+      "verified_specialties": [
+        "Public performance programming and event hosts"
+      ],
+      "official_urls": [
+        "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/"
+      ],
+      "source_evidence_urls": [
+        "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/"
+      ],
+      "verification_date": "2026-12-24",
+      "last_checked_at": "2026-12-24T08:42:07-05:00",
+      "status": "verified_primary_public_source"
+    }
+  ],
+  "editorial": {
+    "articles_added": 1,
+    "story_slug": "brooklyn-kwanzaa-mocada-childrens-museum-dec-27-2026",
+    "calendar_events_added": 3,
+    "calendar_feed_records": 17,
+    "calendar_rendered_listing_count": 17,
+    "additional_upcoming_sports_feed_records": 0,
+    "existing_events_cancelled_or_removed": 0,
+    "category_links_added": 2,
+    "ticket_watch_entries_added": 1,
+    "ticket_watch_total": 10,
+    "added_event_sources": [
+      "https://www.brooklynkids.org/events/celebrate-kwanzaa-12-27/",
+      "https://mocada.org/event/come-celebrate-kwanzaa-with-us-2026/",
+      "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/"
+    ],
+    "added_ticket_watch": "noah-kahan-metlife-2027"
+  },
+  "deployment": {
+    "repo_write_verified": true,
+    "desktop_width_px": 1363,
+    "story_and_original_credited_graphic_live": true,
+    "search_returned_story_and_listing": true,
+    "calendar_opened": true,
+    "directory_search_control_opened": true,
+    "category_links_live": true,
+    "major_ticket_and_status_live": true,
+    "mobile_render_checked": false,
+    "shared_assets_verified": [
+      "network-type.css",
+      "fpns.js",
+      "ent27.js"
+    ],
+    "commits": {
+      "index.html": "64294462d266b39a4b6b82649e758276c7e7ddb2",
+      "data/headlines.json": "f24c5f16f89302306a2b3e9f839efffbfb7e12f2",
+      "data/cal.json": "2f2cbe73519e048af95462b616b5932dd51c8393",
+      "data/major-events.json": "f2c173ac356129c1a207d130393c170127fc644e",
+      "research/photographer-source-roster.json": "b45cdd53b76a96fc8a05d240fbd1c1e0812c0d1e",
+      "what-we-cover/index.html": "7875cb1dd1b7aecab61d616fc0b9c27e7bb617d3"
+    }
+  },
+  "open_issues": [
+    "The New York Tattoo Convention in Brooklyn still advertises its past November 2026 edition. The 2027 Empire State Tattoo Expo is a separate event with no verified primary ticket link in the existing entry."
+  ],
+  "budget": {
+    "apify_used": false,
+    "incremental_vendor_spend": false
+  }
+}
