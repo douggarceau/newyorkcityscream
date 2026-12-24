@@ -1,7 +1,35 @@
 {
- "asof": "2026-12-23",
+ "asof": "2026-12-24",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1224-grant-ave-subway-homicide",
+   "date": "2026-12-24",
+   "kind": "Homicide",
+   "area": "Brooklyn",
+   "dept": "NYPD",
+   "headline": "Death of Brooklyn man punched at Grant Avenue subway station ruled a homicide; no arrest",
+   "body": [
+    "The city's Office of Chief Medical Examiner has ruled a homicide the death of a 53-year-old Brooklyn man who was punched once in the head during a dispute at the Grant Avenue subway station in Cypress Hills, Fox News reported Dec. 24, citing police. According to the report, the confrontation happened at about 7:25 p.m. on Tuesday, Nov. 24. After he was struck, the man boarded a Manhattan-bound C train, and officers answering a 911 call about an unconscious man found him at about 9 p.m. on the platform of the West 4th Street station in Greenwich Village.",
+    "He was taken to Northwell Greenwich Village Hospital and then to NYC Health + Hospitals/Bellevue, where he was pronounced dead the next day, the report said. Police have made no arrest and have not publicly identified a suspect, and the investigation is continuing. Fox News described the case as the 11th homicide in the city's transit system this year."
+   ],
+   "sources": [
+    [
+     "Fox News, via Jammin 99.9 FM, Dec. 24, 2026",
+     "https://www.jammin999fm.com/2026/12/24/brooklyn-mans-death-after-single-subway-punch-marks-11th-transit-homicide-of-2026-with-killer-at-large/"
+    ],
+    [
+     "Fox News, Dec. 24, 2026",
+     "https://www.foxnews.com/us/brooklyn-mans-death-single-subway-punch-marks-11th-transit-homicide-2026-killer-large"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1221-mdc-indictment",
    "date": "2026-12-21",
@@ -419,6 +447,14 @@
   }
  ],
  "headlines": [
+  {
+   "date": "2026-12-17",
+   "headline": "Man fatally stabbed aboard Q44 bus in Whitestone after dispute; operator punched; no arrest",
+   "url": "https://www.yahoo.com/news/articles/man-fatally-stabbed-mta-bus-204557737.html",
+   "area": "Whitestone, Queens",
+   "source": "PIX11",
+   "kind": "homicide"
+  },
   {
    "date": "2026-12-17",
    "headline": "Woman, 62, robbed from behind near Osborn Street and Pitkin Avenue; police seek man",
@@ -854,6 +890,25 @@
    "next": "",
    "sources": [
     "https://www.amny.com/news/teen-shot-bronx-12212026/"
+   ]
+  },
+  {
+   "id": "nyc-grant-ave-subway-homicide",
+   "title": "Fatal punch at the Grant Avenue subway station (Nov. 24)",
+   "area": "Brooklyn",
+   "opened": "2026-12-24",
+   "storyIds": [
+    "nyc-1224-grant-ave-subway-homicide"
+   ],
+   "status": "open: ruled a homicide; no arrest as of Dec. 24",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.jammin999fm.com/2026/12/24/brooklyn-mans-death-after-single-subway-punch-marks-11th-transit-homicide-of-2026-with-killer-at-large/"
    ]
   }
  ]
