@@ -187,6 +187,26 @@
    "town": "Midtown",
    "date": "2026-12-23",
    "rank": 5
+  },
+  {
+   "h": "OpenAI and Anthropic close 2026 with four new models on one day",
+   "sum": "Anthropic's Claude Opus 5.6 and Sonnet 5.6 arrived on Dec. 21 alongside OpenAI's GPT-6.2 Cyber and GPT-Ada, as researchers warned the pace is outrunning safety work.",
+   "outlet": "New York City Scream",
+   "url": "?story=tech-openai-anthropic-gpt-6-2-cyber-claude-opus-5-6-launch-2026-12-24",
+   "story": "tech-openai-anthropic-gpt-6-2-cyber-claude-opus-5-6-launch-2026-12-24",
+   "town": "National",
+   "date": "2026-12-24",
+   "rank": 3
+  },
+  {
+   "h": "Avengers: Doomsday sets opening record with $365 million",
+   "sum": "The Marvel film and Dune: Part Three gave theaters their biggest weekend on record, even as Doomsday drew the weakest reviews in the Marvel series.",
+   "outlet": "New York City Scream",
+   "url": "?story=nat-avengers-doomsday-record-opening-dune-part-three-2026-12-24",
+   "story": "nat-avengers-doomsday-record-opening-dune-part-three-2026-12-24",
+   "town": "National",
+   "date": "2026-12-24",
+   "rank": 3
   }
  ]
 }
