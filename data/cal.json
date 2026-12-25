@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T13:29:55Z",
+ "asof": "2026-12-25T13:48:00-05:00",
  "events": [
   {
    "date": "2026-12-27",
@@ -75,6 +75,26 @@
   },
   {
    "date": "2026-12-31",
+   "end": "2027-01-01",
+   "time": "10:00 PM",
+   "artists": "Prospect Park New Year’s Eve fireworks and live music",
+   "venue": "Grand Army Plaza",
+   "hood": "Prospect Heights, Brooklyn",
+   "genre": "public observance",
+   "price": "Free",
+   "ages": "",
+   "url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
+   "src": "Prospect Park Alliance",
+   "hours": "10:00 PM–12:30 AM",
+   "address": "Grand Army Plaza, Brooklyn, NY",
+   "blurb": "Quintessential Playlist Band starts at 10:00 PM. Fireworks are scheduled for midnight.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2026-12-31",
    "time": "7:30 PM",
    "artists": "Phish – New Year’s Eve",
    "venue": "Madison Square Garden",
@@ -124,26 +144,6 @@
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-24",
    "source_url": "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/",
-   "timezone": "America/New_York"
-  },
-  {
-   "date": "2026-12-31",
-   "end": "2027-01-01",
-   "time": "10:00 PM",
-   "artists": "Prospect Park New Year’s Eve fireworks and live music",
-   "venue": "Grand Army Plaza",
-   "hood": "Prospect Heights, Brooklyn",
-   "genre": "public observance",
-   "price": "Free",
-   "ages": "",
-   "url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
-   "src": "Prospect Park Alliance",
-   "hours": "10:00 PM–12:30 AM",
-   "address": "Grand Army Plaza, Brooklyn, NY",
-   "blurb": "Quintessential Playlist Band starts at 10:00 PM. Fireworks are scheduled for midnight.",
-   "verification_status": "primary_source_checked",
-   "last_verified_at": "2026-12-25",
-   "source_url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
    "timezone": "America/New_York"
   },
   {
