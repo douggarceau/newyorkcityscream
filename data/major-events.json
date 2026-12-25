@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-24",
+  "last_verified": "2026-12-25",
   "events": [
     {
       "id": "empire-tattoo27",
@@ -70,6 +70,28 @@
         "2027-05-15"
       ],
       "timezone": "America/New_York"
+    },
+    {
+      "id": "governors-ball-2027",
+      "event_name": "Governors Ball",
+      "event_type": "Festival",
+      "venue": "Flushing Meadows Corona Park",
+      "actual_city_state": "Queens, NY",
+      "event_start": "2027-06-11",
+      "event_end": "2027-06-13",
+      "official_event_url": "https://govball.com/",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced; 2027 ticket on-sale time and primary purchase link unconfirmed",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://govball.com/",
+        "https://govball.com/tickets"
+      ],
+      "verified_at": "2026-12-25",
+      "timezone": "America/New_York",
+      "notes": "Festival site offers 2027 updates. The linked ticket information was labeled 2026 at verification."
     },
     {
       "id": "taskmaster27",
@@ -146,6 +168,28 @@
       "verified_at": "2026-12-19",
       "notes": "Official sources confirm both 8 PM shows with The Dare. Sale-start timestamps conflict across official ticket pages, so no on-sale timestamp is asserted.",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "def-leppard-goo-goo-dolls-msg-2027",
+      "event_name": "Def Leppard and Goo Goo Dolls with The Struts",
+      "event_type": "Concert",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-06-23T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
+      "primary_ticket_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-new-york-new-york-06-23-2027/event/3B006544E20651DF?camefrom=CFC_MSG",
+      "ticket_status": "General sale opened; check primary inventory",
+      "general_on_sale_start": "2026-10-16T10:00:00",
+      "presale_start": "2026-10-12T10:00:00",
+      "presale_end": "2026-10-15T22:00:00",
+      "source_urls": [
+        "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
+        "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-new-york-new-york-06-23-2027/event/3B006544E20651DF?camefrom=CFC_MSG"
+      ],
+      "verified_at": "2026-12-25",
+      "timezone": "America/New_York",
+      "notes": "Times shown for the Def Leppard artist presale. Other presales had separate terms and hours."
     },
     {
       "event_end": null,
