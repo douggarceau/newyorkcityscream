@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T04:50:00-05:00",
+ "asof": "2026-12-25T13:29:55Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -127,6 +127,26 @@
    "timezone": "America/New_York"
   },
   {
+   "date": "2026-12-31",
+   "end": "2027-01-01",
+   "time": "10:00 PM",
+   "artists": "Prospect Park New Year’s Eve fireworks and live music",
+   "venue": "Grand Army Plaza",
+   "hood": "Prospect Heights, Brooklyn",
+   "genre": "public observance",
+   "price": "Free",
+   "ages": "",
+   "url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
+   "src": "Prospect Park Alliance",
+   "hours": "10:00 PM–12:30 AM",
+   "address": "Grand Army Plaza, Brooklyn, NY",
+   "blurb": "Quintessential Playlist Band starts at 10:00 PM. Fireworks are scheduled for midnight.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
+   "timezone": "America/New_York"
+  },
+  {
    "date": "2027-01-01",
    "time": "7:30 PM",
    "artists": "Phish – New Year’s Run",
@@ -175,6 +195,25 @@
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-19",
    "source_url": "https://powerhousearts.org/artist-development/artist-in-residence"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "10:30 AM",
+   "artists": "BAM’s 41st Annual Tribute to Dr. Martin Luther King Jr.",
+   "venue": "Howard Gilman Opera House",
+   "hood": "Fort Greene, Brooklyn",
+   "genre": "public observance",
+   "price": "Free; first come, first served",
+   "ages": "",
+   "url": "https://www.bam.org/mlk",
+   "src": "Brooklyn Academy of Music",
+   "hours": "",
+   "address": "30 Lafayette Avenue, Brooklyn, NY",
+   "blurb": "Kiese Laymon gives the keynote. Free tickets are distributed in the lobby beginning at 8:00 AM. An RSVP does not guarantee admission.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.bam.org/mlk",
+   "timezone": "America/New_York"
   },
   {
    "date": "2027-01-23",
@@ -243,6 +282,25 @@
    "blurb": ""
   },
   {
+   "date": "2027-04-24",
+   "time": "10:00 AM",
+   "artists": "West Village Record Riot",
+   "venue": "The Church of the Village",
+   "hood": "West Village, Manhattan",
+   "genre": "market",
+   "price": "$5 regular; $15 early at 9:00 AM",
+   "ages": "",
+   "url": "https://www.recordriots.com/new-york-ny/",
+   "src": "Record Riots",
+   "hours": "10:00 AM–4:00 PM",
+   "address": "201 West 13th Street, New York, NY",
+   "blurb": "Vendors offer LPs, CDs and 45s.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.recordriots.com/new-york-ny/",
+   "timezone": "America/New_York"
+  },
+  {
    "date": "2027-04-30",
    "end": "2027-05-02",
    "time": "4:00 PM",
@@ -299,6 +357,63 @@
    "last_verified_at": "2026-12-19",
    "source_url": "https://www.msg.com/events-tickets/slayyyter-madison-square-garden-june-2027/3B006549F73A83DB",
    "ticket_status": "on_sale"
+  },
+  {
+   "date": "2027-06-23",
+   "time": "7:00 PM",
+   "artists": "Def Leppard and Goo Goo Dolls with The Struts",
+   "venue": "Madison Square Garden",
+   "hood": "Midtown, Manhattan",
+   "genre": "live",
+   "price": "See primary seller",
+   "ages": "",
+   "url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
+   "src": "Madison Square Garden and Ticketmaster",
+   "hours": "Doors 6:00 PM",
+   "address": "4 Pennsylvania Plaza, New York, NY",
+   "blurb": "Headliners are joined by The Struts. Check the primary seller for availability.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-09-25",
+   "time": "10:00 AM",
+   "artists": "West Village Record Riot",
+   "venue": "The Church of the Village",
+   "hood": "West Village, Manhattan",
+   "genre": "market",
+   "price": "$5 regular; $15 early at 9:00 AM",
+   "ages": "",
+   "url": "https://www.recordriots.com/new-york-ny/",
+   "src": "Record Riots",
+   "hours": "10:00 AM–4:00 PM",
+   "address": "201 West 13th Street, New York, NY",
+   "blurb": "Vendors offer LPs, CDs and 45s.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.recordriots.com/new-york-ny/",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-11-27",
+   "time": "10:00 AM",
+   "artists": "West Village Record Riot",
+   "venue": "The Church of the Village",
+   "hood": "West Village, Manhattan",
+   "genre": "market",
+   "price": "$5 regular; $15 early at 9:00 AM",
+   "ages": "",
+   "url": "https://www.recordriots.com/new-york-ny/",
+   "src": "Record Riots",
+   "hours": "10:00 AM–4:00 PM",
+   "address": "201 West 13th Street, New York, NY",
+   "blurb": "Vendors offer LPs, CDs and 45s.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-25",
+   "source_url": "https://www.recordriots.com/new-york-ny/",
+   "timezone": "America/New_York"
   }
  ]
 }
