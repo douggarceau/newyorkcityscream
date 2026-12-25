@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-25",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -409,6 +409,29 @@
     "credit": "New York City Scream",
     "graphic": true
    }
+  },
+  {
+   "id": "nyc-pol-1221-subway-safety-hearing",
+   "date": "2026-12-21",
+   "kind": "City Council",
+   "council": true,
+   "headline": "City Council schedules Jan. 12 oversight hearing on subway safety with NYPD leaders",
+   "body": [
+    "The City Council's Committee on Transportation and Infrastructure, chaired by Majority Leader Shaun Abreu, and its Committee on Public Safety, chaired by Council Member Oswald Feliz, will hold a joint oversight hearing on Jan. 12 on safety in the subway system, the Council announced Dec. 21. The committees will question New York Police Department leaders about the department's work on subways, buses and other transit, and will hear from members of the public. The Council has not posted a time or location.",
+    "The Council cited NYPD figures showing major transit crime up 3.9 percent so far this year, 2,039 incidents against 1,963 in 2025, and up 10.7 percent in November, 196 against 177, including eight subway murders in 2026. “Felony assaults have nearly doubled since 2019,” Feliz said. Speaker Julie Menin said the Council “will vigorously seek clear answers from the Police Department” and renewed her call to hire 580 more NYPD officers in the coming fiscal year."
+   ],
+   "sources": [
+    [
+     "New York City Council",
+     "https://council.nyc.gov/press/2026/12/21/3460/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-subway-hearing.svg",
+    "alt": "Graphic: Subway safety hearing, City Council oversight hearing, Jan. 12, 2027",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -586,6 +609,20 @@
    "next": "Council plans to introduce the code legislation in January 2027",
    "sources": [
     "https://www.housingwire.com/articles/nyc-single-stair-code/"
+   ]
+  },
+  {
+   "id": "nyc-subway-safety-hearing",
+   "title": "Council oversight hearing on subway safety",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "nyc-pol-1221-subway-safety-hearing"
+   ],
+   "status": "open",
+   "watch": "Hearing testimony from NYPD leaders; any legislation or budget request that follows",
+   "next": "Joint Transportation and Public Safety hearing Jan. 12, 2027; time and place not yet posted",
+   "sources": [
+    "https://council.nyc.gov/press/2026/12/21/3460/"
    ]
   }
  ]
