@@ -53,7 +53,9 @@
       "source_evidence_urls": [
         "https://www.dac.photography/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/deshaunicus/"
+      ],
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "specialties": [
         "live music photography"
@@ -76,6 +78,18 @@
           "url": "https://www.dac.photography/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/deshaunicus/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/deshaunicus/",
+          "evidence_url": "https://www.dac.photography/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -88,7 +102,9 @@
       "source_evidence_urls": [
         "https://www.ehudlazin.com/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/ehud_lazin/"
+      ],
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "specialties": [
         "concert photography and videography"
@@ -111,6 +127,18 @@
           "url": "https://www.ehudlazin.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/ehud_lazin/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/ehud_lazin/",
+          "evidence_url": "https://www.ehudlazin.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -123,7 +151,9 @@
       "source_evidence_urls": [
         "https://www.gracekimphoto.com/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/grace.kim.photo/"
+      ],
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "specialties": [
         "music photojournalism and events"
@@ -146,6 +176,18 @@
           "url": "https://www.gracekimphoto.com/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/grace.kim.photo/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/grace.kim.photo/",
+          "evidence_url": "https://www.gracekimphoto.com/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -193,7 +235,10 @@
       "source_evidence_urls": [
         "https://edwinahay.squarespace.com/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/arenotphotos/",
+        "https://www.facebook.com/EdwinaHayPhotography/"
+      ],
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "specialties": [
         "music, events and portraits"
@@ -216,6 +261,28 @@
           "url": "https://edwinahay.squarespace.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/arenotphotos/",
+          "kind": "public_social",
+          "state": "unresolved"
+        },
+        {
+          "url": "https://www.facebook.com/EdwinaHayPhotography/",
+          "kind": "public_social",
+          "state": "page_retrieved_activity_not_reassessed"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/arenotphotos/",
+          "evidence_url": "https://edwinahay.squarespace.com/about",
+          "verified_date": "2026-12-25"
+        },
+        {
+          "url": "https://www.facebook.com/EdwinaHayPhotography/",
+          "evidence_url": "https://edwinahay.squarespace.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -263,7 +330,9 @@
       "source_evidence_urls": [
         "https://www.christianwade.me/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/christian_wade_/"
+      ],
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "specialties": [
         "concert photography"
@@ -286,6 +355,18 @@
           "url": "https://www.christianwade.me/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/christian_wade_/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/christian_wade_/",
+          "evidence_url": "https://www.christianwade.me/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -298,7 +379,9 @@
       "source_evidence_urls": [
         "https://lorenwohl.com/contact/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/lorenwohl/"
+      ],
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "specialties": [
         "portrait and live music photography"
@@ -321,6 +404,18 @@
           "url": "https://lorenwohl.com/contact/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/lorenwohl/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/lorenwohl/",
+          "evidence_url": "https://lorenwohl.com/contact/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -333,7 +428,9 @@
       "source_evidence_urls": [
         "https://www.brynarossphotography.com/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/brynarossphotography/"
+      ],
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "specialties": [
         "concert and band portraits"
@@ -356,6 +453,18 @@
           "url": "https://www.brynarossphotography.com/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/brynarossphotography/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/brynarossphotography/",
+          "evidence_url": "https://www.brynarossphotography.com/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -403,7 +512,9 @@
       "source_evidence_urls": [
         "https://www.mikebenigno.com/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/mikebenigno/"
+      ],
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "specialties": [
         "music photography"
@@ -426,6 +537,18 @@
           "url": "https://www.mikebenigno.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/mikebenigno/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/mikebenigno/",
+          "evidence_url": "https://www.mikebenigno.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -473,7 +596,9 @@
       "source_evidence_urls": [
         "https://www.irocktheshot.com/about/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.facebook.com/joepapeophotography/"
+      ],
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "specialties": [
         "concert, event and portrait photography"
@@ -496,6 +621,18 @@
           "url": "https://www.irocktheshot.com/about/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.facebook.com/joepapeophotography/",
+          "kind": "public_social",
+          "state": "page_retrieved_activity_not_reassessed"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.facebook.com/joepapeophotography/",
+          "evidence_url": "https://www.irocktheshot.com/about/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -552,7 +689,9 @@
       "official_urls": [
         "https://www.valeriemaganphoto.com/contact"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/valisbetterthanyouphoto/"
+      ],
       "source_evidence_urls": [
         "https://www.valeriemaganphoto.com/contact"
       ],
@@ -566,6 +705,18 @@
           "url": "https://www.valeriemaganphoto.com/contact",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/valisbetterthanyouphoto/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/valisbetterthanyouphoto/",
+          "evidence_url": "https://www.valeriemaganphoto.com/contact",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -587,7 +738,9 @@
       "official_urls": [
         "https://www.aleccastillo.com/about"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/castilloalec/"
+      ],
       "source_evidence_urls": [
         "https://www.aleccastillo.com/about"
       ],
@@ -601,6 +754,18 @@
           "url": "https://www.aleccastillo.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/castilloalec/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/castilloalec/",
+          "evidence_url": "https://www.aleccastillo.com/about",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -614,7 +779,9 @@
       "source_evidence_urls": [
         "https://ishootshows.com/about/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/toddowyoung/"
+      ],
       "status": "verified_official_public_website",
       "specialties": [
         "concert, festival, tour and musician portrait photography"
@@ -642,6 +809,18 @@
           "url": "https://www.toddowyoung.com/",
           "kind": "public_website",
           "state": "unresolved"
+        },
+        {
+          "url": "https://www.instagram.com/toddowyoung/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/toddowyoung/",
+          "evidence_url": "https://ishootshows.com/about/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -654,7 +833,9 @@
       "source_evidence_urls": [
         "https://jpxstudios.com/events/concerts"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/jenyapix/"
+      ],
       "status": "verified_official_public_website",
       "specialties": [
         "concert, live music, event and nightlife photography"
@@ -677,6 +858,18 @@
           "url": "https://jpxstudios.com/events/concerts",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/jenyapix/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/jenyapix/",
+          "evidence_url": "https://jpxstudios.com/events/concerts",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -732,7 +925,10 @@
       "source_evidence_urls": [
         "https://marc-millman-photos.myshopify.com/"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.facebook.com/marcmillmanphotos/",
+        "https://www.instagram.com/marcmillmanphotos/"
+      ],
       "status": "verified_official_public_website",
       "specialties": [
         "concert, venue and live performance photography"
@@ -755,6 +951,28 @@
           "url": "https://marc-millman-photos.myshopify.com/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.facebook.com/marcmillmanphotos/",
+          "kind": "public_social",
+          "state": "page_retrieved_activity_not_reassessed"
+        },
+        {
+          "url": "https://www.instagram.com/marcmillmanphotos/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.facebook.com/marcmillmanphotos/",
+          "evidence_url": "https://marc-millman-photos.myshopify.com/",
+          "verified_date": "2026-12-25"
+        },
+        {
+          "url": "https://www.instagram.com/marcmillmanphotos/",
+          "evidence_url": "https://marc-millman-photos.myshopify.com/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -767,7 +985,10 @@
       "source_evidence_urls": [
         "https://www.meldcole.com/onstage"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/meldcole/",
+        "https://www.facebook.com/meldcolephotography/"
+      ],
       "status": "official_public_concert_portfolio_checked_2026-12-23_social_urls_not_asserted",
       "specialties": [
         "concert photography, music photojournalism and editorial photography"
@@ -792,6 +1013,28 @@
           "url": "https://www.meldcole.com/onstage",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/meldcole/",
+          "kind": "public_social",
+          "state": "unresolved"
+        },
+        {
+          "url": "https://www.facebook.com/meldcolephotography/",
+          "kind": "public_social",
+          "state": "page_retrieved_activity_not_reassessed"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/meldcole/",
+          "evidence_url": "https://www.meldcole.com/onstage",
+          "verified_date": "2026-12-25"
+        },
+        {
+          "url": "https://www.facebook.com/meldcolephotography/",
+          "evidence_url": "https://www.meldcole.com/onstage",
+          "verified_date": "2026-12-25"
         }
       ]
     },
@@ -805,7 +1048,9 @@
         "https://janettebeckman.com/about/",
         "https://www.foam.org/artists/janette-beckman"
       ],
-      "public_social_urls": [],
+      "public_social_urls": [
+        "https://www.instagram.com/janettephoto/"
+      ],
       "status": "verified_public_professional_source",
       "specialties": [
         "music photography",
@@ -830,6 +1075,18 @@
           "url": "https://janettebeckman.com/about/",
           "kind": "public_website",
           "state": "page_retrieved"
+        },
+        {
+          "url": "https://www.instagram.com/janettephoto/",
+          "kind": "public_social",
+          "state": "unresolved"
+        }
+      ],
+      "public_social_link_evidence": [
+        {
+          "url": "https://www.instagram.com/janettephoto/",
+          "evidence_url": "https://janettebeckman.com/about/",
+          "verified_date": "2026-12-25"
         }
       ]
     },
