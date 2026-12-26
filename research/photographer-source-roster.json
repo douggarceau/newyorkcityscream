@@ -1,12 +1,12 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-25",
-  "description": "Public professional research roster. Stored public endpoints checked on 2026-12-25. Successful retrieval does not verify new activity.",
+  "as_of": "2026-12-26",
+  "description": "Public professional research roster. Stored public endpoints checked 2026-12-26. Successful retrieval does not verify new activity.",
   "counts": {
     "existing_imported": 0,
     "new_evidence_reviewed": 23,
-    "total": 24
+    "total": 26
   },
   "records": [
     {
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "live events and artist portraits"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -70,7 +70,7 @@
       "verified_specialties": [
         "live music photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -119,7 +119,7 @@
       "verified_specialties": [
         "concert photography and videography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -168,7 +168,7 @@
       "verified_specialties": [
         "music photojournalism and events"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -215,7 +215,7 @@
       "verified_specialties": [
         "concerts, documentary and nightlife"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -253,7 +253,7 @@
       "verified_specialties": [
         "music, events and portraits"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -270,7 +270,7 @@
         {
           "url": "https://www.facebook.com/EdwinaHayPhotography/",
           "kind": "public_social",
-          "state": "page_retrieved_activity_not_reassessed"
+          "state": "page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -310,7 +310,7 @@
       "verified_specialties": [
         "music journalism and concert photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -347,7 +347,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -396,7 +396,7 @@
       "verified_specialties": [
         "portrait and live music photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -445,7 +445,7 @@
       "verified_specialties": [
         "concert and band portraits"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -492,7 +492,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -529,7 +529,7 @@
       "verified_specialties": [
         "music photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -576,7 +576,7 @@
       "verified_specialties": [
         "live music and concert photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -613,7 +613,7 @@
       "verified_specialties": [
         "concert, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -625,7 +625,7 @@
         {
           "url": "https://www.facebook.com/joepapeophotography/",
           "kind": "public_social",
-          "state": "page_retrieved_activity_not_reassessed"
+          "state": "page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -660,7 +660,7 @@
       "verified_specialties": [
         "underground and DIY concert photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -696,7 +696,7 @@
         "https://www.valeriemaganphoto.com/contact"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
@@ -745,7 +745,7 @@
         "https://www.aleccastillo.com/about"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
@@ -796,7 +796,7 @@
       "verified_specialties": [
         "concert, festival, tour and musician portrait photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -850,7 +850,7 @@
       "verified_specialties": [
         "concert, live music, event and nightlife photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -900,8 +900,8 @@
       "verified_specialties": [
         "documentary, portrait, editorial and fashion photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
-      "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "last_check_state": "stored_public_endpoints_unresolved",
       "last_news_date": "2026-12-18",
       "last_check_endpoints": [
         {
@@ -912,7 +912,7 @@
         {
           "url": "https://www.instagram.com/vilerx/",
           "kind": "public_social",
-          "state": "page_retrieved"
+          "state": "unresolved"
         }
       ]
     },
@@ -943,7 +943,7 @@
       "verified_specialties": [
         "concert, venue and live performance photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -955,7 +955,7 @@
         {
           "url": "https://www.facebook.com/marcmillmanphotos/",
           "kind": "public_social",
-          "state": "page_retrieved_activity_not_reassessed"
+          "state": "page_retrieved"
         },
         {
           "url": "https://www.instagram.com/marcmillmanphotos/",
@@ -1005,7 +1005,7 @@
         "music photojournalism",
         "editorial photography"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -1022,7 +1022,7 @@
         {
           "url": "https://www.facebook.com/meldcolephotography/",
           "kind": "public_social",
-          "state": "page_retrieved_activity_not_reassessed"
+          "state": "page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -1067,7 +1067,7 @@
         "music photography",
         "documentary portraiture"
       ],
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
       "last_check_endpoints": [
@@ -1118,12 +1118,84 @@
         "event photography"
       ],
       "location_basis": "Portfolio identifies New York and Los Angeles as professional bases.",
-      "last_checked_at": "2026-12-25T13:29:55Z",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "last_news_date": null,
+      "last_check_state": "public_endpoint_retrieved_activity_not_reassessed",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.tobyshapiro.com/about-4",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-photographer-meredith-mattlin",
+      "public_professional_name": "Meredith Mattlin",
+      "actual_city_state": "Brooklyn, NY",
+      "official_urls": [
+        "https://meredithmattlin.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://meredithmattlin.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "verified_public_professional_source",
+      "specialties": [
+        "music photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-26",
+      "verified_specialties": [
+        "music photography"
+      ],
+      "location_basis": "Professional portfolio identifies Brooklyn and gives her live-music and DIY-show work.",
+      "last_checked_at": "2026-12-26T13:55:38Z",
       "last_news_date": null,
       "last_check_state": "official_public_website_reachable",
       "last_check_endpoints": [
         {
-          "url": "https://www.tobyshapiro.com/about-4",
+          "url": "https://meredithmattlin.com/about",
+          "kind": "public_website",
+          "state": "page_retrieved"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-photographer-meredith-truax",
+      "public_professional_name": "Meredith Truax",
+      "actual_city_state": "New York, NY",
+      "official_urls": [
+        "https://www.meredithtruax.com/about"
+      ],
+      "source_evidence_urls": [
+        "https://www.meredithtruax.com/about"
+      ],
+      "public_social_urls": [],
+      "status": "verified_public_professional_source",
+      "specialties": [
+        "music photography"
+      ],
+      "hub": "nyc",
+      "category_ids": [
+        1
+      ],
+      "entity_type": "photographer_or_public_photography_brand",
+      "verification_date": "2026-12-26",
+      "verified_specialties": [
+        "music photography"
+      ],
+      "location_basis": "Professional portfolio identifies NYC and her portrait work in the music industry.",
+      "last_checked_at": "2026-12-26T13:55:38Z",
+      "last_news_date": null,
+      "last_check_state": "official_public_website_reachable",
+      "last_check_endpoints": [
+        {
+          "url": "https://www.meredithtruax.com/about",
           "kind": "public_website",
           "state": "page_retrieved"
         }
