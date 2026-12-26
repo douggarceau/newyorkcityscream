@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-26T04:50:00-05:00",
+ "asof": "2026-12-26T13:55:38Z",
  "events": [
   {
    "date": "2026-12-27",
@@ -179,6 +179,44 @@
    "hot": true
   },
   {
+   "date": "2027-01-12",
+   "time": "6:30 PM",
+   "artists": "Winter Jazzfest: Collective Radiance",
+   "venue": "Roulette",
+   "hood": "Boerum Hill, Brooklyn",
+   "genre": "live",
+   "price": "",
+   "ages": "",
+   "url": "https://www.winterjazzfest.com/collective-radiance",
+   "src": "NYC Winter Jazzfest",
+   "hours": "Doors 6:00 PM",
+   "address": "509 Atlantic Avenue, Brooklyn, NY",
+   "blurb": "An opening-night program with Burnt Sugar the Arkestra Chamber and special guest aja monet.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.winterjazzfest.com/collective-radiance",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "8:00 PM",
+   "artists": "Winter Jazzfest: William Parker’s 75th birthday celebration",
+   "venue": "Roulette",
+   "hood": "Boerum Hill, Brooklyn",
+   "genre": "live",
+   "price": "$55 advance / $65 doors",
+   "ages": "",
+   "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+   "src": "Roulette and NYC Winter Jazzfest",
+   "hours": "Doors 7:00 PM",
+   "address": "509 Atlantic Avenue, Brooklyn, NY",
+   "blurb": "The Bronx-born bassist leads a three-part evening. Roulette lists $55 advance or $65 at the door.",
+   "timezone": "America/New_York",
+   "source_url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
+  },
+  {
    "date": "2027-01-17",
    "time": "",
    "artists": "Powerhouse Arts 2027–2028 Artist in Residence application deadline",
@@ -265,6 +303,26 @@
    "hours": "",
    "address": "",
    "blurb": ""
+  },
+  {
+   "date": "2027-02-11",
+   "end": "2027-05-16",
+   "time": "",
+   "artists": "Woody De Othello: coming forth by day",
+   "venue": "Studio Museum in Harlem",
+   "hood": "Harlem, Manhattan",
+   "genre": "arts",
+   "price": "See museum admission page",
+   "ages": "",
+   "url": "https://www.studiomuseum.org/exhibitions/woody-de-othello-coming-forth-by-day",
+   "src": "Studio Museum in Harlem",
+   "hours": "",
+   "address": "144 West 125th Street, New York, NY",
+   "blurb": "The museum says this is the artist’s first New York institutional solo exhibition.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.studiomuseum.org/exhibitions/woody-de-othello-coming-forth-by-day",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
   },
   {
    "date": "2027-04-17",
@@ -395,6 +453,26 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.recordriots.com/new-york-ny/",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-10-07",
+   "end": "2027-10-10",
+   "time": "",
+   "artists": "New York Comic Con",
+   "venue": "Javits Center",
+   "hood": "West Side, Manhattan",
+   "genre": "convention",
+   "price": "On-sale date pending",
+   "ages": "",
+   "url": "https://www.newyorkcomiccon.com/en-us.html",
+   "src": "New York Comic Con",
+   "hours": "",
+   "address": "429 11th Avenue, New York, NY",
+   "blurb": "The organizer confirmed October 7–10. 2027 tickets and daily programming hours are pending.",
+   "timezone": "America/New_York",
+   "source_url": "https://www.newyorkcomiccon.com/en-us.html",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-26"
   },
   {
    "date": "2027-11-27",
