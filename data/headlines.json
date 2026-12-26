@@ -180,6 +180,26 @@
    "town": "National",
    "date": "2026-12-25",
    "rank": 3
+  },
+  {
+   "h": "Z.ai opens the weights of GLM-5.4, a model that runs its layers twice",
+   "sum": "The Chinese lab says its 750-billion-parameter loop transformer performs like models three to four times its size, a claim outside testers have only begun to check.",
+   "outlet": "New York City Scream",
+   "url": "?story=tech-zai-glm-5-4-loop-transformer-open-weights-2026-12-26",
+   "story": "tech-zai-glm-5-4-loop-transformer-open-weights-2026-12-26",
+   "town": "National",
+   "date": "2026-12-26",
+   "rank": 3
+  },
+  {
+   "h": "Jumanji: Open World opens on Christmas Day against Avengers: Doomsday",
+   "sum": "Sony's third Jumanji film, with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan, arrived in theaters Friday with forecasts as high as $70 million for the weekend.",
+   "outlet": "New York City Scream",
+   "url": "?story=nat-jumanji-open-world-opens-christmas-day-2026-12-26",
+   "story": "nat-jumanji-open-world-opens-christmas-day-2026-12-26",
+   "town": "National",
+   "date": "2026-12-26",
+   "rank": 3
   }
  ]
 }
