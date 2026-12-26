@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-25",
+  "last_verified": "2026-12-26",
   "events": [
     {
       "id": "empire-tattoo27",
@@ -282,6 +282,29 @@
         "2027-08-30"
       ],
       "timezone": "America/New_York"
+    },
+    {
+      "id": "nycc-october-2027",
+      "event_name": "New York Comic Con",
+      "event_type": "Convention",
+      "venue": "Javits Center",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-10-07",
+      "event_end": "2027-10-10",
+      "official_event_url": "https://www.newyorkcomiccon.com/en-us.html",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced; 2027 ticket sales have not opened on the organizer’s page",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.newyorkcomiccon.com/en-us.html",
+        "https://www.newyorkcomiccon.com/en-us/tickets-and-extras/tickets.html",
+        "https://www.newyorkcomiccon.com/en-us/plan-your-show/faqs.html"
+      ],
+      "verified_at": "2026-12-26",
+      "timezone": "America/New_York",
+      "notes": "Organizer’s main dates refer to 2027. Some detailed badge-pickup hours on its FAQ refer to a prior edition, so no daily hours are asserted."
     }
   ]
 }
