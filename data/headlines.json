@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-25T13:48:00-05:00",
+ "asof": "2026-12-26T04:50:00-05:00",
  "items": [
   {
    "h": "OpenAI Leases 190,100 Square Feet at 32 Avenue of the Americas",
@@ -8,8 +8,9 @@
    "url": "?story=openai-leases-tribeca-office-32-avenue-of-the-americas-2026",
    "story": "openai-leases-tribeca-office-32-avenue-of-the-americas-2026",
    "town": "Tribeca",
-   "date": "2026-12-24",
-   "rank": 5
+   "date": "2026-12-26",
+   "rank": 2,
+   "lead": true
   },
   {
    "h": "Two Brooklyn museums celebrate Kwanzaa on December 27",
@@ -20,15 +21,6 @@
    "town": "Brooklyn",
    "date": "2026-12-24",
    "rank": 5
-  },
-  {
-   "h": "Vogue Features NYC Photographer Vilerx Perez’s Reclamation Archive",
-   "sum": "The Dec. 18 PhotoVogue feature presents Perez’s ongoing trans Latine portrait archive, including work made in Brooklyn and the Bronx.",
-   "outlet": "Vogue / PhotoVogue",
-   "url": "https://www.vogue.com/article/reclamation-by-vilerx-perez",
-   "town": "New York City",
-   "date": "2026-12-18",
-   "rank": 6
   },
   {
    "h": "The Met Opens Across Wine-Dark Seas on Art Beyond Ancient Greece",
@@ -70,26 +62,6 @@
    "rank": 5
   },
   {
-   "h": "Mistral releases Mistral 5 Nano and Flash as open-weight previews",
-   "sum": "The French AI company's two new models, built with Nvidia, can run on a handful of chips and come with a license that charges the largest companies.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-mistral-5-nano-flash-open-weight-models-2026-12-20",
-   "story": "tech-mistral-5-nano-flash-open-weight-models-2026-12-20",
-   "town": "National",
-   "date": "2026-12-20",
-   "rank": 3
-  },
-  {
-   "h": "Angry Birds 3 and Jumanji: Open World open in theaters for Christmas",
-   "sum": "Two family films arrive this week as Avengers: Doomsday and Dune: Part 3 hold the top of the box office.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-angry-birds-3-jumanji-open-world-christmas-releases-2026-12-20",
-   "story": "nat-angry-birds-3-jumanji-open-world-christmas-releases-2026-12-20",
-   "town": "National",
-   "date": "2026-12-20",
-   "rank": 3
-  },
-  {
    "h": "John Mulaney Plays Nine New York Venues in Nine Nights in January",
    "sum": "The Mister Whatever tour stops at rooms from the Comedy Cellar to Madison Square Garden from January 7 through 15, 2027.",
    "outlet": "New York City Scream",
@@ -108,26 +80,6 @@
    "town": "Manhattan",
    "date": "2026-12-20",
    "rank": 5
-  },
-  {
-   "h": "Air taxis end 2026 without a paying passenger; 2027 is the new target",
-   "sum": "Joby and Archer flew electric aircraft over American cities this year, but neither has the federal certification needed to sell tickets.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-air-taxis-2026-no-paying-passengers-joby-archer-2027-2026-12-21",
-   "story": "tech-air-taxis-2026-no-paying-passengers-joby-archer-2027-2026-12-21",
-   "town": "National",
-   "date": "2026-12-21",
-   "rank": 3
-  },
-  {
-   "h": "Judas Priest and Megadeth set 2027 U.S. tours",
-   "sum": "Judas Priest opens in Boston on April 29; Megadeth, Anthrax and Kerry King play Auburn, Washington, Mansfield, Massachusetts, and Madison Square Garden.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-judas-priest-megadeth-2027-us-tours-boston-new-york-seattle-2026-12-21",
-   "story": "nat-judas-priest-megadeth-2027-us-tours-boston-new-york-seattle-2026-12-21",
-   "town": "New York",
-   "date": "2026-12-21",
-   "rank": 3
   },
   {
    "h": "Neuralink opens late-stage ALS trial as patients run robotic arms",
