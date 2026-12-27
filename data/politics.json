@@ -1,7 +1,58 @@
 {
- "asof": "2026-12-25",
+ "asof": "2026-12-27",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
+  {
+   "id": "nyc-pol-1224-grocery-subsidies",
+   "date": "2026-12-24",
+   "kind": "Mayor",
+   "headline": "City expects ongoing subsidies for Mamdani's municipal grocery stores on top of $70 million in capital money",
+   "body": [
+    "The city expects to make ongoing “affordability payments” to the private operators of Mayor Zohran Mamdani's planned municipal grocery stores, in addition to $70 million in capital funding, the Economic Development Corporation told amNY in a report published Dec. 24. “We expect there will be subsidies even after the city covers capital costs, rent, and property tax,” an EDC spokesperson said. The payments are meant to support a 30 percent discount on a core basket of groceries. The amount has not been set, will need approval through the annual budget, and the city has not released an estimate. “The amount will depend on the selected operator's proposal and the final negotiated terms,” the spokesperson said.",
+    "Of the capital money, about $30 million is for a store at La Marqueta in East Harlem and about $40 million for four other stores, according to amNY. The Hunts Point store is due by the end of 2027 and the La Marqueta store is targeted for 2029; sites in Brooklyn, Queens and Staten Island have not been chosen. Operator bids were due Oct. 16, and EDC expects to announce a selection in early 2027. A federal judge, Jennifer Rochon, denied the National Supermarket Association's request for an injunction against the plan on Nov. 20. The mayor's office says the discount would save New Yorkers an average of $90 a month."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/lifestyle/eat-and-drink/nyc-subsidies-mamdani-grocery-store-plan/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-grocery-subsidies.svg",
+    "alt": "Graphic: City grocery stores to need subsidies, Economic Development Corporation, reported Dec. 24, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1223-get-home-safe",
+   "date": "2026-12-23",
+   "kind": "Mayor",
+   "headline": "Mamdani and Rep. Meng announce a federal “Get Home Safe” agenda for subway and street safety",
+   "body": [
+    "Mayor Zohran Mamdani and U.S. Rep. Grace Meng announced a federal safety agenda called “Get Home Safe” on Dec. 23 in Flushing, Queens, amNY reported. The plan would raise federal funding for youth violence prevention programs, pay for hate crime investigations and support community groups that work to prevent hate crimes. It would also fund subway staffing, emergency call boxes, better lighting and platform barriers. No dollar figures were given. Meng said she will press for passage when the new Congress convenes in January. “New Yorkers deserve new answers to old problems,” Mamdani said.",
+    "The announcement follows the Nov. 25 killing of a man at the Fort Hamilton Parkway subway station in Brooklyn, in which three teenagers have been charged. “Better lighting, just modernizing our mass transit system is important,” Meng said. Gov. Kathy Hochul said Dec. 15 that she had turned down President Trump's offer of federal agents and the National Guard for the subways, announced a $350 million state subway safety investment and urged the city to hire more officers, amNY reported. Mamdani has said the current headcount of about 35,000 is sufficient, while Council Speaker Julie Menin has called for 580 more officers. The Council's Transportation and Public Safety committees hold a subway safety hearing Jan. 12."
+   ],
+   "sources": [
+    [
+     "amNY",
+     "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/"
+    ],
+    [
+     "amNY",
+     "https://www.amny.com/news/jacky-liang-murder-hochul-trump-mamdani-cops/"
+    ]
+   ],
+   "follows": [
+    "nyc-pol-1221-subway-safety-hearing"
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-get-home-safe.svg",
+    "alt": "Graphic: Get Home Safe federal agenda, Mayor Mamdani and Rep. Grace Meng, Flushing, Queens, Dec. 23, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-pol-1215-menin-nypd-headcount",
    "date": "2026-12-15",
@@ -616,13 +667,29 @@
    "title": "Council oversight hearing on subway safety",
    "opened": "2026-12-21",
    "storyIds": [
-    "nyc-pol-1221-subway-safety-hearing"
+    "nyc-pol-1221-subway-safety-hearing",
+    "nyc-pol-1223-get-home-safe"
    ],
    "status": "open",
    "watch": "Hearing testimony from NYPD leaders; any legislation or budget request that follows",
    "next": "Joint Transportation and Public Safety hearing Jan. 12, 2027; time and place not yet posted",
    "sources": [
-    "https://council.nyc.gov/press/2026/12/21/3460/"
+    "https://council.nyc.gov/press/2026/12/21/3460/",
+    "https://www.amny.com/news/mamdani-meng-federal-funding-bill-jacky-liang/"
+   ]
+  },
+  {
+   "id": "nyc-municipal-grocery",
+   "title": "Municipal grocery stores: operator selection and subsidies",
+   "opened": "2026-12-24",
+   "storyIds": [
+    "nyc-pol-1224-grocery-subsidies"
+   ],
+   "status": "open",
+   "watch": "EDC operator selection; subsidy amount in the preliminary budget; site choices in Brooklyn, Queens and Staten Island; the National Supermarket Association lawsuit",
+   "next": "EDC expects to announce an operator in early 2027",
+   "sources": [
+    "https://www.amny.com/lifestyle/eat-and-drink/nyc-subsidies-mamdani-grocery-store-plan/"
    ]
   }
  ]
