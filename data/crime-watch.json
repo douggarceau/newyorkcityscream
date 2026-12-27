@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-27",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1225-polite-ave-stabbing",
+   "date": "2026-12-25",
+   "kind": "Homicide",
+   "area": "Bronx",
+   "dept": "NYPD",
+   "headline": "Man, 56, charged with murder after a 39-year-old man is fatally stabbed inside a Bronx building on Christmas morning",
+   "body": [
+    "A 39-year-old man was fatally stabbed inside a building at 1022 Reverend James A. Polite Avenue in the Bronx on Christmas morning, and a 56-year-old man who lives at the same address has been charged with murder, FOX 5 New York reported, citing police. Officers of the 41st Precinct responded to a 911 call at about 9:51 a.m. Friday, Dec. 25, and found the man with two stab wounds to his upper torso. EMS took him to NYC Health + Hospitals/Lincoln, where he was pronounced dead.",
+    "Police took a person of interest into custody at the scene, and at 10:30 a.m. investigators arrested and charged Savannah Lee, 56, with murder and criminal possession of a weapon, according to the report. Police did not say what led to the alleged stabbing. Lee is presumed innocent."
+   ],
+   "sources": [
+    [
+     "FOX 5 New York, Dec. 25, 2026",
+     "https://fox5ny.com/news/man-charged-murder-after-39-year-old-is-fatally-stabbed-christmas-morning-bronx"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1225-liberty-ave-shooting",
+   "date": "2026-12-25",
+   "kind": "Homicide",
+   "area": "Queens",
+   "dept": "NYPD",
+   "headline": "Man, 30, shot and killed and a second man wounded on Liberty Avenue in Queens on Christmas morning; no arrest",
+   "body": [
+    "A 30-year-old man was shot and killed and a 29-year-old man was wounded outside 132-01 Liberty Avenue in Queens just after 4 a.m. on Christmas Day, FOX 5 New York reported, citing police. Officers of the 106th Precinct responded to a 911 call reporting an assault at about 4:03 a.m. Friday, Dec. 25, and found both men shot. The 30-year-old had multiple gunshot wounds; the 29-year-old was shot in the abdomen and back.",
+    "EMS took both men to Jamaica Hospital Medical Center, where the 30-year-old was pronounced dead. The 29-year-old was in stable condition, according to the report. Police said no arrests had been made and released no description of a suspect. The investigation is continuing."
+   ],
+   "sources": [
+    [
+     "FOX 5 New York, Dec. 25, 2026",
+     "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1224-grant-ave-subway-homicide",
    "date": "2026-12-24",
@@ -909,6 +957,44 @@
    "next": "",
    "sources": [
     "https://www.jammin999fm.com/2026/12/24/brooklyn-mans-death-after-single-subway-punch-marks-11th-transit-homicide-of-2026-with-killer-at-large/"
+   ]
+  },
+  {
+   "id": "nyc-polite-ave-homicide",
+   "title": "Fatal stabbing on Reverend James A. Polite Avenue, Bronx (Dec. 25)",
+   "area": "Bronx",
+   "opened": "2026-12-27",
+   "storyIds": [
+    "nyc-1225-polite-ave-stabbing"
+   ],
+   "status": "open: 56-year-old man charged with murder",
+   "watch": [
+    "arraignment",
+    "indictment",
+    "Bronx District Attorney statements"
+   ],
+   "next": "Bronx Criminal Court arraignment",
+   "sources": [
+    "https://fox5ny.com/news/man-charged-murder-after-39-year-old-is-fatally-stabbed-christmas-morning-bronx"
+   ]
+  },
+  {
+   "id": "nyc-liberty-ave-homicide",
+   "title": "Fatal shooting on Liberty Avenue, Queens (Dec. 25)",
+   "area": "Queens",
+   "opened": "2026-12-27",
+   "storyIds": [
+    "nyc-1225-liberty-ave-shooting"
+   ],
+   "status": "open: no arrest as of Dec. 25",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "",
+   "sources": [
+    "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured"
    ]
   }
  ]
