@@ -1170,5 +1170,86 @@
    }
   ],
   "minutes": 2
+ },
+ {
+  "slug": "tech-neuralink-als-pivotal-trial-robotic-arm-2026-12-22",
+  "topic": "culture",
+  "beat": "Brain chips and cyborg tech",
+  "date": "2026-12-22",
+  "until": "2026-12-26",
+  "title": "Neuralink opens late-stage ALS trial as patients run robotic arms",
+  "dek": "The brain-implant company began enrolling people paralyzed by ALS in a study meant to support commercial approval, and showed a participant feeding himself with a robotic arm.",
+  "body": [
+   "Neuralink, the brain-implant company Elon Musk founded in 2016, ends 2026 with two developments that move its device closer to everyday use. The company opened enrollment in a late-stage study meant to support a commercial application for people paralyzed by ALS, and it released video of a trial participant using his implant to run a robotic arm that feeds him.",
+   "## What happened",
+   "According to a summary of Neuralink's December 2 year-in-review post published by Basenor, the Food and Drug Administration approved the company's LINK Pivotal Study on November 25. Recruitment opened on November 30. The study targets severe paralysis caused by amyotrophic lateral sclerosis, the degenerative disease that destroys the nerves controlling muscles. Basenor describes it as Neuralink's first trial built to produce the effectiveness data a company needs before it can ask regulators to approve a product for sale.",
+   "Eight days later, Neuralink showed what that might look like. GKToday reported that the company announced on December 10 that participants using its N1 implant can independently control assistive robotic arms. A video released this month shows a participant identified only as Billy directing a seven-joint arm to feed himself, take drinks from a refrigerator and operate a microwave. Billy said on December 8 that the system let him feed himself on his own for the first time in nine years, according to the same report.",
+   "## How it works",
+   "The N1 implant, which the company also calls the Link, is the part that sits in the head. According to a technical summary published by Mean CEO, it carries 1,024 electrodes spread across 64 flexible threads, each thinner than a human hair, that reach about 3 millimeters into the brain. A purpose-built surgical robot, the R1, inserts the threads while steering around blood vessels.",
+   "The electrodes pick up the electrical activity of nearby neurons when a person intends to move. Software translates those signals into commands. In earlier trials, participants used this to move a cursor or type with Neuralink's Telepathy software. The robotic-arm work extends the same idea to a machine with many joints. GKToday reported that Neuralink's December updates focused on calibrating control across several directions of movement at once and smoothing out jerky starts and stops.",
+   "## Who is behind it",
+   "Neuralink is privately held and based in Austin, Texas. Musk put $100 million into the company's first $158 million in funding, according to Mean CEO, which cited public records. The company implanted its first human patient in January 2024, a quadriplegic man who used the Telepathy software to control a computer cursor with his thoughts.",
+   "Since then the program has grown. Basenor, summarizing the company's own post, reported that Neuralink has passed 30 participants implanted across its early studies, performed its first trial surgeries outside the United States in Britain early this year, and in May carried out its first procedure in which the threads were passed through the dura, the tough membrane around the brain.",
+   "## The numbers",
+   "The figures Neuralink highlighted this year are about speed and independence. Basenor reported that trial participants reached 75 words per minute in speech-decoding tasks, and that in September the company released footage of a participant with a form of ALS that affects speech producing intelligible words through the decoder. Ordinary conversation runs at roughly twice that rate, but for people who cannot speak or move, the gain over letter-by-letter typing is large.",
+   "The cost question remains open. A 2023 Bloomberg estimate, cited by Mean CEO, put the procedure at about $10,500, with total charges to insurers possibly reaching about $40,000. Neuralink has not published a price.",
+   "## What the critics and rivals say",
+   "Neuralink has faced skepticism for years. The FDA turned down its first request to begin human trials in 2022 over safety concerns before approving testing in May 2023. In the first patient, some threads pulled back from the brain weeks after surgery, a problem the company addressed with software changes. Capitol Technology University noted in 2024 that many of the company's claims had not been independently verified, a point Mean CEO repeats.",
+   "Neuralink also has competition. Synchron places its device through a blood vessel instead of opening the skull and is running its own paralysis and ALS trials. None of the systems has full commercial approval in the United States.",
+   "## Why it matters",
+   "For most people, a brain implant is still science fiction. For someone with ALS or a high spinal cord injury, it is a possible way to eat, write and talk without help. A pivotal study is the last stage of testing before a company applies to sell a medical device, so the November approval puts Neuralink on a path that could end with doctors offering the implant as a treatment instead of an experiment. The devices remain investigational, and as Mean CEO put it, trial approval is not a product launch.",
+   "## What comes next",
+   "The LINK study will enroll ALS patients over the coming months, and results will decide whether Neuralink can file for approval. GKToday reported that the FDA has also allowed the company to study independent robotic-arm use under the same pivotal trial. Neuralink's Blindsight project, which aims to restore limited vision by stimulating the visual cortex, received the FDA's Breakthrough Device designation in 2024 and is a likely next step. The company has given no date for a commercial launch."
+  ],
+  "sources": [
+   {
+    "outlet": "Basenor",
+    "title": "Neuralink Clears FDA Pivotal Trial for ALS Paralysis",
+    "date": "2026-12-02",
+    "url": "https://www.basenor.com/blogs/news/neuralink-clears-fda-pivotal-trial-for-als-paralysis"
+   },
+   {
+    "outlet": "GKToday",
+    "title": "Neuralink Implant Enables Control of Robotic Arms",
+    "date": "2026-12-10",
+    "url": "https://www.gktoday.in/neuralink-implant-enables-control-of-robotic-arms/"
+   },
+   {
+    "outlet": "Mean CEO",
+    "title": "Neuralink News, December 2026",
+    "date": "2026-12-05",
+    "url": "https://blog.mean.ceo/neuralink-news-december-2026/"
+   }
+  ],
+  "minutes": 4
+ },
+ {
+  "slug": "nat-hunt-for-gollum-first-trailer-dornan-serkis-2026-12-22",
+  "topic": "culture",
+  "date": "2026-12-22",
+  "until": "2026-12-26",
+  "title": "First trailer for The Hunt for Gollum arrives a year before release",
+  "dek": "Andy Serkis directs and returns as Gollum, with Jamie Dornan as a young Aragorn, in Warner Bros.' Lord of the Rings film due December 17, 2027.",
+  "body": [
+   "Warner Bros. has released the first trailer for The Lord of the Rings: The Hunt for Gollum, a full year before the film reaches theaters. The movie opens in the United States on December 17, 2027, with international markets two days earlier, according to Deadline as reported by The Eastern Herald.",
+   "## The story",
+   "The film is set between The Hobbit and The Fellowship of the Ring. Gandalf sends a ranger to track down the creature who once carried the One Ring, a long pursuit that J.R.R. Tolkien described only in passing. It is the first live-action Lord of the Rings film made for theaters in more than a decade.",
+   "## Who made it",
+   "Andy Serkis directs and returns as Gollum, the role he played in Peter Jackson's original trilogy. Jackson, Fran Walsh, Philippa Boyens and Zane Weiner produce. The Hollywood Reporter credited the script to Phoebe Gittins, Arty Papageorgiou, Walsh and Boyens.",
+   "Jamie Dornan plays a young Aragorn, taking over the part from Viggo Mortensen, who is not returning, People reported. Ian McKellen returns as Gandalf, Elijah Wood as Frodo and Lee Pace as the Elvenking Thranduil. New cast members include Kate Winslet as a Hobbit matriarch named Marigol, Leo Woodall as the ranger Halvard, Anya Taylor-Joy as the elf Seren and Sam Heughan as Berric, one of the last woodmen of Mirkwood.",
+   "## What the trailer shows",
+   "The teaser runs about 90 seconds and has almost no dialogue. It moves through images of Frodo in the Shire, a young Smeagol, the Eye of Sauron, Ringwraiths and orcs, and Gollum at several points in his life, including what appears to be the moment after he finds the Ring. It ends on Serkis's Gollum. Winslet sings a new ballad over the footage, Of Wishes and Fishes, with lyrics credited to Tolkien and Gittins and music by Nitin Sawhney and Serkis.",
+   "## What comes next",
+   "The trailer began playing in theaters during the opening weekend of Dune: Part Three. The film shares its release date with Avengers: Secret Wars, setting up another crowded December at the box office. Tickets are not yet on sale."
+  ],
+  "sources": [
+   {
+    "outlet": "The Eastern Herald",
+    "title": "Lord of the Rings: The Hunt for Gollum first trailer",
+    "date": "2026-12-16",
+    "url": "https://easternherald.com/2026/12/16/lord-of-the-rings-hunt-for-gollum-first-trailer-dornan-aragorn/"
+   }
+  ],
+  "minutes": 2
  }
 ]

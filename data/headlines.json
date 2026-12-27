@@ -1,6 +1,16 @@
 {
- "asof": "2026-12-26T13:50:00-05:00",
+ "asof": "2026-12-27T13:50:00-05:00",
  "items": [
+  {
+   "h": "Dolly: A True Original Musical Opens on Broadway January 19",
+   "sum": "The musical began previews at the St. James Theatre on December 7 and opens January 19, 2027.",
+   "outlet": "New York City Scream",
+   "url": "?story=dolly-true-original-musical-st-james-2027",
+   "story": "dolly-true-original-musical-st-james-2027",
+   "town": "Midtown",
+   "date": "2026-12-16",
+   "rank": 5
+  },
   {
    "h": "OpenAI Leases 190,100 Square Feet at 32 Avenue of the Americas",
    "sum": "OpenAI will start using the Tribeca landmark in phases next year, Bloomberg Law reported.",
@@ -43,16 +53,6 @@
    "rank": 5
   },
   {
-   "h": "Dolly: A True Original Musical Opens on Broadway January 19",
-   "sum": "The musical began previews at the St. James Theatre on December 7 and opens January 19, 2027.",
-   "outlet": "New York City Scream",
-   "url": "?story=dolly-true-original-musical-st-james-2027",
-   "story": "dolly-true-original-musical-st-james-2027",
-   "town": "Midtown",
-   "date": "2026-12-16",
-   "rank": 5
-  },
-  {
    "h": "Across Wine-Dark Seas Opens at the Met Today",
    "sum": "The exhibition on art and identity beyond ancient Greece runs through April 11, 2027.",
    "outlet": "Metropolitan Museum of Art",
@@ -80,26 +80,6 @@
    "town": "Manhattan",
    "date": "2026-12-20",
    "rank": 5
-  },
-  {
-   "h": "Neuralink opens late-stage ALS trial as patients run robotic arms",
-   "sum": "The brain-implant company began enrolling people paralyzed by ALS in a study meant to support commercial approval, and showed a participant feeding himself with a robotic arm.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-neuralink-als-pivotal-trial-robotic-arm-2026-12-22",
-   "story": "tech-neuralink-als-pivotal-trial-robotic-arm-2026-12-22",
-   "town": "National",
-   "date": "2026-12-22",
-   "rank": 3
-  },
-  {
-   "h": "First trailer for The Hunt for Gollum arrives a year before release",
-   "sum": "Andy Serkis directs and returns as Gollum, with Jamie Dornan as a young Aragorn, in Warner Bros.' Lord of the Rings film due December 17, 2027.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-hunt-for-gollum-first-trailer-dornan-serkis-2026-12-22",
-   "story": "nat-hunt-for-gollum-first-trailer-dornan-serkis-2026-12-22",
-   "town": "National",
-   "date": "2026-12-22",
-   "rank": 3
   },
   {
    "h": "Figure AI puts 400 humanoid robots to work in one training hub",
@@ -220,6 +200,16 @@
    "town": "National",
    "date": "2026-12-27",
    "rank": 3
+  },
+  {
+   "h": "The Met Opera starts 2027 with La Fanciulla del West and Otello",
+   "sum": "La Fanciulla del West opens the New Year run on December 31, and Otello begins January 11.",
+   "outlet": "New York City Scream",
+   "url": "?story=met-opera-new-year-la-fanciulla-otello-2027",
+   "story": "met-opera-new-year-la-fanciulla-otello-2027",
+   "town": "Lincoln Center",
+   "date": "2026-12-27",
+   "rank": 5
   }
  ]
 }
