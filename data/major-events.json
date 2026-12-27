@@ -5,6 +5,29 @@
   "last_verified": "2026-12-26",
   "events": [
     {
+      "id": "the-winter-show-park-avenue-2027",
+      "event_name": "The Winter Show",
+      "event_type": "Art fair",
+      "venue": "Park Avenue Armory",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-01-22T12:00:00",
+      "event_end": "2027-01-31T18:00:00",
+      "official_event_url": "https://www.thewintershow.org/about",
+      "primary_ticket_url": "https://eastsidehouse.ticketspice.com/the-winter-show-general-admission",
+      "ticket_status": "On sale via organizer",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.thewintershow.org/about",
+        "https://www.thewintershow.org/tickets",
+        "https://eastsidehouse.ticketspice.com/the-winter-show-general-admission"
+      ],
+      "verified_at": "2026-12-27",
+      "timezone": "America/New_York",
+      "notes": "General admission is available from organizer East Side House Settlement. Daily closing times vary. Sale-opening and presale dates were unconfirmed."
+    },
+    {
       "id": "empire-tattoo27",
       "event_name": "New York Empire State Tattoo Expo",
       "event_type": "Convention",
@@ -267,21 +290,24 @@
       "event_start": "2027-08-26T19:30:00",
       "event_end": null,
       "official_event_url": "https://www.metlifestadium.com/events/detail/u2",
-      "primary_ticket_url": null,
+      "primary_ticket_url": "https://www.ticketmaster.com/u2-tickets/artist/736365?venueId=1233",
       "ticket_status": "On sale now",
       "general_on_sale_start": null,
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.metlifestadium.com/events/detail/u2"
+        "https://www.metlifestadium.com/events/detail/u2",
+        "https://www.ticketmaster.com/u2-tickets/artist/736365?venueId=1233",
+        "https://www.u2.com/blogs/news/the-greatest-show-on-earth-set-for-north-america"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-27",
       "performance_dates": [
         "2027-08-26",
         "2027-08-28",
         "2027-08-30"
       ],
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "notes": "Venue confirms Aug. 26, 28 and 30 at 7:30 PM. The artist’s initial two-date announcement lists subscriber presale Nov. 30 at 10 AM, artist presale Dec. 3 at 10 AM and general on-sale Dec. 4 at 10 AM ET for Aug. 26 and 28. The Aug. 30 sale-opening time was unconfirmed."
     },
     {
       "id": "nycc-october-2027",
