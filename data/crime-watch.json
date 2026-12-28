@@ -1,7 +1,58 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-28",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1227-liberty-ave-wanted-photo",
+   "date": "2026-12-27",
+   "kind": "Homicide",
+   "area": "Queens",
+   "dept": "NYPD",
+   "follows": [
+    "nyc-1225-liberty-ave-shooting"
+   ],
+   "headline": "Police release images of man wanted in Christmas morning Liberty Avenue shooting; gunman allegedly struck three men with a van as he fled",
+   "body": [
+    "Detectives on Sunday, Dec. 27, released surveillance images of a man wanted in the Christmas morning shooting that killed a 30-year-old man and wounded a 29-year-old man in Queens, amNewYork reported. According to police, a dispute broke out between two people in a large group outside the Regent Street Lounge at 132-23 Liberty Avenue just after 4 a.m. on Dec. 25, and the gunman fired, striking the two men. The 30-year-old was pronounced dead at Jamaica Hospital Medical Center.",
+    "Police said the gunman then fled in a white van, jumped the curb and struck three men, ages 26, 38 and 32, before driving west on Liberty Avenue, according to the report. All three survived. The man police are seeking was last seen wearing a black jacket, gray pants and black sneakers. No arrests have been made. Police ask anyone with information to call Crime Stoppers at 800-577-TIPS."
+   ],
+   "sources": [
+    [
+     "amNewYork, Dec. 27, 2026",
+     "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1226-hudson-heights-delivery-shooting",
+   "date": "2026-12-26",
+   "kind": "Shooting",
+   "area": "Washington Heights, Manhattan",
+   "dept": "NYPD",
+   "headline": "Delivery worker, 21, shot in the abdomen in apparent attempted robbery in Hudson Heights; two men fled in a white sedan",
+   "body": [
+    "A 21-year-old delivery worker was shot in the abdomen around noon on Saturday, Dec. 26, at West 187th Street and Pinehurst Avenue in the Hudson Heights section of Washington Heights, in what the New York Police Department described as an apparent attempted robbery, NBC New York reported. Police sources told the station that two men approached the worker and shot him.",
+    "The worker was taken to a hospital and was recovering as of Saturday night, according to the report. Police said the two men were seen fleeing in a white sedan. No arrests had been reported, and police have released no further description of the men. The investigation is continuing."
+   ],
+   "sources": [
+    [
+     "NBC New York, Dec. 26, 2026",
+     "https://www.nbcnewyork.com/news/local/delivery-worker-21-shot-in-apparent-attempted-robbery-in-manhattan/6588792/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1225-polite-ave-stabbing",
    "date": "2026-12-25",
@@ -984,9 +1035,30 @@
    "area": "Queens",
    "opened": "2026-12-27",
    "storyIds": [
-    "nyc-1225-liberty-ave-shooting"
+    "nyc-1225-liberty-ave-shooting",
+    "nyc-1227-liberty-ave-wanted-photo"
    ],
-   "status": "open: no arrest as of Dec. 25",
+   "status": "open: police released images of the man sought, Dec. 27; no arrest",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "Arrest or identification of the man sought",
+   "sources": [
+    "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured",
+    "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/"
+   ]
+  },
+  {
+   "id": "nyc-hudson-heights-delivery-shooting",
+   "title": "Delivery worker shot in apparent attempted robbery, Hudson Heights (Dec. 26)",
+   "area": "Washington Heights, Manhattan",
+   "opened": "2026-12-28",
+   "storyIds": [
+    "nyc-1226-hudson-heights-delivery-shooting"
+   ],
+   "status": "open: no arrest reported",
    "watch": [
     "arrest",
     "charges",
@@ -994,7 +1066,7 @@
    ],
    "next": "",
    "sources": [
-    "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured"
+    "https://www.nbcnewyork.com/news/local/delivery-worker-21-shot-in-apparent-attempted-robbery-in-manhattan/6588792/"
    ]
   }
  ]
