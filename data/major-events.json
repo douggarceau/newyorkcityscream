@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-26",
+  "last_verified": "2026-12-28",
   "events": [
     {
       "id": "the-winter-show-park-avenue-2027",
@@ -308,6 +308,28 @@
       ],
       "timezone": "America/New_York",
       "notes": "Venue confirms Aug. 26, 28 and 30 at 7:30 PM. The artist’s initial two-date announcement lists subscriber presale Nov. 30 at 10 AM, artist presale Dec. 3 at 10 AM and general on-sale Dec. 4 at 10 AM ET for Aug. 26 and 28. The Aug. 30 sale-opening time was unconfirmed."
+    },
+    {
+      "id": "mt-joy-forest-hills-2027",
+      "event_name": "Mt. Joy",
+      "event_type": "Concert",
+      "venue": "Forest Hills Stadium",
+      "actual_city_state": "Forest Hills, NY",
+      "event_start": "2027-09-11T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://foresthillsstadium.com/events/detail/?event_id=1719544",
+      "primary_ticket_url": "https://www.axs.com/events/1719544/mt-joy-tickets",
+      "ticket_status": "General sale via AXS",
+      "general_on_sale_start": "2026-12-04T10:00:00",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://foresthillsstadium.com/events/detail/?event_id=1719544",
+        "https://www.axs.com/events/1719544/mt-joy-tickets"
+      ],
+      "verified_at": "2026-12-28",
+      "timezone": "America/New_York",
+      "notes": "Doors 6:00 PM. The venue states the public on-sale time. Presale time remains unconfirmed."
     },
     {
       "id": "nycc-october-2027",
