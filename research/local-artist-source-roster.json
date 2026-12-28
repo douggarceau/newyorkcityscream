@@ -23,7 +23,7 @@
         "https://www.bam.org/mlk"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -58,7 +58,7 @@
         "https://www.bam.org/mlk"
       ],
       "verification_date": "2026-12-25",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -93,20 +93,20 @@
         "https://roulette.org/event/william-parkers-75th-birthday-celebration/"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.winterjazzfest.com/2027-william-parker",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -128,20 +128,20 @@
         "https://www.winterjazzfest.com/william-parkers-75-birthday-celebration"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.winterjazzfest.com/wjf-manhattan-marathon-27",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://www.winterjazzfest.com/william-parkers-75-birthday-celebration",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -164,20 +164,20 @@
         "https://roulette.org/event/william-parkers-75th-birthday-celebration/"
       ],
       "verification_date": "2026-12-26",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://roulette.org/calendar/",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -201,20 +201,30 @@
         "https://www.vdb.org/artists/jem-cohen"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://www.vdb.org/artists/jem-cohen",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
+        },
+        {
+          "url": "https://jemcohenfilms.com/biography",
+          "kind": "official_or_evidence",
+          "state": "direct_access_unresolved"
+        },
+        {
+          "url": "https://westbeth.org/artist-page/jem-cohen/",
+          "kind": "official_or_evidence",
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -236,15 +246,15 @@
         "https://westbeth.org/event/four-rooms-group-exhibition/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -265,15 +275,20 @@
         "https://westbeth.org/event/four-rooms-group-exhibition/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
+        },
+        {
+          "url": "https://westbeth.org/profiles-in-art/valerie-hallier-multiple-media-artist/",
+          "kind": "official_or_evidence",
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -296,15 +311,20 @@
         "https://westbeth.org/event/four-rooms-group-exhibition/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
+        },
+        {
+          "url": "https://westbeth.org/about/westbeth-gallery/",
+          "kind": "official_or_evidence",
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -327,20 +347,20 @@
         "https://www.thewintershow.org/tickets"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.thewintershow.org/about",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://www.thewintershow.org/tickets",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
         }
       ]
     },
@@ -364,31 +384,184 @@
         "https://www.icp.org/exhibitions/fallout-american-science-and-photography-midcentury"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-27",
+      "last_checked_at": "2026-12-28",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "stored_public_source_unresolved",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.icp.org/events/educator-led-exhibition-tour-january-7",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
         },
         {
           "url": "https://www.icp.org/exhibitions/fallout-american-science-and-photography-midcentury",
           "kind": "official_or_evidence",
-          "state": "primary_source_evidence_reviewed"
+          "state": "direct_access_unresolved"
+        },
+        {
+          "url": "https://www.icp.org/",
+          "kind": "official_or_evidence",
+          "state": "direct_access_unresolved"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-jake-corcoran",
+      "public_professional_name": "Jake Corcoran",
+      "entity_type": "individual",
+      "hub": "nyc",
+      "actual_city_state": "New York, NY",
+      "category_ids": [
+        1
+      ],
+      "official_urls": [
+        "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/"
+      ],
+      "verification_date": "2026-12-28",
+      "last_checked_at": "2026-12-28",
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-harvey-wang",
+      "public_professional_name": "Harvey Wang",
+      "entity_type": "individual",
+      "hub": "nyc",
+      "actual_city_state": "New York, NY",
+      "category_ids": [
+        1,
+        4
+      ],
+      "official_urls": [
+        "https://www.harveywang.com/pages/about",
+        "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/"
+      ],
+      "public_social_urls": [
+        "https://www.instagram.com/harveywang_ny/"
+      ],
+      "source_evidence_urls": [
+        "https://www.harveywang.com/pages/about",
+        "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/"
+      ],
+      "verification_date": "2026-12-28",
+      "last_checked_at": "2026-12-28",
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://www.harveywang.com/pages/about",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.instagram.com/harveywang_ny/",
+          "kind": "public_social",
+          "state": "officially_linked_activity_unassessed"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-cara",
+      "public_professional_name": "Center for Art, Research and Alliances",
+      "entity_type": "organization",
+      "hub": "nyc",
+      "actual_city_state": "New York, NY",
+      "category_ids": [
+        9,
+        67
+      ],
+      "official_urls": [
+        "https://www.cara-nyc.org/program/events/that-that-2027",
+        "https://www.cara-nyc.org/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.cara-nyc.org/program/events/that-that-2027",
+        "https://www.cara-nyc.org/"
+      ],
+      "verification_date": "2026-12-28",
+      "last_checked_at": "2026-12-28",
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://www.cara-nyc.org/program/events/that-that-2027",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.cara-nyc.org/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        }
+      ]
+    },
+    {
+      "canonical_id": "nyc-bronx-documentary-center",
+      "public_professional_name": "Bronx Documentary Center",
+      "entity_type": "organization",
+      "hub": "nyc",
+      "actual_city_state": "Bronx, NY",
+      "category_ids": [
+        1,
+        9,
+        67
+      ],
+      "official_urls": [
+        "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
+        "https://www.bronxdoc.org/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
+        "https://www.bronxdoc.org/"
+      ],
+      "verification_date": "2026-12-28",
+      "last_checked_at": "2026-12-28",
+      "status": "verified_public_professional_source",
+      "last_check_state": "verified_current_public_professional_activity",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
+        },
+        {
+          "url": "https://www.bronxdoc.org/",
+          "kind": "official_or_evidence",
+          "state": "primary_evidence_reviewed"
         }
       ]
     }
   ],
-  "as_of": "2026-12-27",
-  "verified_source_individuals": 5,
-  "verified_source_organizations": 6,
+  "as_of": "2026-12-28",
+  "verified_source_individuals": 7,
+  "verified_source_organizations": 8,
   "last_discovery_run": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "version": "2026-12-16.7",
-    "search_mode": "grouped_exact_phrase_or_queries_and_targeted_primary_sources",
+    "search_mode": "72_grouped_exact_phrase_or_queries_plus_targeted_official_source_review",
     "category_keyword_locality_queries": [
       {
         "category_id": 1,
@@ -402,7 +575,7 @@
           "music photographer",
           "concert photographer"
         ],
-        "locality": "Hoboken"
+        "locality": "Paterson"
       },
       {
         "category_id": 1,
@@ -416,7 +589,7 @@
           "live band photographer",
           "gig photographer"
         ],
-        "locality": "Paterson"
+        "locality": "Fort Lee"
       },
       {
         "category_id": 1,
@@ -430,7 +603,7 @@
           "street culture photographer",
           "nightlife photographer"
         ],
-        "locality": "Hackensack"
+        "locality": "New Brunswick"
       },
       {
         "category_id": 1,
@@ -444,7 +617,7 @@
           "circus photographer",
           "sideshow photographer"
         ],
-        "locality": "Morristown"
+        "locality": "Asbury Park"
       },
       {
         "category_id": 1,
@@ -454,7 +627,7 @@
           "photography exhibition",
           "documentary photographer"
         ],
-        "locality": "Asbury Park"
+        "locality": "Yonkers"
       },
       {
         "category_id": 2,
@@ -468,7 +641,7 @@
           "vintage model",
           "art model"
         ],
-        "locality": "Morristown"
+        "locality": "Asbury Park"
       },
       {
         "category_id": 3,
@@ -482,7 +655,7 @@
           "indie artist",
           "local singer songwriter"
         ],
-        "locality": "Port Chester"
+        "locality": "Hempstead"
       },
       {
         "category_id": 4,
@@ -496,7 +669,7 @@
           "live performance film",
           "short film collective"
         ],
-        "locality": "Nyack"
+        "locality": "Brooklyn"
       },
       {
         "category_id": 5,
@@ -510,7 +683,7 @@
           "community podcast",
           "podcast producer"
         ],
-        "locality": "Jersey City"
+        "locality": "Montclair"
       },
       {
         "category_id": 6,
@@ -524,7 +697,7 @@
           "culture editor",
           "music publication contributor"
         ],
-        "locality": "Ridgewood NJ"
+        "locality": "Edison"
       },
       {
         "category_id": 7,
@@ -538,7 +711,7 @@
           "radio interview host",
           "local broadcast producer"
         ],
-        "locality": "New Rochelle"
+        "locality": "Greenwich"
       },
       {
         "category_id": 8,
@@ -552,7 +725,7 @@
           "bar music coordinator",
           "concert venue proprietor"
         ],
-        "locality": "Farmingdale"
+        "locality": "Tarrytown"
       },
       {
         "category_id": 9,
@@ -566,7 +739,7 @@
           "arts event organizer",
           "live music production company"
         ],
-        "locality": "New York City"
+        "locality": "Newark"
       },
       {
         "category_id": 10,
@@ -580,7 +753,7 @@
           "independent visual artist",
           "music artwork designer"
         ],
-        "locality": "Hackensack"
+        "locality": "New Brunswick"
       },
       {
         "category_id": 11,
@@ -594,7 +767,7 @@
           "music mixing producer",
           "local studio producer"
         ],
-        "locality": "White Plains"
+        "locality": "Stamford"
       },
       {
         "category_id": 12,
@@ -608,7 +781,7 @@
           "independent recording studio",
           "studio technician"
         ],
-        "locality": "Huntington"
+        "locality": "Nyack"
       },
       {
         "category_id": 13,
@@ -622,7 +795,7 @@
           "record label owner",
           "cassette label"
         ],
-        "locality": "Staten Island"
+        "locality": "Hoboken"
       },
       {
         "category_id": 14,
@@ -636,7 +809,7 @@
           "artist development manager",
           "band representation"
         ],
-        "locality": "Fort Lee"
+        "locality": "Morristown"
       },
       {
         "category_id": 15,
@@ -650,7 +823,7 @@
           "production technician",
           "audio visual crew"
         ],
-        "locality": "Yonkers"
+        "locality": "Port Chester"
       },
       {
         "category_id": 16,
@@ -664,7 +837,7 @@
           "record store day participating store",
           "independent music retailer"
         ],
-        "locality": "Freeport"
+        "locality": "Oyster Bay"
       },
       {
         "category_id": 17,
@@ -678,7 +851,7 @@
           "independent fashion boutique",
           "costume stylist"
         ],
-        "locality": "Bronx"
+        "locality": "Jersey City"
       },
       {
         "category_id": 18,
@@ -692,7 +865,7 @@
           "burlesque producer",
           "cabaret show organizer"
         ],
-        "locality": "Union City"
+        "locality": "Ridgewood NJ"
       },
       {
         "category_id": 19,
@@ -706,7 +879,7 @@
           "music museum curator",
           "local scene archivist"
         ],
-        "locality": "Long Island City"
+        "locality": "New Rochelle"
       },
       {
         "category_id": 20,
@@ -720,7 +893,7 @@
           "music community administrator",
           "public event community"
         ],
-        "locality": "Long Beach NY"
+        "locality": "Farmingdale"
       },
       {
         "category_id": 21,
@@ -734,7 +907,7 @@
           "hot rod event promoter",
           "motor club president"
         ],
-        "locality": "Queens"
+        "locality": "New York City"
       },
       {
         "category_id": 22,
@@ -748,7 +921,7 @@
           "automotive graphics designer",
           "custom paint shop"
         ],
-        "locality": "Elizabeth"
+        "locality": "Hackensack"
       },
       {
         "category_id": 23,
@@ -762,7 +935,7 @@
           "flash tattoo event",
           "independent tattoo shop"
         ],
-        "locality": "Red Bank"
+        "locality": "White Plains"
       },
       {
         "category_id": 24,
@@ -776,7 +949,7 @@
           "editorial makeup artist",
           "vintage beauty specialist"
         ],
-        "locality": "Garden City"
+        "locality": "Huntington"
       },
       {
         "category_id": 25,
@@ -790,7 +963,7 @@
           "drag costume maker",
           "custom theatrical costume"
         ],
-        "locality": "Brooklyn"
+        "locality": "Staten Island"
       },
       {
         "category_id": 26,
@@ -804,7 +977,7 @@
           "rock and roll dance",
           "vintage dance studio"
         ],
-        "locality": "Paterson"
+        "locality": "Fort Lee"
       },
       {
         "category_id": 27,
@@ -818,7 +991,7 @@
           "open mic host",
           "live event presenter"
         ],
-        "locality": "Asbury Park"
+        "locality": "Yonkers"
       },
       {
         "category_id": 28,
@@ -832,7 +1005,7 @@
           "bartender appreciation event",
           "hospitality industry event"
         ],
-        "locality": "Hempstead"
+        "locality": "Freeport"
       },
       {
         "category_id": 29,
@@ -846,7 +1019,7 @@
           "patch maker",
           "music merchandise shop"
         ],
-        "locality": "Manhattan"
+        "locality": "Bronx"
       },
       {
         "category_id": 30,
@@ -860,7 +1033,7 @@
           "music volunteer group",
           "fan-run concert community"
         ],
-        "locality": "Montclair"
+        "locality": "Union City"
       },
       {
         "category_id": 31,
@@ -874,7 +1047,7 @@
           "acoustic house concert",
           "public house show announcement"
         ],
-        "locality": "Edison"
+        "locality": "Long Island City"
       },
       {
         "category_id": 32,
@@ -888,7 +1061,7 @@
           "all ages DIY space",
           "teen music showcase"
         ],
-        "locality": "Greenwich"
+        "locality": "Long Beach NY"
       },
       {
         "category_id": 33,
@@ -902,7 +1075,7 @@
           "independent comic zine",
           "local zine collective"
         ],
-        "locality": "Tarrytown"
+        "locality": "Queens"
       },
       {
         "category_id": 34,
@@ -916,7 +1089,7 @@
           "poster exhibition",
           "concert poster collective"
         ],
-        "locality": "Newark"
+        "locality": "Elizabeth"
       },
       {
         "category_id": 35,
@@ -930,7 +1103,7 @@
           "live session archivist",
           "community music videographer"
         ],
-        "locality": "New Brunswick"
+        "locality": "Red Bank"
       },
       {
         "category_id": 36,
@@ -944,7 +1117,7 @@
           "guitar restoration",
           "independent instrument maker"
         ],
-        "locality": "Stamford"
+        "locality": "Garden City"
       },
       {
         "category_id": 37,
@@ -958,7 +1131,7 @@
           "music practice facility",
           "rehearsal room rental"
         ],
-        "locality": "Nyack"
+        "locality": "Brooklyn"
       },
       {
         "category_id": 38,
@@ -972,7 +1145,7 @@
           "roller derby tournament",
           "roller derby volunteer organizer"
         ],
-        "locality": "Hoboken"
+        "locality": "Paterson"
       },
       {
         "category_id": 39,
@@ -986,7 +1159,7 @@
           "circus festival",
           "sideshow show producer"
         ],
-        "locality": "Morristown"
+        "locality": "Asbury Park"
       },
       {
         "category_id": 40,
@@ -1000,7 +1173,7 @@
           "music media relations",
           "local artist promotion service"
         ],
-        "locality": "Port Chester"
+        "locality": "Hempstead"
       },
       {
         "category_id": 41,
@@ -1014,7 +1187,7 @@
           "performer lodging network",
           "touring band overnight resources"
         ],
-        "locality": "Nyack"
+        "locality": "Brooklyn"
       },
       {
         "category_id": 42,
@@ -1028,7 +1201,7 @@
           "traveling musician hosting",
           "public artist hospitality resource"
         ],
-        "locality": "Jersey City"
+        "locality": "Montclair"
       },
       {
         "category_id": 43,
@@ -1042,7 +1215,7 @@
           "tour hospitality venue",
           "music retreat accommodation"
         ],
-        "locality": "Ridgewood NJ"
+        "locality": "Edison"
       },
       {
         "category_id": 44,
@@ -1056,7 +1229,7 @@
           "touring group lodging",
           "music festival group accommodation"
         ],
-        "locality": "New Rochelle"
+        "locality": "Greenwich"
       },
       {
         "category_id": 45,
@@ -1070,7 +1243,7 @@
           "budget accommodation group travelers",
           "hostel group booking policy"
         ],
-        "locality": "Farmingdale"
+        "locality": "Tarrytown"
       },
       {
         "category_id": 46,
@@ -1084,7 +1257,7 @@
           "creative studio housing",
           "artist housing development"
         ],
-        "locality": "New York City"
+        "locality": "Newark"
       },
       {
         "category_id": 47,
@@ -1098,7 +1271,7 @@
           "artist shared work live program",
           "cooperative studio housing"
         ],
-        "locality": "Hackensack"
+        "locality": "New Brunswick"
       },
       {
         "category_id": 48,
@@ -1112,7 +1285,7 @@
           "housing lottery artist program",
           "income qualified artist apartment"
         ],
-        "locality": "White Plains"
+        "locality": "Stamford"
       },
       {
         "category_id": 49,
@@ -1126,7 +1299,7 @@
           "temporary artist lodging",
           "musician relocation resources"
         ],
-        "locality": "Huntington"
+        "locality": "Nyack"
       },
       {
         "category_id": 50,
@@ -1140,7 +1313,7 @@
           "residency accommodation program",
           "composer residency lodging"
         ],
-        "locality": "Staten Island"
+        "locality": "Hoboken"
       },
       {
         "category_id": 51,
@@ -1154,7 +1327,7 @@
           "group vehicle rental",
           "band tour vehicle rental"
         ],
-        "locality": "Fort Lee"
+        "locality": "Morristown"
       },
       {
         "category_id": 52,
@@ -1168,7 +1341,7 @@
           "tour fuel budget planning",
           "music community transport resource"
         ],
-        "locality": "Yonkers"
+        "locality": "Port Chester"
       },
       {
         "category_id": 53,
@@ -1182,7 +1355,7 @@
           "tour driver public listing",
           "licensed passenger transport"
         ],
-        "locality": "Freeport"
+        "locality": "Oyster Bay"
       },
       {
         "category_id": 54,
@@ -1196,7 +1369,7 @@
           "secure gear transport",
           "stage equipment delivery"
         ],
-        "locality": "Bronx"
+        "locality": "Jersey City"
       },
       {
         "category_id": 55,
@@ -1210,7 +1383,7 @@
           "overnight parking facility",
           "tour vehicle parking guidance"
         ],
-        "locality": "Union City"
+        "locality": "Ridgewood NJ"
       },
       {
         "category_id": 56,
@@ -1224,7 +1397,7 @@
           "concert venue access directions",
           "touring route travel advisory"
         ],
-        "locality": "Long Island City"
+        "locality": "New Rochelle"
       },
       {
         "category_id": 57,
@@ -1238,7 +1411,7 @@
           "shared band equipment program",
           "local music gear rental"
         ],
-        "locality": "Long Beach NY"
+        "locality": "Farmingdale"
       },
       {
         "category_id": 58,
@@ -1252,7 +1425,7 @@
           "regional gig exchange",
           "touring band support slots"
         ],
-        "locality": "Queens"
+        "locality": "New York City"
       },
       {
         "category_id": 59,
@@ -1266,7 +1439,7 @@
           "artist liaison",
           "show logistics coordinator"
         ],
-        "locality": "Elizabeth"
+        "locality": "Hackensack"
       },
       {
         "category_id": 60,
@@ -1280,7 +1453,7 @@
           "concert revenue model",
           "touring grant resources"
         ],
-        "locality": "Red Bank"
+        "locality": "White Plains"
       },
       {
         "category_id": 61,
@@ -1294,7 +1467,7 @@
           "artist producer portfolio",
           "music production workshop"
         ],
-        "locality": "Garden City"
+        "locality": "Huntington"
       },
       {
         "category_id": 62,
@@ -1308,7 +1481,7 @@
           "artist production studio",
           "self producing musician"
         ],
-        "locality": "Brooklyn"
+        "locality": "Staten Island"
       },
       {
         "category_id": 63,
@@ -1322,7 +1495,7 @@
           "band member mix engineer",
           "demo recording workshop"
         ],
-        "locality": "Paterson"
+        "locality": "Fort Lee"
       },
       {
         "category_id": 64,
@@ -1336,7 +1509,7 @@
           "low cost recording studio",
           "independent recording group"
         ],
-        "locality": "Asbury Park"
+        "locality": "Yonkers"
       },
       {
         "category_id": 65,
@@ -1350,7 +1523,7 @@
           "DIY cassette label",
           "analog recording collective"
         ],
-        "locality": "Hempstead"
+        "locality": "Freeport"
       },
       {
         "category_id": 66,
@@ -1364,7 +1537,7 @@
           "mobile documentary filmmaker",
           "smartphone live event videographer"
         ],
-        "locality": "Manhattan"
+        "locality": "Bronx"
       },
       {
         "category_id": 67,
@@ -1378,7 +1551,7 @@
           "pub live music listing",
           "community music stage"
         ],
-        "locality": "Montclair"
+        "locality": "Union City"
       },
       {
         "category_id": 68,
@@ -1392,10 +1565,286 @@
           "pub acoustic musician",
           "regional live performer"
         ],
-        "locality": "Edison"
+        "locality": "Long Island City"
       }
     ],
-    "distinct_existing_public_urls": 57,
-    "existing_public_urls_retrievable": 54
+    "categories_searched": 68,
+    "distinct_keywords_searched": 572,
+    "distinct_existing_public_urls": 68,
+    "existing_public_urls_retrievable": 29,
+    "existing_public_url_check_results": [
+      {
+        "url": "https://www.marmarphoto.com/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.dac.photography/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/deshaunicus/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.ehudlazin.com/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/ehud_lazin/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.gracekimphoto.com/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/grace.kim.photo/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.leydaluz.com/aboutme",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://edwinahay.squarespace.com/about",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/arenotphotos/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.facebook.com/EdwinaHayPhotography/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.sachynmital.com/about/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.christianwade.me/about",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/christian_wade_/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://lorenwohl.com/contact/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/lorenwohl/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.brynarossphotography.com/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/brynarossphotography/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://gregcphotography.com/about-greg-c-photography/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.mikebenigno.com/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/mikebenigno/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://strickles.photos/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.irocktheshot.com/about/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.facebook.com/joepapeophotography/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.showgraphers.com/photographer/zinnia-siegel",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.valeriemaganphoto.com/contact",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/valisbetterthanyouphoto/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.aleccastillo.com/about",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/castilloalec/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://ishootshows.com/about/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.toddowyoung.com/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/toddowyoung/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://jpxstudios.com/events/concerts",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/jenyapix/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://vilerxperez.com/info",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.vogue.com/article/reclamation-by-vilerx-perez",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/vilerx/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://marc-millman-photos.myshopify.com/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.facebook.com/marcmillmanphotos/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/marcmillmanphotos/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.meldcole.com/onstage",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.instagram.com/meldcole/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.facebook.com/meldcolephotography/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://janettebeckman.com/about/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.foam.org/artists/janette-beckman",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.instagram.com/janettephoto/",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.tobyshapiro.com/about-4",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.tobyshapiro.com/concerts",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://meredithmattlin.com/about",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.meredithtruax.com/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://jemcohenfilms.com/biography",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://westbeth.org/artist-page/jem-cohen/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.vdb.org/artists/jem-cohen",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.fireensemble.com/about",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.bam.org/mlk",
+        "result": "retrieved_activity_unassessed"
+      },
+      {
+        "url": "https://www.winterjazzfest.com/2027-william-parker",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.winterjazzfest.com/wjf-manhattan-marathon-27",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.winterjazzfest.com/william-parkers-75-birthday-celebration",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://roulette.org/calendar/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://westbeth.org/profiles-in-art/valerie-hallier-multiple-media-artist/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://westbeth.org/about/westbeth-gallery/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.thewintershow.org/about",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.thewintershow.org/tickets",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.icp.org/",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.icp.org/events/educator-led-exhibition-tour-january-7",
+        "result": "direct_access_unresolved"
+      },
+      {
+        "url": "https://www.icp.org/exhibitions/fallout-american-science-and-photography-midcentury",
+        "result": "direct_access_unresolved"
+      }
+    ]
   }
 }
