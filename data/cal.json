@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-28T04:50:00-05:00",
+ "asof": "2026-12-28T13:48:30.239Z",
  "events": [
   {
    "date": "2026-12-28",
@@ -217,6 +217,25 @@
    "last_verified_at": "2026-12-26"
   },
   {
+   "date": "2027-01-15",
+   "time": "6:00 PM",
+   "artists": "As Said In Childhood opening reception",
+   "venue": "Ace Hotel New York",
+   "hood": "NoMad",
+   "genre": "art",
+   "price": "Free",
+   "ages": "",
+   "url": "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/",
+   "src": "Ace Hotel New York",
+   "address": "20 W. 29th St., New York, NY",
+   "blurb": "Artist in residence Jake Corcoran presents his photographic work.",
+   "hours": "6:00 PM to 8:00 PM",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-28",
+   "source_url": "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/",
+   "timezone": "America/New_York"
+  },
+  {
    "date": "2027-01-17",
    "time": "",
    "artists": "Powerhouse Arts 2027–2028 Artist in Residence application deadline",
@@ -269,6 +288,26 @@
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.bam.org/mlk",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "11:00 AM",
+   "artists": "that that: A Bookstore Program",
+   "venue": "Center for Art, Research and Alliances",
+   "hood": "West Village",
+   "genre": "art",
+   "price": "Free",
+   "ages": "",
+   "url": "https://www.cara-nyc.org/program/events/that-that-2027",
+   "src": "Center for Art, Research and Alliances",
+   "address": "225 W. 13th St., New York, NY",
+   "blurb": "CARA turns its galleries into a winter bookstore. Consult the organizer for individual program times.",
+   "end": "2027-02-14",
+   "hours": "Wed–Sat 11:00 AM to 6:00 PM; Sun noon to 6:00 PM",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-28",
+   "source_url": "https://www.cara-nyc.org/program/events/that-that-2027",
    "timezone": "America/New_York"
   },
   {
@@ -510,6 +549,24 @@
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-25",
    "source_url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-09-11",
+   "time": "7:00 PM",
+   "artists": "Mt. Joy",
+   "venue": "Forest Hills Stadium",
+   "hood": "Queens",
+   "genre": "music",
+   "price": "See AXS for tickets",
+   "ages": "All ages",
+   "url": "https://foresthillsstadium.com/events/detail/?event_id=1719544",
+   "src": "Forest Hills Stadium",
+   "address": "1 Tennis Pl., Forest Hills, NY",
+   "blurb": "Doors open at 6 p.m.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-28",
+   "source_url": "https://foresthillsstadium.com/events/detail/?event_id=1719544",
    "timezone": "America/New_York"
   },
   {
