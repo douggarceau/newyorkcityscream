@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-28T04:50:00-05:00",
+ "asof": "2026-12-28T13:50:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -181,6 +181,25 @@
    "town": "New York",
    "date": "2026-12-28",
    "rank": 3
+  },
+  {
+   "h": "Jerry Seinfeld Plays the Beacon Theatre in January 2027",
+   "sum": "Stand-up dates run January 8 and 9, then February 5 and 6, at the Upper West Side theatre.",
+   "outlet": "New York City Scream",
+   "url": "?story=jerry-seinfeld-beacon-theatre-january-2027",
+   "story": "jerry-seinfeld-beacon-theatre-january-2027",
+   "town": "Upper West Side, Manhattan",
+   "date": "2026-12-28",
+   "rank": 5
+  },
+  {
+   "h": "Yaya Bey plays Union Pool on January 19, 2027",
+   "sum": "The Williamsburg show starts at 7:00 p.m. according to the JamBase listing.",
+   "outlet": "JamBase",
+   "url": "https://www.jambase.com/show/yaya-bey-union-pool-20270119",
+   "town": "Williamsburg, Brooklyn",
+   "date": "2026-12-28",
+   "rank": 6
   }
  ]
 }
