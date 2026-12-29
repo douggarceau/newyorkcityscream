@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29T13:46:34.063Z",
+ "asof": "2026-12-29T13:49:01.951Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -327,6 +327,24 @@
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-25",
    "source_url": "https://www.bam.org/mlk",
+   "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "11:00 AM",
+   "artists": "Many Voices, One Dream",
+   "venue": "Museum of the City of New York",
+   "hood": "East Harlem",
+   "genre": "art",
+   "price": "See museum for admission",
+   "ages": "",
+   "url": "https://www.mcny.org/event/many-voices-one-dream",
+   "src": "Museum of the City of New York",
+   "address": "1220 Fifth Avenue, New York, NY",
+   "blurb": "A Martin Luther King Jr. Day program featuring art-making and storytelling about New York civil rights history.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-29",
+   "source_url": "https://www.mcny.org/event/many-voices-one-dream",
    "timezone": "America/New_York"
   },
   {
