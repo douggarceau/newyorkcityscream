@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-29",
   "events": [
     {
       "id": "the-winter-show-park-avenue-2027",
@@ -280,6 +280,28 @@
       ],
       "verified_at": "2026-12-16",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "anime-nyc-javits-2027",
+      "event_name": "Anime NYC",
+      "event_type": "Convention",
+      "venue": "Javits Center",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-08-26",
+      "event_end": "2027-08-29",
+      "official_event_url": "https://animenyc.com/tickets/",
+      "primary_ticket_url": "https://www.axs.com/artists/1105139/anime-nyc-tickets",
+      "ticket_status": "First badge purchase window begins January 14, 2027",
+      "general_on_sale_start": "2027-01-14",
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://animenyc.com/tickets/",
+        "https://www.axs.com/artists/1105139/anime-nyc-tickets"
+      ],
+      "verified_at": "2026-12-29",
+      "timezone": "America/New_York",
+      "notes": "The organizer lists January 14 as the start of badge purchases. Exact sale hour and a separate presale are unconfirmed. Event dates span four days with different daily hours. Use the organizer’s ticket page to confirm the official checkout."
     },
     {
       "id": "u227",
