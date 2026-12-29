@@ -1,7 +1,31 @@
 {
- "asof": "2026-12-28",
+ "asof": "2026-12-29",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1229-rosedale-woman-shot",
+   "date": "2026-12-29",
+   "kind": "Shooting",
+   "area": "Queens",
+   "dept": "NYPD",
+   "headline": "Woman, 46, critically wounded after being shot multiple times on a Rosedale street; police search for a man who fled in a gray Camry",
+   "body": [
+    "A 46-year-old woman was shot multiple times, including in the head, outside a building on Craft Avenue in Rosedale, Queens, early Tuesday, Dec. 29, amNewYork reported. Officers of the 116th Precinct responded at about 3:39 a.m. and found her with gunshot wounds to the head, right shoulder and left hand. EMS took her to Jamaica Hospital Medical Center in critical condition.",
+    "Police sources told amNewYork that the man sought is someone the woman knew and that the two have a history of domestic violence; he reportedly fled in a gray Toyota Camry. “Authorities have identified the suspect and are currently searching for him,” the report said. No arrest had been announced as of Tuesday morning. Police ask anyone with information to call Crime Stoppers at 800-577-TIPS."
+   ],
+   "sources": [
+    [
+     "amNewYork, Dec. 29, 2026",
+     "https://www.amny.com/new-york/queens/queens-woman-shot-head-left-for-dead/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1227-liberty-ave-wanted-photo",
    "date": "2026-12-27",
@@ -1067,6 +1091,25 @@
    "next": "",
    "sources": [
     "https://www.nbcnewyork.com/news/local/delivery-worker-21-shot-in-apparent-attempted-robbery-in-manhattan/6588792/"
+   ]
+  },
+  {
+   "id": "nyc-rosedale-woman-shot",
+   "title": "Woman shot multiple times on Craft Avenue, Rosedale (Dec. 29)",
+   "area": "Queens",
+   "opened": "2026-12-29",
+   "storyIds": [
+    "nyc-1229-rosedale-woman-shot"
+   ],
+   "status": "open: no arrest announced; police searching for the man sought",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "Arrest and charges",
+   "sources": [
+    "https://www.amny.com/new-york/queens/queens-woman-shot-head-left-for-dead/"
    ]
   }
  ]
