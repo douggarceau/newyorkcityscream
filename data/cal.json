@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29T04:55:00-05:00",
+ "asof": "2026-12-29T13:46:34.063Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -140,6 +140,25 @@
    "last_verified_at": "2026-12-27",
    "source_url": "https://www.icp.org/events/educator-led-exhibition-tour-january-7",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "6:00 PM",
+   "artists": "RENEWAL winter juried exhibition reception",
+   "venue": "Blue Mountain Gallery",
+   "hood": "Chelsea",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.bluemountaingallery.org/2027-winter-juried-show",
+   "src": "Blue Mountain Gallery",
+   "address": "547 West 27th Street, Suite 200, New York, NY",
+   "blurb": "Orly Cogan juried the 37-artist exhibition. The show remains on view through January 30.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-29",
+   "source_url": "https://www.bluemountaingallery.org/2027-winter-juried-show",
+   "timezone": "America/New_York",
+   "hours": "6:00 PM–8:00 PM"
   },
   {
    "date": "2027-01-08",
@@ -627,6 +646,25 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-08-26",
+   "time": "1:00 PM",
+   "artists": "Anime NYC Artist Alley opening day",
+   "venue": "Javits Center",
+   "hood": "Hudson Yards",
+   "genre": "convention",
+   "price": "Convention badge required",
+   "ages": "",
+   "url": "https://animenyc.com/applications/artist-alley/",
+   "src": "Anime NYC",
+   "address": "445 11th Avenue, New York, NY",
+   "blurb": "This listing is for Artist Alley’s opening day. The convention runs August 26–29.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-29",
+   "source_url": "https://animenyc.com/applications/artist-alley/",
+   "timezone": "America/New_York",
+   "hours": "1:00 PM–8:00 PM"
   },
   {
    "date": "2027-09-11",
