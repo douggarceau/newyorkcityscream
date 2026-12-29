@@ -290,18 +290,18 @@
       "event_start": "2027-08-26",
       "event_end": "2027-08-29",
       "official_event_url": "https://animenyc.com/tickets/",
-      "primary_ticket_url": "https://www.axs.com/artists/1105139/anime-nyc-tickets",
+      "primary_ticket_url": null,
       "ticket_status": "First badge purchase window begins January 14, 2027",
       "general_on_sale_start": "2027-01-14",
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
         "https://animenyc.com/tickets/",
-        "https://www.axs.com/artists/1105139/anime-nyc-tickets"
+        "https://animenyc.com/applications/artist-alley/"
       ],
       "verified_at": "2026-12-29",
       "timezone": "America/New_York",
-      "notes": "The organizer lists January 14 as the start of badge purchases. Exact sale hour and a separate presale are unconfirmed. Event dates span four days with different daily hours. Use the organizer’s ticket page to confirm the official checkout."
+      "notes": "The organizer lists January 14 as the start of badge purchases. Exact sale hour and a separate presale are unconfirmed. The organizer’s ticket page is the verified badge source. A separate primary checkout link has not been confirmed."
     },
     {
       "id": "u227",
