@@ -1,7 +1,62 @@
 {
- "asof": "2026-12-29",
+ "asof": "2026-12-30",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1230-liberty-ave-murder-charge",
+   "date": "2026-12-30",
+   "kind": "Homicide",
+   "area": "Queens",
+   "dept": "NYPD",
+   "follows": [
+    "nyc-1225-liberty-ave-shooting",
+    "nyc-1227-liberty-ave-wanted-photo"
+   ],
+   "headline": "Queens man, 31, charged with murder and six counts of attempted murder in Christmas morning Liberty Avenue shooting",
+   "body": [
+    "Police have arrested a 31-year-old Queens man in the Christmas morning shooting on Liberty Avenue that killed a 30-year-old man and wounded a 29-year-old man, FOX 5 New York reported on Wednesday, Dec. 30. According to the NYPD, Jason Mohabir was taken into custody at midnight Wednesday and charged with murder, six counts of attempted murder and seven counts of criminal possession of a weapon. Police did not specify the degree of the charges.",
+    "The shooting was reported at about 4:03 a.m. on Friday, Dec. 25, near 132-01 Liberty Avenue. Officers found the 30-year-old shot multiple times; he was pronounced dead at Jamaica Hospital. The 29-year-old was shot in the abdomen and back and was listed in stable condition. Police have not said whether Mohabir is one of the men shown in surveillance images released after the shooting, and no arraignment date or attorney had been reported. Mohabir is presumed innocent."
+   ],
+   "sources": [
+    [
+     "FOX 5 New York, Dec. 30, 2026",
+     "https://www.fox5ny.com/news/queens-man-charged-murder-6-attempted-murder-counts-deadly-christmas-morning-shooting"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1230-grant-ave-manslaughter-arrest",
+   "date": "2026-12-30",
+   "kind": "Arrest",
+   "area": "Brooklyn",
+   "dept": "NYPD",
+   "follows": [
+    "nyc-1224-grant-ave-subway-homicide"
+   ],
+   "headline": "Man, 24, charged with manslaughter in fatal punch at Grant Avenue subway station, the city’s 11th transit homicide of 2026",
+   "body": [
+    "The NYPD warrant squad has arrested a 24-year-old man wanted since last month in the death of a man who was punched at the Grant Avenue A/C station in Brooklyn, amNewYork reported on Wednesday, Dec. 30. Police said Jahiem Tucker was identified from surveillance footage, taken into custody on Tuesday, questioned at the 75th Precinct and charged with manslaughter. The degree of the charge was not reported.",
+    "According to police, the man entered the Grant Avenue station at 7:18 p.m. on Nov. 24, and the two argued at about 7:25 p.m. before Tucker allegedly punched him in the face. The man later boarded a Manhattan-bound A train, collapsed at the West 4th Street station at about 8:05 p.m. and died on Nov. 25; the medical examiner ruled the death a homicide caused by the punch. “Year-to-date, there have been 11 homicides in the transit system versus 4 for the same time period last year,” a police spokesperson said. No arraignment details were reported. Tucker is presumed innocent."
+   ],
+   "sources": [
+    [
+     "amNewYork, Dec. 30, 2026",
+     "https://www.amny.com/new-york/brooklyn/deadly-brooklyn-subway-rant-transit/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1229-rosedale-woman-shot",
    "date": "2026-12-29",
@@ -637,6 +692,15 @@
  ],
  "statements": [
   {
+   "date": "2026-12-30",
+   "area": "Citywide",
+   "headline": "NYPD on transit homicides after arrest in Grant Avenue subway death",
+   "url": "https://www.amny.com/new-york/brooklyn/deadly-brooklyn-subway-rant-transit/",
+   "who": "NYPD spokesperson",
+   "source": "amNewYork",
+   "quote": "Year-to-date, there have been 11 homicides in the transit system versus 4 for the same time period last year."
+  },
+  {
    "date": "2026-12-21",
    "area": "Sunset Park, Brooklyn",
    "headline": "U.S. Attorney on indictment in Metropolitan Detention Center inmate attack",
@@ -1021,17 +1085,19 @@
    "area": "Brooklyn",
    "opened": "2026-12-24",
    "storyIds": [
-    "nyc-1224-grant-ave-subway-homicide"
+    "nyc-1224-grant-ave-subway-homicide",
+    "nyc-1230-grant-ave-manslaughter-arrest"
    ],
-   "status": "open: ruled a homicide; no arrest as of Dec. 24",
+   "status": "open: 24-year-old man arrested Dec. 29 and charged with manslaughter",
    "watch": [
-    "arrest",
-    "charges",
-    "NYPD statements"
+    "arraignment",
+    "indictment",
+    "Brooklyn District Attorney statements"
    ],
-   "next": "",
+   "next": "Arraignment (date not reported)",
    "sources": [
-    "https://www.jammin999fm.com/2026/12/24/brooklyn-mans-death-after-single-subway-punch-marks-11th-transit-homicide-of-2026-with-killer-at-large/"
+    "https://www.jammin999fm.com/2026/12/24/brooklyn-mans-death-after-single-subway-punch-marks-11th-transit-homicide-of-2026-with-killer-at-large/",
+    "https://www.amny.com/new-york/brooklyn/deadly-brooklyn-subway-rant-transit/"
    ]
   },
   {
@@ -1060,18 +1126,20 @@
    "opened": "2026-12-27",
    "storyIds": [
     "nyc-1225-liberty-ave-shooting",
-    "nyc-1227-liberty-ave-wanted-photo"
+    "nyc-1227-liberty-ave-wanted-photo",
+    "nyc-1230-liberty-ave-murder-charge"
    ],
-   "status": "open: police released images of the man sought, Dec. 27; no arrest",
+   "status": "open: 31-year-old man arrested Dec. 30 and charged with murder, attempted murder and weapon possession",
    "watch": [
-    "arrest",
-    "charges",
-    "NYPD statements"
+    "arraignment",
+    "indictment",
+    "Queens District Attorney statements"
    ],
-   "next": "Arrest or identification of the man sought",
+   "next": "Arraignment, Queens Criminal Court (date not reported)",
    "sources": [
     "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured",
-    "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/"
+    "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/",
+    "https://www.fox5ny.com/news/queens-man-charged-murder-6-attempted-murder-counts-deadly-christmas-morning-shooting"
    ]
   },
   {
