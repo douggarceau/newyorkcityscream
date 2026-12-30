@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T05:00:00-05:00",
+ "asof": "2026-12-30T13:52:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -238,6 +238,26 @@
    "town": "National",
    "date": "2026-12-30",
    "rank": 3
+  },
+  {
+   "h": "Viceroy Park Avenue opens in NoMad on February 1, 2027",
+   "sum": "The 252-room hotel adds a rooftop pool, Tao Group dining and a wellness penthouse.",
+   "outlet": "New York City Scream",
+   "url": "?story=viceroy-park-avenue-nomad-opens-february-2027",
+   "story": "viceroy-park-avenue-nomad-opens-february-2027",
+   "town": "NoMad",
+   "date": "2026-12-30",
+   "rank": 5
+  },
+  {
+   "h": "New Museum Triennial opens February 4 with 36 artists",
+   "sum": "The Outside Expands runs through May 16, 2027.",
+   "outlet": "New York City Scream",
+   "url": "?story=new-museum-triennial-the-outside-expands-2027",
+   "story": "new-museum-triennial-the-outside-expands-2027",
+   "town": "Lower East Side",
+   "date": "2026-12-30",
+   "rank": 5
   }
  ]
 }
