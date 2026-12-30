@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-29",
+  "last_verified": "2026-12-30",
   "events": [
     {
       "id": "the-winter-show-park-avenue-2027",
@@ -280,6 +280,28 @@
       ],
       "verified_at": "2026-12-16",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "jason-isbell-drive-by-truckers-forest-hills-2027",
+      "event_name": "Jason Isbell and the 400 Unit & Drive-By Truckers",
+      "event_type": "Concert",
+      "venue": "Forest Hills Stadium",
+      "actual_city_state": "Forest Hills, NY",
+      "event_start": "2027-07-30T18:45:00",
+      "event_end": null,
+      "official_event_url": "https://www.foresthillsstadium.com/events/detail/?event_id=1679106",
+      "primary_ticket_url": "https://www.axs.com/events/1679106/jason-isbell-and-the-400-unit-drive-by-truckers-tickets",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.foresthillsstadium.com/events/detail/?event_id=1679106",
+        "https://www.axs.com/events/1679106/jason-isbell-and-the-400-unit-drive-by-truckers-tickets"
+      ],
+      "verified_at": "2026-12-30",
+      "timezone": "America/New_York",
+      "notes": "AXS lists doors at 5:30 p.m. A presale page exists, but the sale-opening times remain unconfirmed."
     },
     {
       "id": "anime-nyc-javits-2027",
