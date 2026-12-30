@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-29T13:55:00-05:00",
+ "asof": "2026-12-30T05:00:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -220,6 +220,44 @@
    "town": "National",
    "date": "2026-12-29",
    "rank": 3
+  },
+  {
+   "h": "MoMA to open Mondrian's Boogie Woogie in March 2027",
+   "sum": "The museum's listing says the show runs March 21 to July 31, 2027, with member previews March 18 to 20.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "Midtown",
+   "date": "2026-12-28",
+   "rank": 7
+  },
+  {
+   "h": "Do Ho Suh's Guggenheim exhibition opens February 19",
+   "sum": "I dream in another language runs through August 1, 2027, according to Cultured's list of 2027 museum shows.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "Upper East Side",
+   "date": "2026-12-28",
+   "rank": 7
+  },
+  {
+   "h": "CHVRCHES plays Brooklyn Steel on February 16, 2027",
+   "sum": "The 8:00 PM show is listed by JamBase, with tickets sold through AXS.",
+   "outlet": "JamBase",
+   "url": "https://www.jambase.com/show/chvrches-brooklyn-steel-20270216",
+   "town": "Williamsburg, Brooklyn",
+   "date": "2026-12-30",
+   "rank": 6
+  },
+  {
+   "h": "Phish opens its New Year's run at Madison Square Garden",
+   "sum": "Four shows run from December 30 through January 2, starting at 7:30 PM tonight.",
+   "outlet": "New York City Scream",
+   "url": "?story=phish-msg-new-years-run-2026-2027",
+   "story": "phish-msg-new-years-run-2026-2027",
+   "box": true,
+   "town": "Midtown",
+   "date": "2026-12-30",
+   "rank": 2
   }
  ]
 }
