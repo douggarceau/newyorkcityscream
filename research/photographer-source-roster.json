@@ -1,7 +1,7 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "description": "Public professional research roster. Stored public endpoints checked 2026-12-26. Successful retrieval does not verify new activity.",
   "counts": {
     "existing_imported": 0,
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "live events and artist portraits"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -70,7 +70,7 @@
       "verified_specialties": [
         "live music photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -119,7 +119,7 @@
       "verified_specialties": [
         "concert photography and videography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -168,7 +168,7 @@
       "verified_specialties": [
         "music photojournalism and events"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -215,7 +215,7 @@
       "verified_specialties": [
         "concerts, documentary and nightlife"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -253,7 +253,7 @@
       "verified_specialties": [
         "music, events and portraits"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -310,7 +310,7 @@
       "verified_specialties": [
         "music journalism and concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -347,7 +347,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -396,7 +396,7 @@
       "verified_specialties": [
         "portrait and live music photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -445,7 +445,7 @@
       "verified_specialties": [
         "concert and band portraits"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -492,7 +492,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -529,7 +529,7 @@
       "verified_specialties": [
         "music photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -576,7 +576,7 @@
       "verified_specialties": [
         "live music and concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -613,7 +613,7 @@
       "verified_specialties": [
         "concert, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -660,7 +660,7 @@
       "verified_specialties": [
         "underground and DIY concert photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -696,7 +696,7 @@
         "https://www.valeriemaganphoto.com/contact"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -745,7 +745,7 @@
         "https://www.aleccastillo.com/about"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -796,7 +796,7 @@
       "verified_specialties": [
         "concert, festival, tour and musician portrait photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -850,7 +850,7 @@
       "verified_specialties": [
         "concert, live music, event and nightlife photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -900,7 +900,7 @@
       "verified_specialties": [
         "documentary, portrait, editorial and fashion photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": "2026-12-18",
       "last_check_endpoints": [
@@ -948,7 +948,7 @@
       "verified_specialties": [
         "concert, venue and live performance photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -1010,7 +1010,7 @@
         "music photojournalism",
         "editorial photography"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1072,7 +1072,7 @@
         "music photography",
         "documentary portraiture"
       ],
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1128,7 +1128,7 @@
         "event photography"
       ],
       "location_basis": "Portfolio identifies New York and Los Angeles as professional bases.",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1169,7 +1169,7 @@
         "music photography"
       ],
       "location_basis": "Professional portfolio identifies Brooklyn and gives her live-music and DIY-show work.",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1205,7 +1205,7 @@
         "music photography"
       ],
       "location_basis": "Professional portfolio identifies NYC and her portrait work in the music industry.",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1236,7 +1236,7 @@
         "https://www.vdb.org/artists/jem-cohen"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1244,7 +1244,7 @@
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "direct_access_unresolved"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://www.vdb.org/artists/jem-cohen",
@@ -1289,15 +1289,15 @@
         "https://westbeth.org/event/four-rooms-group-exhibition/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "stored_public_source_unresolved",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
           "kind": "official_or_evidence",
-          "state": "direct_access_unresolved"
+          "state": "page_retrieved_activity_unassessed"
         }
       ],
       "specialties": [
@@ -1326,7 +1326,7 @@
         "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1367,7 +1367,7 @@
         "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1415,25 +1415,25 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-29",
+      "last_checked_at": "2026-12-30",
       "status": "verified_public_professional_source",
-      "last_check_state": "verified_current_public_professional_activity",
+      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
         {
           "url": "https://www.orlycogan.com/about",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://www.bluemountaingallery.org/winter-2027-juried-show",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         },
         {
           "url": "https://robertmann.com/bio-cogan",
           "kind": "official_or_evidence",
-          "state": "primary_evidence_reviewed"
+          "state": "page_retrieved_activity_unassessed"
         }
       ],
       "evidence": "Artist bio and Chelsea gallery document New York professional activity and photo-fiber work.",
