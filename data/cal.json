@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T05:00:00-05:00",
+ "asof": "2026-12-30T13:51:35.923Z",
  "events": [
   {
    "date": "2026-12-30",
@@ -159,6 +159,24 @@
    "source_url": "https://www.bluemountaingallery.org/2027-winter-juried-show",
    "timezone": "America/New_York",
    "hours": "6:00 PM–8:00 PM"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "6:00 PM",
+   "artists": "SELECTS 2027 opening reception",
+   "venue": "First Street Gallery",
+   "hood": "Chelsea",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.firststreetgallery.org/exhibitions/2026-2027-season-archive/selects-2027-press-release/",
+   "src": "First Street Gallery",
+   "address": "547 W. 27th Street, Suite 514, New York, NY",
+   "blurb": "The ten-artist show juried by Jill Sarver Rossi opens with a 6–8 p.m. reception.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.firststreetgallery.org/exhibitions/2026-2027-season-archive/selects-2027-press-release/"
   },
   {
    "date": "2027-01-08",
@@ -385,6 +403,24 @@
    "last_verified_at": "2026-12-28",
    "source_url": "https://www.cara-nyc.org/program/events/that-that-2027",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "6:00 PM",
+   "artists": "El Anatsui public exhibition reception",
+   "venue": "Jack Shainman Gallery",
+   "hood": "Tribeca / Chelsea",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://jackshainman.com/exhibitions/el-anatsui-2027-tribeca",
+   "src": "Jack Shainman Gallery",
+   "address": "46 Lafayette Street and 513 W. 20th Street, New York, NY",
+   "blurb": "The gallery lists a 6–8 p.m. public reception for its two-location exhibition. Consult the gallery for site-specific details.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://jackshainman.com/exhibitions/el-anatsui-2027-tribeca"
   },
   {
    "date": "2027-01-22",
@@ -683,6 +719,24 @@
    "last_verified_at": "2026-12-25",
    "source_url": "https://msg.com/events-tickets/def-leppard-goo-goo-dolls-the-struts-madison-square-garden-june-2027/3B006544E20651DF",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-07-30",
+   "time": "6:45 PM",
+   "artists": "Jason Isbell and the 400 Unit & Drive-By Truckers",
+   "venue": "Forest Hills Stadium",
+   "hood": "Queens",
+   "genre": "music",
+   "price": "See primary seller",
+   "ages": "",
+   "url": "https://www.foresthillsstadium.com/events/detail/?event_id=1679106",
+   "src": "Forest Hills Stadium",
+   "address": "1 Tennis Place, Forest Hills, NY",
+   "blurb": "AXS lists a 6:45 p.m. show and 5:30 p.m. doors.",
+   "timezone": "America/New_York",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2026-12-30",
+   "source_url": "https://www.foresthillsstadium.com/events/detail/?event_id=1679106"
   },
   {
    "date": "2027-08-26",
