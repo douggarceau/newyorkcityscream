@@ -1575,5 +1575,97 @@
    }
   ],
   "minutes": 2
+ },
+ {
+  "slug": "tech-zai-glm-5-4-loop-transformer-open-weights-2026-12-26",
+  "topic": "culture",
+  "beat": "AI release of the week",
+  "date": "2026-12-26",
+  "until": "2026-12-30",
+  "title": "Z.ai opens the weights of GLM-5.4, a model that runs its layers twice",
+  "dek": "The Chinese lab says its 750-billion-parameter loop transformer performs like models three to four times its size, a claim outside testers have only begun to check.",
+  "body": [
+   "Z.ai, the Chinese artificial intelligence lab also known as Zhipu AI, has released the weights of GLM-5.4, its flagship model and the first it has built on a design called a loop transformer. The AI release tracker AI/TLDR logged the open-weight release on Dec. 23, a month after Z.ai first made the model available to paying subscribers on Nov. 23.",
+   "The company says GLM-5.4, which has about 750 billion parameters, reaches intelligence levels comparable to models with 2 trillion to 3 trillion parameters, VentureBeat reported. The way it tries to do that is unusual: instead of passing information through each layer of the network once, it runs part of the network a second time.",
+   "## What happened",
+   "Z.ai introduced GLM-5.4 in a blog post on Nov. 23 and opened it to subscribers of its GLM Coding Plan, its ZCode coding tool and its Z.ai Chat service, according to VentureBeat, The Next Web and The Decoder. At launch the company said it would publish the weights only after what it called safety hardening, and it gave no date. The release of the weights this week means outside developers and researchers can now download the model and run it on their own hardware rather than only through Z.ai's services.",
+   "Z.ai has said access through its paid programming interface would follow a separate safety evaluation. As of the November reports, the company had not announced a price for that access. For comparison, VentureBeat reported that the previous model, GLM-5.3, costs $1.40 per million input tokens and $4.40 per million output tokens through Z.ai's interface. The Decoder reported that Z.ai had not said which license the weights would carry.",
+   "## How a loop transformer works",
+   "Most large language models are built from a stack of layers. Each piece of text, broken into units called tokens, passes through every layer once, and each layer refines the model's internal picture of what the text means. Adding depth usually means adding layers, and adding layers means adding parameters, which raises the cost of training and running the model.",
+   "A loop transformer reuses layers instead. According to VentureBeat and The Next Web, GLM-5.4 takes 28 layers from Z.ai's earlier GLM-5 base model and runs them twice, with the second pass refining the output of the first. The model gets more processing depth without growing larger. The idea is not new; both outlets trace it to the Universal Transformer research published in 2018.",
+   "Z.ai did not train GLM-5.4 from scratch. It adapted an already trained model through continued training, VentureBeat reported, because the company found that looped models trained from the beginning still lag standard ones at the same budget. To keep the second pass from destabilizing the model or doubling its cost, Z.ai added gates that limit how much each pass can change the model's internal state, and it reuses memory and attention data computed on the first pass rather than recalculating them.",
+   "## Who is behind it",
+   "Z.ai is one of the better-known Chinese developers of open models. Its GLM-5.3, released in August, drew attention for its ability to find software security flaws; The Next Web reported that Anthropic said in October that GLM-5.3 nearly matched one of Anthropic's own models on cyber exploits. Z.ai is not alone in exploring looped designs. VentureBeat and The Next Web noted that Thinking Machines Lab released a looped model, Inkling 2 Mini, the week before GLM-5.4. The Decoder wrote that OpenAI has used a similar architecture, though it gave no technical detail.",
+   "## The numbers",
+   "Z.ai has not published standard benchmark scores for GLM-5.4 itself, all three outlets reported. Its supporting data comes from smaller test models of 1 billion, 4 billion and 30 billion parameters. In the 30-billion-parameter test, looping used about 10 percent more training compute than a standard version, and the largest gains came in math, scientific reasoning and long documents, VentureBeat and The Next Web reported. The looped model also gave shorter answers on two common reasoning tests, by roughly 10 to 15 percent depending on the report.",
+   "The model accepts text, images, video and files and can take in about 1 million tokens at once, with up to 128,000 tokens of output, according to Z.ai's developer documentation as cited by VentureBeat. The Next Web reported speeds of up to 200 tokens per second at quiet times and 70 to 80 at peak load.",
+   "## What critics and testers say",
+   "The main caution is that the headline comparison rests on Z.ai's own claims. VentureBeat noted that the company did not explain how it arrived at the 2 trillion to 3 trillion comparison, and that a win-rate chart it published lacked a description of its method. Z.ai itself acknowledged that GLM-5.4 can fall into overly long reasoning loops, which The Next Web described as marathon thinking.",
+   "Early testers were divided. One independent reviewer cited by VentureBeat ranked it seventh on his coding test and found it took about four times as long as a Google model to finish the same work. Another tester said it completed a complex multistep security exercise in a private lab. Others complained about the missing benchmark scores and said the model was weaker outside programming.",
+   "## Why it matters",
+   "For ordinary users, the significance is cost. If running some layers twice lets a smaller model do the work of a much larger one, AI services could become cheaper to operate and easier to run on less expensive hardware. Open weights also let companies and researchers inspect and adapt the model rather than rely on one provider. The trade-off, as testers found, is time: a model that thinks twice can also take longer to answer.",
+   "## What comes next",
+   "Z.ai has said a significantly larger model is coming soon, The Next Web reported, and it describes GLM-5.4 as the start of what it calls generalized coding, extending programming help to video, games, 3D graphics and design files. With the weights now public, independent researchers can run their own tests, which should show whether the loop design delivers what the company says it does."
+  ],
+  "sources": [
+   {
+    "outlet": "VentureBeat",
+    "title": "Z.ai's GLM-5.4 aims to match models up to four times its size by running 28 layers twice",
+    "date": "2026-11-23",
+    "url": "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice"
+   },
+   {
+    "outlet": "The Next Web",
+    "title": "Z.ai's GLM-5.4 runs its layers twice to rival 2T-parameter models",
+    "date": "2026-11-23",
+    "url": "https://thenextweb.com/news/zai-glm-5-4-loop-transformer-coding-model"
+   },
+   {
+    "outlet": "The Decoder",
+    "title": "Z.ai follows OpenAI into loop transformer territory with its new 750B flagship model",
+    "date": "2026-11-23",
+    "url": "https://the-decoder.com/z-ai-follows-openai-into-loop-transformer-territory-with-its-new-750b-flagship-model/"
+   },
+   {
+    "outlet": "AI/TLDR",
+    "title": "AI releases, December 2026",
+    "date": "2026-12-23",
+    "url": "https://ai-tldr.dev/releases/archive/2026-12/"
+   }
+  ],
+  "minutes": 4
+ },
+ {
+  "slug": "nat-jumanji-open-world-opens-christmas-day-2026-12-26",
+  "topic": "culture",
+  "date": "2026-12-26",
+  "until": "2026-12-30",
+  "title": "Jumanji: Open World opens on Christmas Day against Avengers: Doomsday",
+  "dek": "Sony's third Jumanji film, with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan, arrived in theaters Friday with forecasts as high as $70 million for the weekend.",
+  "body": [
+   "Sony Pictures released Jumanji: Open World in theaters nationwide on Christmas Day, Friday, Dec. 25, the only new film in Boxoffice Pro's top-three forecast for the holiday weekend. The film reunites Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan, the core cast of the two earlier films, and Koimoi reported that the ensemble also includes Nick Jonas, Awkwafina and Danny DeVito. Koimoi described it as the third and final film in the series.",
+   "## The forecast",
+   "Boxoffice Pro, in its weekend preview published Dec. 23, projected an opening of $60 million to $70 million for the Friday-to-Sunday frame and said the film could approach the $78 million that Warner Bros.' Dune: Part Three took in its opening weekend a week earlier. An earlier report from Koimoi, on Dec. 11, put tracking lower, at $45 million to $47 million. Because Christmas falls on a Friday this year, the film gets a traditional three-day opening lifted by the holiday, Koimoi noted.",
+   "For comparison, Jumanji: Welcome to the Jungle opened to about $36.2 million in 2017, and Jumanji: The Next Level opened to $59.25 million in 2019 before reaching $316.8 million in North America and more than $800 million worldwide, according to Boxoffice Pro.",
+   "## The record in view",
+   "The biggest Christmas Day opening weekend in North America belongs to Sherlock Holmes, the 2009 Robert Downey Jr. film, which took in $62.3 million, Koimoi reported, citing Box Office Mojo. At the top of Boxoffice Pro's range, Jumanji: Open World would pass it.",
+   "## The competition",
+   "The new film opens against Marvel Studios' Avengers: Doomsday in its second weekend. Doomsday opened to $365.3 million, the largest domestic debut on record, and set Monday and Tuesday records of $47.2 million and $43.5 million, Boxoffice Pro reported. The outlet expects it to fall about 60 percent to between $140 million and $150 million this weekend, citing a B CinemaScore from audiences and weak reviews. Dune: Part Three is forecast at $40 million to $45 million in its second frame."
+  ],
+  "sources": [
+   {
+    "outlet": "Boxoffice Pro",
+    "title": "Weekend Preview: Doomsday to Rule Christmas as Jumanji: Open World Rises",
+    "date": "2026-12-23",
+    "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+   },
+   {
+    "outlet": "Koimoi",
+    "title": "Jumanji: Open World North America Box Office: Can It Dethrone Sherlock Holmes As The Biggest Christmas Day Opener?",
+    "date": "2026-12-11",
+    "url": "https://www.koimoi.com/box-office/jumanji-open-world-north-america-box-office-can-it-dethrone-sherlock-holmes-as-the-biggest-christmas-day-opener/"
+   }
+  ],
+  "minutes": 1
  }
 ]

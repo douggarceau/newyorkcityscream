@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30T13:52:00-05:00",
+ "asof": "2026-12-31T04:50:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -81,26 +81,6 @@
    "town": "Midtown",
    "date": "2026-12-23",
    "rank": 5
-  },
-  {
-   "h": "Z.ai opens the weights of GLM-5.4, a model that runs its layers twice",
-   "sum": "The Chinese lab says its 750-billion-parameter loop transformer performs like models three to four times its size, a claim outside testers have only begun to check.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-zai-glm-5-4-loop-transformer-open-weights-2026-12-26",
-   "story": "tech-zai-glm-5-4-loop-transformer-open-weights-2026-12-26",
-   "town": "National",
-   "date": "2026-12-26",
-   "rank": 3
-  },
-  {
-   "h": "Jumanji: Open World opens on Christmas Day against Avengers: Doomsday",
-   "sum": "Sony's third Jumanji film, with Dwayne Johnson, Kevin Hart, Jack Black and Karen Gillan, arrived in theaters Friday with forecasts as high as $70 million for the weekend.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-jumanji-open-world-opens-christmas-day-2026-12-26",
-   "story": "nat-jumanji-open-world-opens-christmas-day-2026-12-26",
-   "town": "National",
-   "date": "2026-12-26",
-   "rank": 3
   },
   {
    "h": "Amazon signs Zipline to deliver orders by drone starting in 2027",
@@ -258,6 +238,70 @@
    "town": "Lower East Side",
    "date": "2026-12-30",
    "rank": 5
+  },
+  {
+   "h": "Whitney opens Farah Al Qasimi's TAILSPIN on January 30",
+   "sum": "The Whitney's exhibition by Farah Al Qasimi opens January 30, 2027.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "Meatpacking District",
+   "date": "2026-12-28",
+   "rank": 6
+  },
+  {
+   "h": "SculptureCenter opens Berenice Olmedo's Epithumia on January 28",
+   "sum": "The Long Island City show runs January 28 to April 19, 2027.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "Long Island City, Queens",
+   "date": "2026-12-28",
+   "rank": 7
+  },
+  {
+   "h": "Neue Galerie opens 1910: Portrait of a Year on February 18",
+   "sum": "The Upper East Side exhibition runs February 18 to May 24, 2027.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "Upper East Side",
+   "date": "2026-12-28",
+   "rank": 7
+  },
+  {
+   "h": "The Drawing Center opens Jess: A Dialogue of Presences on February 18",
+   "sum": "The SoHo show runs February 18 to May 23, 2027.",
+   "outlet": "Cultured",
+   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "town": "SoHo",
+   "date": "2026-12-28",
+   "rank": 7
+  },
+  {
+   "h": "Prospect Park rings in New Year's Eve with live music and fireworks",
+   "sum": "Live music starts at 10:00 PM at Grand Army Plaza, with fireworks at midnight and no charge for admission.",
+   "outlet": "Prospect Park Alliance",
+   "url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823",
+   "town": "Prospect Heights, Brooklyn",
+   "date": "2026-12-31",
+   "rank": 3
+  },
+  {
+   "h": "Times Square marks New Year's Eve with a 9:00 PM city listing",
+   "sum": "The city's official listing gives 9:00 PM to 12:15 AM, with no charge.",
+   "outlet": "City of New York",
+   "url": "https://www.nyc.gov/main/events",
+   "town": "Midtown",
+   "date": "2026-12-31",
+   "rank": 3
+  },
+  {
+   "h": "New York Today and Tonight: Phish, Times Square and Prospect Park",
+   "sum": "Four listed events for the evening of December 31, 2026.",
+   "outlet": "New York City Scream",
+   "url": "?story=today-and-tonight-2026-12-31",
+   "story": "today-and-tonight-2026-12-31",
+   "town": "All five boroughs",
+   "date": "2026-12-31",
+   "rank": 1
   }
  ]
 }

@@ -1,22 +1,6 @@
 {
- "asof": "2026-12-30T13:52:00-05:00",
+ "asof": "2026-12-31T04:50:00-05:00",
  "events": [
-  {
-   "date": "2026-12-30",
-   "time": "7:30 PM",
-   "artists": "Phish – New Year’s Run",
-   "venue": "Madison Square Garden",
-   "hood": "Midtown",
-   "genre": "rock",
-   "price": "",
-   "ages": "",
-   "url": "https://www.jambase.com/article/phish-2026-new-years-eve-run-madison-square-garden",
-   "src": "",
-   "hours": "",
-   "address": "4 Pennsylvania Plaza, New York, NY 10001",
-   "blurb": "",
-   "hot": true
-  },
   {
    "date": "2026-12-31",
    "end": "2027-01-01",
@@ -280,7 +264,7 @@
    "venue": "Ace Hotel New York",
    "hood": "NoMad",
    "genre": "art",
-   "price": "Free",
+   "price": "No charge",
    "ages": "",
    "url": "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/",
    "src": "Ace Hotel New York",
@@ -391,7 +375,7 @@
    "venue": "Center for Art, Research and Alliances",
    "hood": "West Village",
    "genre": "art",
-   "price": "Free",
+   "price": "No charge",
    "ages": "",
    "url": "https://www.cara-nyc.org/program/events/that-that-2027",
    "src": "Center for Art, Research and Alliances",
