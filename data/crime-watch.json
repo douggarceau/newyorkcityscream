@@ -1,7 +1,36 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1231-liberty-ave-driver",
+   "date": "2026-12-31",
+   "kind": "Homicide",
+   "area": "Queens",
+   "dept": "NYPD",
+   "follows": [
+    "nyc-1225-liberty-ave-shooting",
+    "nyc-1227-liberty-ave-wanted-photo",
+    "nyc-1230-liberty-ave-murder-charge"
+   ],
+   "headline": "Man charged in Christmas morning Liberty Avenue shooting is the alleged getaway driver, police sources say; gunman still sought",
+   "body": [
+    "The 31-year-old Queens man charged with murder in the Christmas morning shooting outside a Liberty Avenue lounge is accused of driving the getaway van, not of firing the shots, amNewYork reported on Wednesday, Dec. 30, citing police sources. According to the report, the gunman remains at large. The shooting followed a dispute outside the Regent Street Lounge at 132-23 Liberty Avenue just after 4 a.m. on Friday, Dec. 25, and the driver allegedly struck four pedestrians as the van fled.",
+    "amNewYork reported that four men were shot: a 30-year-old man who died, a 32-year-old man who was critically injured, and a 29-year-old and a 30-year-old who survived. Earlier reports had described one man killed and one wounded. Jason Mohabir, 31, is charged with murder, six counts of attempted murder and seven counts of criminal possession of a weapon, according to the NYPD. No arraignment date, bail decision or attorney has been reported. Mohabir is presumed innocent."
+   ],
+   "sources": [
+    [
+     "amNewYork, Dec. 30, 2026",
+     "https://www.amny.com/news/getaway-driver-arrest-queens-christmas-shooting/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1230-liberty-ave-murder-charge",
    "date": "2026-12-30",
@@ -1127,10 +1156,12 @@
    "storyIds": [
     "nyc-1225-liberty-ave-shooting",
     "nyc-1227-liberty-ave-wanted-photo",
-    "nyc-1230-liberty-ave-murder-charge"
+    "nyc-1230-liberty-ave-murder-charge",
+    "nyc-1231-liberty-ave-driver"
    ],
-   "status": "open: 31-year-old man arrested Dec. 30 and charged with murder, attempted murder and weapon possession",
+   "status": "open: 31-year-old man charged Dec. 30, described by police sources as the alleged getaway driver; gunman still sought",
    "watch": [
+    "arrest of the gunman",
     "arraignment",
     "indictment",
     "Queens District Attorney statements"
@@ -1139,7 +1170,8 @@
    "sources": [
     "https://www.fox5ny.com/news/christmas-morning-shooting-liberty-avenue-queens-leaves-1-man-dead-another-injured",
     "https://www.amny.com/politics/cops-wanted-photo-queens-christmas-shooting/",
-    "https://www.fox5ny.com/news/queens-man-charged-murder-6-attempted-murder-counts-deadly-christmas-morning-shooting"
+    "https://www.fox5ny.com/news/queens-man-charged-murder-6-attempted-murder-counts-deadly-christmas-morning-shooting",
+    "https://www.amny.com/news/getaway-driver-arrest-queens-christmas-shooting/"
    ]
   },
   {
