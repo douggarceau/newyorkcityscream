@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-27",
+ "asof": "2026-12-31",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -483,6 +483,50 @@
     "credit": "New York City Scream",
     "graphic": true
    }
+  },
+  {
+   "id": "nyc-pol-1230-habeas-project",
+   "date": "2026-12-30",
+   "kind": "Mayor",
+   "headline": "Mamdani and Hochul commit $1.9 million to a pro bono habeas project for New Yorkers held in immigration detention",
+   "body": [
+    "Mayor Zohran Mamdani and Gov. Kathy Hochul announced Dec. 30 a combined $1.9 million for the New York Habeas Project, a pro bono program that trains volunteer attorneys to represent New Yorkers held by Immigration and Customs Enforcement and to challenge their detention in federal court, according to the Mayor’s Office. The city is contributing $900,000 over two years and the state $1 million in the first year. The project is led by Immigrant ARC in partnership with the Interfaith Center of New York.",
+    "Over the past year, the release said, nearly 100 New Yorkers were released from detention through the project’s work, with more than 160 volunteer attorneys helping to file habeas petitions. “When the federal government separates families, New Yorkers will step up to reunite them,” Mamdani said. Hochul said, “The President does not get to pick and choose who is entitled to due process.” Ellen Pachnanda, chief executive of Immigrant ARC, said, “Habeas corpus is often one of the only tools that can challenge wrongful ICE detention.” The release lists the city’s immigration legal support hotline, 1-800-354-0365."
+   ],
+   "sources": [
+    [
+     "NYC Mayor’s Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-and-governor-hochul-announce--1-9-million-pro-bono"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-habeas-project.svg",
+    "alt": "Graphic: $1.9 million for habeas project, Mayor and Governor, announced Dec. 30, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-pol-1223-our-home",
+   "date": "2026-12-23",
+   "kind": "Mayor",
+   "headline": "Mamdani launches “Our Home,” a program to convert rental buildings into affordable co-ops",
+   "body": [
+    "Mayor Zohran Mamdani, Deputy Mayor Leila Bozorg and Housing Preservation and Development Commissioner Dina Levy launched “Our Home” on Dec. 23, a program to help tenants in privately owned rental buildings of about 10 to 50 units buy their buildings as affordable cooperatives, according to the Mayor’s Office. HPD aims to support 300 new affordable co-op units over the next two years. Tenants or other parties submit proposals to HPD under a newly released term sheet, and at set stages at least 80 percent of tenants must sign a petition letter, stay current on rent and attend cooperative readiness training. Existing residents can buy shares at a discount on a sliding income scale.",
+    "“We’re proud to launch Our Home, our first new initiative for converting rentals to limited equity cooperatives in thirty years,” Levy said. “New Yorkers who have spent years paying rent deserve a path to owning a home in the city they love,” Mamdani said. The program is part of the administration’s Block by Block housing plan, which sets goals of 200,000 new and 200,000 preserved affordable homes over the next decade. Council Speaker Julie Menin and Council Members Pierina Sanchez, chair of the Housing and Buildings Committee, and Linda Lee, chair of the Finance Committee, were among those quoted in the release."
+   ],
+   "sources": [
+    [
+     "NYC Mayor’s Office",
+     "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-launches--our-home--program-to-turn-rental-buildin"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-nyc-our-home.svg",
+    "alt": "Graphic: Our Home, rentals to co-ops, Housing Preservation and Development, announced Dec. 23, 2026",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -690,6 +734,20 @@
    "next": "EDC expects to announce an operator in early 2027",
    "sources": [
     "https://www.amny.com/lifestyle/eat-and-drink/nyc-subsidies-mamdani-grocery-store-plan/"
+   ]
+  },
+  {
+   "id": "nyc-our-home",
+   "title": "Our Home co-op conversion program",
+   "opened": "2026-12-23",
+   "storyIds": [
+    "nyc-pol-1223-our-home"
+   ],
+   "status": "open",
+   "watch": "First buildings and sponsors selected by HPD; progress toward 300 units",
+   "next": "No date announced for first selections",
+   "sources": [
+    "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-launches--our-home--program-to-turn-rental-buildin"
    ]
   }
  ]
