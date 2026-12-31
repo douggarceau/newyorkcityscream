@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "events": [
     {
       "id": "the-winter-show-park-avenue-2027",
@@ -93,6 +93,50 @@
         "2027-05-15"
       ],
       "timezone": "America/New_York"
+    },
+    {
+      "id": "ella-langley-msg-2027-05-27",
+      "event_name": "Ella Langley: The Dandelion Tour",
+      "event_type": "Concert",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-05-27T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.msg.com/events-tickets/ella-langley-muscadine-bloodline-gabriella-rose-madison-square-garden-may-2027/3B006582ED995B7A",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/3B006582ED995B7A",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.msg.com/events-tickets/ella-langley-muscadine-bloodline-gabriella-rose-madison-square-garden-may-2027/3B006582ED995B7A",
+        "https://www.ticketmaster.com/event/3B006582ED995B7A"
+      ],
+      "verified_at": "2026-12-31",
+      "timezone": "America/New_York",
+      "notes": "Ticketmaster says the date may change due to playoffs. Exact presale and general sale times unconfirmed."
+    },
+    {
+      "id": "ella-langley-msg-2027-05-28",
+      "event_name": "Ella Langley: The Dandelion Tour",
+      "event_type": "Concert",
+      "venue": "Madison Square Garden",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-05-28T19:00:00",
+      "event_end": null,
+      "official_event_url": "https://www.msg.com/events-tickets/ella-langley-muscadine-bloodline-gabriella-rose-madison-square-garden-may-2027/3B006582EDA65B7F",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/3B006582EDA65B7F",
+      "ticket_status": "Primary ticket link available",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.msg.com/events-tickets/ella-langley-muscadine-bloodline-gabriella-rose-madison-square-garden-may-2027/3B006582EDA65B7F",
+        "https://www.ticketmaster.com/event/3B006582EDA65B7F"
+      ],
+      "verified_at": "2026-12-31",
+      "timezone": "America/New_York",
+      "notes": "Ticketmaster says the date may change due to playoffs. Exact presale and general sale times unconfirmed."
     },
     {
       "id": "governors-ball-2027",
@@ -267,18 +311,20 @@
       "event_type": "Concert",
       "venue": "Citi Field",
       "actual_city_state": "Queens, NY",
-      "event_start": "2027-07-16",
+      "event_start": "2027-07-16T17:30:00",
       "event_end": null,
-      "official_event_url": "https://www.mlb.com/mets/tickets/concerts",
-      "primary_ticket_url": null,
-      "ticket_status": "Sale date passed — check availability",
+      "official_event_url": "https://www.mlb.com/mets/tickets/concerts/foo-fighters",
+      "primary_ticket_url": "https://www.ticketmaster.com/event/1D00657EE88740A4",
+      "ticket_status": "Primary ticket link available; check live inventory",
       "general_on_sale_start": "2026-12-10T10:00:00",
       "presale_start": null,
       "presale_end": null,
       "source_urls": [
-        "https://www.mlb.com/mets/tickets/concerts"
+        "https://www.mlb.com/mets/tickets/concerts/foo-fighters",
+        "https://www.ticketmaster.com/event/1D00657EE88740A4",
+        "https://www.livenation.com/event/G5vVZ_9DI-Ve0/foo-fighters-take-cover-tour-2027"
       ],
-      "verified_at": "2026-12-16",
+      "verified_at": "2026-12-31",
       "timezone": "America/New_York"
     },
     {
@@ -374,6 +420,27 @@
       "verified_at": "2026-12-28",
       "timezone": "America/New_York",
       "notes": "Doors 6:00 PM. The venue states the public on-sale time. Presale time remains unconfirmed."
+    },
+    {
+      "id": "wfmu-record-fair-2027",
+      "event_name": "WFMU Record Fair",
+      "event_type": "Record fair",
+      "venue": "Metropolitan Pavilion",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-10-01",
+      "event_end": "2027-10-03",
+      "official_event_url": "https://www.wfmu.org/recordfair/",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced, admission details pending",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://www.wfmu.org/recordfair/"
+      ],
+      "verified_at": "2026-12-31",
+      "timezone": "America/New_York",
+      "notes": "Daily hours and ticket information were not posted."
     },
     {
       "id": "nycc-october-2027",
