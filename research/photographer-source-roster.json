@@ -1,12 +1,12 @@
 {
   "hub": "nyc",
   "category_id": 1,
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "description": "Public professional research roster. Stored public endpoints checked 2026-12-26. Successful retrieval does not verify new activity.",
   "counts": {
     "existing_imported": 0,
-    "new_evidence_reviewed": 28,
-    "total": 31
+    "new_evidence_reviewed": 29,
+    "total": 32
   },
   "records": [
     {
@@ -33,7 +33,7 @@
       "verified_specialties": [
         "live events and artist portraits"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -70,7 +70,7 @@
       "verified_specialties": [
         "live music photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -81,8 +81,8 @@
         },
         {
           "url": "https://www.instagram.com/deshaunicus/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -119,7 +119,7 @@
       "verified_specialties": [
         "concert photography and videography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -130,8 +130,8 @@
         },
         {
           "url": "https://www.instagram.com/ehud_lazin/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -168,7 +168,7 @@
       "verified_specialties": [
         "music photojournalism and events"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -179,8 +179,8 @@
         },
         {
           "url": "https://www.instagram.com/grace.kim.photo/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -215,7 +215,7 @@
       "verified_specialties": [
         "concerts, documentary and nightlife"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -253,7 +253,7 @@
       "verified_specialties": [
         "music, events and portraits"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -264,13 +264,13 @@
         },
         {
           "url": "https://www.instagram.com/arenotphotos/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.facebook.com/EdwinaHayPhotography/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -310,7 +310,7 @@
       "verified_specialties": [
         "music journalism and concert photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -347,7 +347,7 @@
       "verified_specialties": [
         "concert photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -358,8 +358,8 @@
         },
         {
           "url": "https://www.instagram.com/christian_wade_/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -396,19 +396,19 @@
       "verified_specialties": [
         "portrait and live music photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
-      "last_check_state": "public_endpoint_retrieved_activity_unassessed",
+      "last_check_state": "public_endpoint_access_unconfirmed",
       "last_check_endpoints": [
         {
           "url": "https://lorenwohl.com/contact/",
           "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.instagram.com/lorenwohl/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -445,7 +445,7 @@
       "verified_specialties": [
         "concert and band portraits"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -456,8 +456,8 @@
         },
         {
           "url": "https://www.instagram.com/brynarossphotography/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -492,7 +492,7 @@
       "verified_specialties": [
         "concert and event photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -529,7 +529,7 @@
       "verified_specialties": [
         "music photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -540,8 +540,8 @@
         },
         {
           "url": "https://www.instagram.com/mikebenigno/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -576,7 +576,7 @@
       "verified_specialties": [
         "live music and concert photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -613,7 +613,7 @@
       "verified_specialties": [
         "concert, event and portrait photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -624,8 +624,8 @@
         },
         {
           "url": "https://www.facebook.com/joepapeophotography/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -660,7 +660,7 @@
       "verified_specialties": [
         "underground and DIY concert photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -696,7 +696,7 @@
         "https://www.valeriemaganphoto.com/contact"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "official_public_website_attempted_2026-12-19_retrieval_pending_social_urls_pending",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -708,8 +708,8 @@
         },
         {
           "url": "https://www.instagram.com/valisbetterthanyouphoto/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -745,7 +745,7 @@
         "https://www.aleccastillo.com/about"
       ],
       "verification_date": "2026-12-18",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "official_public_website_rechecked_2026-12-19_social_urls_pending_verification",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
@@ -757,8 +757,8 @@
         },
         {
           "url": "https://www.instagram.com/castilloalec/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -796,7 +796,7 @@
       "verified_specialties": [
         "concert, festival, tour and musician portrait photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -808,12 +808,12 @@
         {
           "url": "https://www.toddowyoung.com/",
           "kind": "official_or_evidence",
-          "state": "direct_access_unresolved"
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.instagram.com/toddowyoung/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -850,7 +850,7 @@
       "verified_specialties": [
         "concert, live music, event and nightlife photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -861,8 +861,8 @@
         },
         {
           "url": "https://www.instagram.com/jenyapix/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -900,24 +900,24 @@
       "verified_specialties": [
         "documentary, portrait, editorial and fashion photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": "2026-12-18",
       "last_check_endpoints": [
         {
           "url": "https://vilerxperez.com/info",
           "kind": "official_or_evidence",
-          "state": "direct_access_unresolved"
-        },
-        {
-          "url": "https://www.instagram.com/vilerx/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.vogue.com/article/reclamation-by-vilerx-perez",
           "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
+        },
+        {
+          "url": "https://www.instagram.com/vilerx/",
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ]
     },
@@ -948,7 +948,7 @@
       "verified_specialties": [
         "concert, venue and live performance photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
@@ -959,13 +959,13 @@
         },
         {
           "url": "https://www.facebook.com/marcmillmanphotos/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.instagram.com/marcmillmanphotos/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -1010,7 +1010,7 @@
         "music photojournalism",
         "editorial photography"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1021,13 +1021,13 @@
         },
         {
           "url": "https://www.instagram.com/meldcole/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.facebook.com/meldcolephotography/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -1072,7 +1072,7 @@
         "music photography",
         "documentary portraiture"
       ],
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1082,14 +1082,14 @@
           "state": "page_retrieved_activity_unassessed"
         },
         {
-          "url": "https://www.instagram.com/janettephoto/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
-        },
-        {
           "url": "https://www.foam.org/artists/janette-beckman",
           "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
+        },
+        {
+          "url": "https://www.instagram.com/janettephoto/",
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "public_social_link_evidence": [
@@ -1128,7 +1128,7 @@
         "event photography"
       ],
       "location_basis": "Portfolio identifies New York and Los Angeles as professional bases.",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1169,7 +1169,7 @@
         "music photography"
       ],
       "location_basis": "Professional portfolio identifies Brooklyn and gives her live-music and DIY-show work.",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1205,7 +1205,7 @@
         "music photography"
       ],
       "location_basis": "Professional portfolio identifies NYC and her portrait work in the music industry.",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "last_news_date": null,
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_check_endpoints": [
@@ -1236,21 +1236,11 @@
         "https://www.vdb.org/artists/jem-cohen"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
       "last_check_endpoints": [
-        {
-          "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
-          "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
-        },
-        {
-          "url": "https://www.vdb.org/artists/jem-cohen",
-          "kind": "official_or_evidence",
-          "state": "page_retrieved_activity_unassessed"
-        },
         {
           "url": "https://jemcohenfilms.com/biography",
           "kind": "official_or_evidence",
@@ -1258,6 +1248,16 @@
         },
         {
           "url": "https://westbeth.org/artist-page/jem-cohen/",
+          "kind": "official_or_evidence",
+          "state": "page_retrieved_activity_unassessed"
+        },
+        {
+          "url": "https://westbeth.org/event/four-rooms-group-exhibition/",
+          "kind": "official_or_evidence",
+          "state": "page_retrieved_activity_unassessed"
+        },
+        {
+          "url": "https://www.vdb.org/artists/jem-cohen",
           "kind": "official_or_evidence",
           "state": "page_retrieved_activity_unassessed"
         }
@@ -1289,7 +1289,7 @@
         "https://westbeth.org/event/four-rooms-group-exhibition/"
       ],
       "verification_date": "2026-12-27",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1326,7 +1326,7 @@
         "https://acehotel.com/new-york/going-on/artist-in-residence-as-said-in-childhood-opening-reception/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1367,7 +1367,7 @@
         "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/"
       ],
       "verification_date": "2026-12-28",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1375,7 +1375,7 @@
         {
           "url": "https://www.harveywang.com/pages/about",
           "kind": "official_or_evidence",
-          "state": "direct_access_unresolved"
+          "state": "no_direct_page_retrieved"
         },
         {
           "url": "https://www.bronxdoc.org/bronx-documentary-center/exhibits/current-exhibits/wang/",
@@ -1384,8 +1384,8 @@
         },
         {
           "url": "https://www.instagram.com/harveywang_ny/",
-          "kind": "public_social",
-          "state": "direct_access_unresolved"
+          "kind": "public_professional_social",
+          "state": "no_direct_page_retrieved"
         }
       ],
       "specialties": [
@@ -1415,7 +1415,7 @@
       ],
       "public_social_urls": [],
       "verification_date": "2026-12-29",
-      "last_checked_at": "2026-12-30",
+      "last_checked_at": "2026-12-31",
       "status": "verified_public_professional_source",
       "last_check_state": "public_endpoint_retrieved_activity_unassessed",
       "last_news_date": null,
@@ -1442,6 +1442,53 @@
       ],
       "verified_specialties": [
         "photo-fiber and textile mixed media"
+      ]
+    },
+    {
+      "canonical_id": "nyc-ian-lewandowski",
+      "public_professional_name": "Ian Lewandowski",
+      "entity_type": "photographer_or_public_photography_brand",
+      "hub": "nyc",
+      "actual_city_state": "Brooklyn, NY",
+      "category_ids": [
+        1
+      ],
+      "official_urls": [
+        "https://ianlewandowski.com/"
+      ],
+      "public_social_urls": [],
+      "source_evidence_urls": [
+        "https://ianlewandowski.com/",
+        "https://www.storeygallery.com/exhibitions/ian-lewandowski-happy-worker",
+        "https://www.icp.org/news/icp-faculty-member-ian-lewandowski-exhibits-happy-worker-storey-gallery"
+      ],
+      "verification_date": "2026-12-31",
+      "last_checked_at": "2026-12-31",
+      "status": "verified_public_professional_source",
+      "last_check_state": "public_source_evidence_reviewed",
+      "last_news_date": null,
+      "last_check_endpoints": [
+        {
+          "url": "https://ianlewandowski.com/",
+          "kind": "official_or_evidence",
+          "state": "public_source_evidence_reviewed"
+        },
+        {
+          "url": "https://www.storeygallery.com/exhibitions/ian-lewandowski-happy-worker",
+          "kind": "official_or_evidence",
+          "state": "public_source_evidence_reviewed"
+        },
+        {
+          "url": "https://www.icp.org/news/icp-faculty-member-ian-lewandowski-exhibits-happy-worker-storey-gallery",
+          "kind": "official_or_evidence",
+          "state": "public_source_evidence_reviewed"
+        }
+      ],
+      "specialties": [
+        "fine-art and portrait photography"
+      ],
+      "verified_specialties": [
+        "fine-art and portrait photography"
       ]
     }
   ]
