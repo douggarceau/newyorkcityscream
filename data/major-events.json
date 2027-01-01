@@ -2,7 +2,7 @@
   "schema_version": 1,
   "hub": "nyc",
   "timezone": "America/New_York",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "events": [
     {
       "id": "the-winter-show-park-avenue-2027",
@@ -26,6 +26,29 @@
       "verified_at": "2026-12-27",
       "timezone": "America/New_York",
       "notes": "General admission is available from organizer East Side House Settlement. Daily closing times vary. Sale-opening and presale dates were unconfirmed."
+    },
+    {
+      "id": "ny-now-winter-market-2027",
+      "event_name": "NY NOW Winter Market",
+      "event_type": "Trade market",
+      "venue": "Javits Convention Center",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-01-31T09:00:00",
+      "event_end": "2027-02-02T17:00:00",
+      "official_event_url": "https://nynow.com/market/",
+      "primary_ticket_url": "https://nynow.com/attendee-landing-page/",
+      "ticket_status": "Registration for qualified trade attendees",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://nynow.com/market/",
+        "https://nynow.com/attendee-landing-page/",
+        "https://nynow.com/buyer-qualification/"
+      ],
+      "verified_at": "2027-01-01",
+      "timezone": "America/New_York",
+      "notes": "The organizer requires professional buyer qualification. This is a trade event. No public ticket launch or presale time was confirmed."
     },
     {
       "id": "empire-tattoo27",
@@ -348,6 +371,28 @@
       "verified_at": "2026-12-30",
       "timezone": "America/New_York",
       "notes": "AXS lists doors at 5:30 p.m. A presale page exists, but the sale-opening times remain unconfirmed."
+    },
+    {
+      "id": "ny-now-summer-market-2027",
+      "event_name": "NY NOW Summer Market",
+      "event_type": "Trade market",
+      "venue": "Javits Convention Center",
+      "actual_city_state": "New York, NY",
+      "event_start": "2027-08-08",
+      "event_end": "2027-08-10",
+      "official_event_url": "https://nynow.com/market/",
+      "primary_ticket_url": null,
+      "ticket_status": "Dates announced; summer registration unconfirmed",
+      "general_on_sale_start": null,
+      "presale_start": null,
+      "presale_end": null,
+      "source_urls": [
+        "https://nynow.com/market/",
+        "https://nynow.com/buyer-qualification/"
+      ],
+      "verified_at": "2027-01-01",
+      "timezone": "America/New_York",
+      "notes": "Summer market hours and registration dates are unconfirmed. Trade qualification applies."
     },
     {
       "id": "anime-nyc-javits-2027",
