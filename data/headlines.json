@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-31T13:54:29-05:00",
+ "asof": "2027-01-01T04:50:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -18,7 +18,7 @@
    "url": "?story=openai-leases-tribeca-office-32-avenue-of-the-americas-2026",
    "story": "openai-leases-tribeca-office-32-avenue-of-the-americas-2026",
    "town": "Tribeca",
-   "date": "2026-12-26",
+   "date": "2027-01-01",
    "rank": 2,
    "lead": true
   },
@@ -81,26 +81,6 @@
    "town": "Midtown",
    "date": "2026-12-23",
    "rank": 5
-  },
-  {
-   "h": "Amazon signs Zipline to deliver orders by drone starting in 2027",
-   "sum": "Amazon's first outside drone partner will fly mainly 30-minute Amazon Now orders from Amazon sites around the country, alongside its own Prime Air fleet.",
-   "outlet": "New York City Scream",
-   "url": "?story=tech-amazon-zipline-drone-delivery-deal-2027-2026-12-27",
-   "story": "tech-amazon-zipline-drone-delivery-deal-2027-2026-12-27",
-   "town": "National",
-   "date": "2026-12-27",
-   "rank": 3
-  },
-  {
-   "h": "Avengers: Doomsday passes $500 million as Christmas films open",
-   "sum": "Marvel's film tied the record pace to $500 million domestically as Jumanji: Open World, Werwulf, Mr. Irrelevant and The Angry Birds Movie 3 arrived for the holiday.",
-   "outlet": "New York City Scream",
-   "url": "?story=nat-avengers-doomsday-passes-500-million-christmas-releases-2026-12-27",
-   "story": "nat-avengers-doomsday-passes-500-million-christmas-releases-2026-12-27",
-   "town": "National",
-   "date": "2026-12-27",
-   "rank": 3
   },
   {
    "h": "The Met Opera starts 2027 with La Fanciulla del West and Otello",
@@ -294,16 +274,6 @@
    "rank": 3
   },
   {
-   "h": "New York Today and Tonight: Phish, Times Square and Prospect Park",
-   "sum": "Four listed events for the evening of December 31, 2026.",
-   "outlet": "New York City Scream",
-   "url": "?story=today-and-tonight-2026-12-31",
-   "story": "today-and-tonight-2026-12-31",
-   "town": "All five boroughs",
-   "date": "2026-12-31",
-   "rank": 1
-  },
-  {
    "h": "AgiBot Unveils NORA Performer as UBTech Builds Its 5,000th Humanoid",
    "sum": "Two Chinese robot makers ended 2026 with a lifelike entertainment humanoid and a factory milestone for industrial machines.",
    "outlet": "New York City Scream",
@@ -321,6 +291,15 @@
    "story": "nat-january-2027-tv-premieres-pitt-3-body-problem-baywatch-2026-12-31",
    "town": "National",
    "date": "2026-12-31",
+   "rank": 3
+  },
+  {
+   "h": "Mix and Master Opens on Broadway January 27",
+   "sum": "Previews begin January 5 at the Todd Haimes Theatre, with Roundabout Theatre Company producing.",
+   "outlet": "Playbill",
+   "url": "https://playbill.com/production/mix-and-master-broadway-todd-haimes-theatre-2027",
+   "town": "Midtown",
+   "date": "2027-01-01",
    "rank": 3
   }
  ]

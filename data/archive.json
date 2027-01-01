@@ -1667,5 +1667,149 @@
    }
   ],
   "minutes": 1
+ },
+ {
+  "slug": "today-and-tonight-2026-12-31",
+  "topic": "culture",
+  "date": "2026-12-31",
+  "until": "2026-12-31",
+  "minutes": 1,
+  "title": "New York Today and Tonight: Phish, Times Square and Prospect Park",
+  "dek": "Four New York events are listed for New Year's Eve, December 31, 2026, from the venues and organizers' own listings.",
+  "body": [
+   "New York City has four events listed for the evening of December 31, 2026. Each time, place and price below comes from the listing of the venue or organizer.",
+   "## Tonight",
+   "#T {\"title\": \"Tonight, December 31\", \"head\": [\"Time\", \"What\", \"Where\"], \"rows\": [[\"6:00 PM\", \"Times Square ball raising and opening ceremonies (ball drop at midnight, no charge)\", \"Times Square, Midtown\"], [\"7:30 PM\", \"Phish, New Year's Eve, at Madison Square Garden (4 Pennsylvania Plaza, Midtown)\", \"Madison Square Garden\"], [\"9:00 PM\", \"MoCADA New Year's Eve Birthday Bash, a museum benefit with Niara Sterling, Run P. and Byrell the Great (9:00 PM to 3:00 AM)\", \"MoCADA Culture Lab II, 10 Lafayette Avenue, second floor, Fort Greene, Brooklyn\"], [\"10:00 PM\", \"Prospect Park New Year's Eve, live music from the Quintessential Playlist Band, fireworks at midnight, no charge (10:00 PM to 12:30 AM)\", \"Grand Army Plaza, Prospect Heights, Brooklyn\"]]}",
+   "Times come from each venue's listing. Check before you go."
+  ],
+  "sources": [
+   {
+    "outlet": "Madison Square Garden and JamBase",
+    "title": "Phish 2026 New Year's Eve run at Madison Square Garden",
+    "date": "2026-12-30",
+    "url": "https://www.jambase.com/article/phish-2026-new-years-eve-run-madison-square-garden"
+   },
+   {
+    "outlet": "City of New York",
+    "title": "Events",
+    "date": "2026-12-22",
+    "url": "https://www.nyc.gov/main/events"
+   },
+   {
+    "outlet": "MoCADA",
+    "title": "MoCADA New Year's Eve Birthday Bash 2026",
+    "date": "2026-12-24",
+    "url": "https://mocada.org/event/mocada-new-years-eve-birthday-bash-2026/"
+   },
+   {
+    "outlet": "Prospect Park Alliance",
+    "title": "New Year's Eve Celebration in Prospect Park",
+    "date": "2026-12-25",
+    "url": "https://www.eventbrite.com/e/new-years-eve-celebration-in-prospect-park-tickets-2003668968823"
+   },
+   {
+    "outlet": "Times Square Alliance and One Times Square",
+    "title": "Official New Year’s Eve program",
+    "url": "https://assets.platform.onetimessquare.com/ots/public/TS2027_Event_Schedule_12-26-2026_v2.pdf"
+   }
+  ]
+ },
+ {
+  "slug": "tech-amazon-zipline-drone-delivery-deal-2027-2026-12-27",
+  "topic": "culture",
+  "beat": "Drones",
+  "date": "2026-12-27",
+  "until": "2026-12-31",
+  "title": "Amazon signs Zipline to deliver orders by drone starting in 2027",
+  "dek": "Amazon's first outside drone partner will fly mainly 30-minute Amazon Now orders from Amazon sites around the country, alongside its own Prime Air fleet.",
+  "body": [
+   "Amazon has signed its first agreement with an outside drone delivery company. Under a deal announced Dec. 18, Zipline, the San Francisco-area company best known for flying blood and medicine to hospitals in Africa, will begin carrying Amazon orders by air from Amazon sites around the United States starting in 2027, according to Amazon's announcement.",
+   "The move matters because Amazon has spent more than a decade building its own drone program, Prime Air. Bringing in a rival operator signals that the company wants drone delivery at a scale its own fleet has not yet reached.",
+   "## What happened",
+   "Amazon said Zipline will deliver mainly for Amazon Now, the company's service that promises orders in 30 minutes or less from a selection of thousands of items. Zipline will fly mostly from Amazon Now sites, which are smaller neighborhood facilities built for quick orders, and from some of Amazon's Same-Day Delivery sites, according to Amazon and GeekWire.",
+   "Neither company has named the first cities. Amazon said it will share where Zipline delivery will be available closer to launch. GeekWire reported that Zipline will add locations over time.",
+   "For shoppers, little changes at checkout. Amazon said Zipline orders carry the same checkout, customer service and A-to-z Guarantee as any other Amazon order. People who already use the Zipline app can keep ordering from other businesses through it, GeekWire reported.",
+   "## How it works",
+   "Zipline's current home delivery system does not land in a yard. According to GeekWire, the aircraft hovers more than 300 feet above the delivery address and lowers the order on a tether inside a small pod, then flies back to its base to recharge. The approach keeps the main aircraft high above trees, roofs and people.",
+   "Zipline will keep operating under its own Federal Aviation Administration Part 135 certification, the air carrier approval required to run a drone delivery business, and must continue to follow all FAA rules, Amazon said. Both companies take part in UAS Traffic Management, the system meant to keep low-flying drones from conflicting with one another.",
+   "## Who is behind it",
+   "Zipline grew out of a robotics startup called Romotive and went through the Techstars Seattle accelerator in 2011, according to GeekWire. It came out of stealth in 2016 with backing that included Microsoft co-founder Paul Allen, and that October began flying blood to hospitals in Rwanda. By 2018 it was delivering more than 20 percent of Rwanda's blood supply outside the capital, Kigali, GeekWire reported. Zipline says it now serves thousands of health facilities across Africa.",
+   "Amazon's own program, Prime Air, flies the company's MK30 drone from Same-Day and larger fulfillment centers, which stock tens of thousands to millions of items, according to Amazon. The company said Zipline is meant to complement Prime Air, not replace it.",
+   "## The numbers",
+   "Amazon said Prime Air has delivered hundreds of thousands of packages by drone this year and now has the capacity to deliver millions a year. GeekWire reported that Amazon's drones make nearly 6,000 flights a day. The two sources differ on reach: Amazon said Prime Air is available in 14 states, while GeekWire reported 13.",
+   "Amazon Now launched in parts of Seattle and Philadelphia about a year ago and has since expanded to more than 300 U.S. cities and towns in 18 states, according to GeekWire. Amazon said its fastest delivery options together now reach thousands of U.S. cities and towns.",
+   "## The problems and the rivals",
+   "Drone delivery still has critics on the ground. In September, residents near a Prime Air hub in Richardson, Texas, complained about constant noise, and one resident counted 52 flyovers in a single day, GeekWire reported. Amazon said fewer than 1 percent of Prime Air inquiries this year concerned noise.",
+   "The FAA is also investigating a Nov. 20 incident in Huntington Woods, Michigan, outside Detroit, according to GeekWire. An MK30 drone completed a delivery, then caught a fiber-optic cable, lost a propeller and came to rest between a garage roof and power lines. No one was hurt. Amazon said it was the first such crash from its Detroit-area operations.",
+   "Competition is part of the backdrop. GeekWire noted that Amazon's 30-minute service competes with Walmart and DoorDash, and that Walmart has its own drone delivery plans for the Seattle area in 2027.",
+   "## Why it matters",
+   "For most households, drone delivery has been a test run in a few suburbs. A deal that pairs the largest U.S. online retailer with one of the most experienced drone operators could make small-package deliveries by air an ordinary option in more places, starting with the household goods and quick orders that Amazon Now already carries.",
+   "It also shows how the industry is changing. Rather than each retailer flying its own aircraft, operators with FAA approval are beginning to work as carriers for several businesses at once, much as trucking companies do.",
+   "## What comes next",
+   "Zipline flights from Amazon sites are scheduled to begin in 2027. Amazon has said it will announce the first locations closer to launch, while Prime Air continues to expand from its larger warehouses. The FAA's review of the Michigan incident remains open."
+  ],
+  "sources": [
+   {
+    "outlet": "Amazon",
+    "title": "Amazon and Zipline sign agreement to bring Amazon's ultrafast delivery to more customers",
+    "date": "2026-12-18",
+    "url": "https://www.aboutamazon.com/news/company-news/amazon-zipline-drone-delivery-agreement"
+   },
+   {
+    "outlet": "GeekWire",
+    "title": "Amazon taps Zipline to deliver some ultrafast orders by drone",
+    "date": "2026-12-18",
+    "url": "https://www.geekwire.com/2026/amazon-taps-zipline-to-deliver-some-ultrafast-orders-by-drone/"
+   },
+   {
+    "outlet": "DroneDJ",
+    "title": "Amazon partners with Zipline to bring drone deliveries nationwide",
+    "date": "2026-12-21",
+    "url": "https://dronedj.com/2026/12/21/amazon-drone-delivery-zipline/"
+   }
+  ],
+  "minutes": 4
+ },
+ {
+  "slug": "nat-avengers-doomsday-passes-500-million-christmas-releases-2026-12-27",
+  "topic": "culture",
+  "date": "2026-12-27",
+  "until": "2026-12-31",
+  "title": "Avengers: Doomsday passes $500 million as Christmas films open",
+  "dek": "Marvel's film tied the record pace to $500 million domestically as Jumanji: Open World, Werwulf, Mr. Irrelevant and The Angry Birds Movie 3 arrived for the holiday.",
+  "body": [
+   "Avengers: Doomsday passed $500 million at the domestic box office faster than almost any film before it, as four new wide releases opened against it over the Christmas holiday.",
+   "Disney's Marvel film took in an estimated $24.7 million on Christmas Eve, the second-biggest Christmas Eve gross on record behind Star Wars: The Force Awakens in 2015, according to figures reported by Deadline and cited by ComicBookMovie.com. That brought its domestic total to an estimated $519.7 million, tying Spider-Man: Brand New Day as the fastest film to reach $500 million.",
+   "## The holiday lineup",
+   "Doomsday stayed in 4,020 theaters for Christmas Day, according to The Numbers. It opened Dec. 18 with $365.3 million, the biggest domestic debut in history, and together with Warner Bros.' Dune: Part Three it drove a $462 million weekend, the largest for the industry overall, according to Boxoffice Pro.",
+   "Sony's Jumanji: Open World opened in 3,757 theaters, the widest of the newcomers, The Numbers reported. It earned $5.6 million from Christmas Eve previews, ahead of the $4.7 million that Jumanji: The Next Level drew in 2019.",
+   "Focus Features opened Werwulf, Robert Eggers' horror film set in 14th-century England, in 2,658 theaters. It stars Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe and took in $2.35 million on Christmas Eve. Paramount's Mr. Irrelevant, with David Corenswet as the last pick of the 1983 NFL Draft, opened in 2,515 theaters, and Paramount's The Angry Birds Movie 3 opened Wednesday in 3,065 theaters.",
+   "## The forecasts",
+   "Projections for the three-day weekend varied. Boxoffice Pro forecast $140 million to $150 million for Doomsday's second weekend, a drop of about 60 percent, and $60 million to $70 million for Jumanji: Open World. Reports cited by ComicBookMovie.com put Doomsday between $110 million and $150 million and Jumanji between $45 million and $55 million. Werwulf was tracking toward about $17 million and Mr. Irrelevant about $10 million.",
+   "Dune: Part Three, which opened to $78 million, was forecast at $40 million to $45 million in its second weekend, according to Boxoffice Pro.",
+   "## What comes next",
+   "Studios report weekend estimates on Sunday and final figures on Monday. Doomsday's pace has drawn notice despite reviews: Boxoffice Pro noted the film holds a 39 percent critics' score on Rotten Tomatoes and a B CinemaScore from audiences."
+  ],
+  "sources": [
+   {
+    "outlet": "ComicBookMovie.com",
+    "title": "Avengers: Doomsday Ties With Spider-Man: Brand New Day As Fastest To Reach $500M Ahead Of A Big Second Weekend",
+    "date": "2026-12-25",
+    "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-ties-with-spider-man-brand-new-day-as-fastest-to-reach-500m-ahead-of-a-big-second-weekend-a231697"
+   },
+   {
+    "outlet": "The Numbers",
+    "title": "Holiday theater counts: Avengers holds its ground against a barrage of new releases",
+    "date": "2026-12-24",
+    "url": "https://www.the-numbers.com/news/261990830-Holiday-theater-counts-Avengers-holds-its-ground-against-a-barrage-of-new-releases"
+   },
+   {
+    "outlet": "Boxoffice Pro",
+    "title": "Forecasting the Top 3 Movies at the Domestic Box Office | December 25 – 27, 2026",
+    "date": "2026-12-24",
+    "url": "https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/"
+   }
+  ],
+  "minutes": 2
  }
 ]
