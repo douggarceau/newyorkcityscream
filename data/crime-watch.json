@@ -1,7 +1,55 @@
 {
- "asof": "2026-12-31",
+ "asof": "2027-01-01",
  "dept": "NYPD",
  "stories": [
+  {
+   "id": "nyc-1231-south-ozone-park-homicide",
+   "date": "2026-12-31",
+   "kind": "Homicide",
+   "area": "Queens",
+   "dept": "NYPD",
+   "headline": "Man, 39, shot dead and a second man wounded inside a Rockaway Boulevard building in South Ozone Park minutes before midnight on New Year’s Eve",
+   "body": [
+    "A 39-year-old man was shot and killed and a 42-year-old man was wounded inside a building on Rockaway Boulevard in South Ozone Park, Queens, at about 11:36 p.m. on Thursday, Dec. 31, ABC7 New York reported. The 42-year-old man was taken to Jamaica Hospital, where he was listed in stable condition, according to the report. Police recovered a gun at the scene.",
+    "No arrests had been made, the station reported, and police have not released a description of a suspect or said what led to the shooting. ABC7 reported that the killing was unofficially the city’s 280th homicide of 2026. Anyone with information can call NYPD Crime Stoppers at 1-800-577-TIPS (8477)."
+   ],
+   "sources": [
+    [
+     "ABC7 New York, Jan. 1, 2027",
+     "https://abc7ny.com/post/queens-new-years-eve-shooting-marks-nycs-final-homicide-2026/20217515/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
+  {
+   "id": "nyc-1231-east-new-york-linden-shooting",
+   "date": "2026-12-31",
+   "kind": "Shooting",
+   "area": "Brooklyn",
+   "dept": "NYPD",
+   "headline": "Man, 20, shot in the torso outside a Linden Boulevard supermarket in East New York on New Year’s Eve; three people taken in for questioning",
+   "body": [
+    "A 20-year-old man was shot in the torso outside the Food Bazaar supermarket at 27-84 Linden Boulevard in East New York, Brooklyn, at about 11:44 a.m. on Thursday, Dec. 31, amNewYork reported, citing police sources. According to the report, the man had been in a verbal dispute with a small group when shots were fired. EMS took him to Brookdale Hospital, where he was listed in stable condition and expected to recover.",
+    "Three people were taken to the 75th Precinct station house for questioning, and charges were pending the outcome of the investigation, amNewYork reported. Police had not announced an arrest or any charge as of the report. Anyone with information can call NYPD Crime Stoppers at 1-800-577-TIPS (8477)."
+   ],
+   "sources": [
+    [
+     "amNewYork, Dec. 31, 2026",
+     "https://www.amny.com/new-york/brooklyn/brooklyn-man-hospitalized-new-years-eve-shooting/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-nypd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters NYPD",
+    "credit": "New York City Scream",
+    "graphic": true
+   }
+  },
   {
    "id": "nyc-1231-liberty-ave-driver",
    "date": "2026-12-31",
@@ -1210,6 +1258,44 @@
    "next": "Arrest and charges",
    "sources": [
     "https://www.amny.com/new-york/queens/queens-woman-shot-head-left-for-dead/"
+   ]
+  },
+  {
+   "id": "nyc-south-ozone-park-homicide",
+   "title": "Fatal shooting inside a Rockaway Boulevard building, South Ozone Park (Dec. 31)",
+   "area": "Queens",
+   "opened": "2027-01-01",
+   "storyIds": [
+    "nyc-1231-south-ozone-park-homicide"
+   ],
+   "status": "open: no arrest reported",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "Arrest and charges",
+   "sources": [
+    "https://abc7ny.com/post/queens-new-years-eve-shooting-marks-nycs-final-homicide-2026/20217515/"
+   ]
+  },
+  {
+   "id": "nyc-east-new-york-linden-shooting",
+   "title": "Shooting outside a Linden Boulevard supermarket, East New York (Dec. 31)",
+   "area": "Brooklyn",
+   "opened": "2027-01-01",
+   "storyIds": [
+    "nyc-1231-east-new-york-linden-shooting"
+   ],
+   "status": "open: three people questioned; charges pending",
+   "watch": [
+    "arrest",
+    "charges",
+    "NYPD statements"
+   ],
+   "next": "Charging decision",
+   "sources": [
+    "https://www.amny.com/new-york/brooklyn/brooklyn-man-hospitalized-new-years-eve-shooting/"
    ]
   }
  ]
