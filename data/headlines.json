@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01T04:50:00-05:00",
+ "asof": "2027-01-01T13:50:00-05:00",
  "items": [
   {
    "h": "Dolly: A True Original Musical Opens on Broadway January 19",
@@ -151,13 +151,14 @@
    "rank": 7
   },
   {
-   "h": "Do Ho Suh's Guggenheim exhibition opens February 19",
+   "h": "Do Ho Suh's I Dream in Another Language opens at the Guggenheim February 19",
    "sum": "I dream in another language runs through August 1, 2027, according to Cultured's list of 2027 museum shows.",
-   "outlet": "Cultured",
-   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "outlet": "New York City Scream",
+   "url": "?story=do-ho-suh-i-dream-in-another-language-guggenheim-2027",
    "town": "Upper East Side",
-   "date": "2026-12-28",
-   "rank": 7
+   "date": "2027-01-01",
+   "rank": 7,
+   "story": "do-ho-suh-i-dream-in-another-language-guggenheim-2027"
   },
   {
    "h": "CHVRCHES plays Brooklyn Steel on February 16, 2027",
@@ -220,13 +221,14 @@
    "rank": 5
   },
   {
-   "h": "Whitney opens Farah Al Qasimi's TAILSPIN on January 30",
+   "h": "Farah Al Qasimi: TAILSPIN opens at the Whitney on January 30",
    "sum": "The Whitney's exhibition by Farah Al Qasimi opens January 30, 2027.",
-   "outlet": "Cultured",
-   "url": "https://culturedmag.com/article/2026/12/28/art-new-york-city-exhibitions-2027-museum-shows/",
+   "outlet": "New York City Scream",
+   "url": "?story=farah-al-qasimi-tailspin-whitney-january-2027",
    "town": "Meatpacking District",
-   "date": "2026-12-28",
-   "rank": 6
+   "date": "2027-01-01",
+   "rank": 6,
+   "story": "farah-al-qasimi-tailspin-whitney-january-2027"
   },
   {
    "h": "SculptureCenter opens Berenice Olmedo's Epithumia on January 28",
