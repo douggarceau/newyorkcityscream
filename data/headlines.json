@@ -301,6 +301,26 @@
    "town": "Midtown",
    "date": "2027-01-01",
    "rank": 3
+  },
+  {
+   "h": "AI labs closed 2026 with seven new models in 11 days",
+   "sum": "OpenAI, Google, Anthropic, DeepSeek and Mistral all shipped new systems in December, and the people building them say 2027 will move faster still.",
+   "outlet": "New York City Scream",
+   "url": "?story=tech-ai-labs-end-2026-seven-models-in-11-days-2027-01-01",
+   "story": "tech-ai-labs-end-2026-seven-models-in-11-days-2027-01-01",
+   "town": "National",
+   "date": "2027-01-01",
+   "rank": 3
+  },
+  {
+   "h": "Narnia, Spaceballs and Star Wars lead the 2027 movie calendar",
+   "sum": "The year's film slate leans on sequels and revivals, from a fifth Shrek in June to Avengers and a new Lord of the Rings film on the same December day.",
+   "outlet": "New York City Scream",
+   "url": "?story=nat-most-anticipated-movies-2027-narnia-spaceballs-star-wars-2027-01-01",
+   "story": "nat-most-anticipated-movies-2027-narnia-spaceballs-star-wars-2027-01-01",
+   "town": "National",
+   "date": "2027-01-01",
+   "rank": 3
   }
  ]
 }
