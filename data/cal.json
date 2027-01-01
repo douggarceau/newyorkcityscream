@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-01T04:50:00-05:00",
+ "asof": "2027-01-01T08:14:19-05:00",
  "events": [
   {
    "date": "2027-01-01",
@@ -16,6 +16,42 @@
    "address": "4 Pennsylvania Plaza, New York, NY 10001",
    "blurb": "",
    "hot": true
+  },
+  {
+   "date": "2027-01-01",
+   "time": "11:00 AM",
+   "artists": "Coney Island Polar Bear Plunge",
+   "venue": "Coney Island Beach at Stillwell Avenue",
+   "hood": "Coney Island, Brooklyn",
+   "genre": "community",
+   "price": "Organizer registration",
+   "ages": "",
+   "url": "https://runsignup.com/Race/ConeyIslandPolarBearPlunge/Page/Schedule",
+   "src": "Coney Island Polar Bear Club",
+   "hours": "11:00 AM–2:00 PM",
+   "address": "Stillwell Avenue at the Riegelmann Boardwalk, Brooklyn, NY",
+   "blurb": "Check-in begins at 10:00 AM. Registration closes at 1:00 PM, with final water entry at 1:30 PM.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-01",
+   "source_url": "https://runsignup.com/Race/ConeyIslandPolarBearPlunge/Page/Schedule"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "1:00 PM",
+   "artists": "New Year’s Day Sideshow",
+   "venue": "Coney Island USA",
+   "hood": "Coney Island, Brooklyn",
+   "genre": "sideshow",
+   "price": "",
+   "ages": "",
+   "url": "https://www.coneyisland.com/event/new-years-day-2027",
+   "src": "Coney Island USA",
+   "hours": "1:00 PM, 2:15 PM, 3:30 PM and 4:45 PM",
+   "address": "1208 Surf Avenue, Brooklyn, NY 11224",
+   "blurb": "Coney Island USA lists four indoor performances on New Year’s Day.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-01",
+   "source_url": "https://www.coneyisland.com/event/new-years-day-2027"
   },
   {
    "date": "2027-01-02",
@@ -183,6 +219,24 @@
    "source_url": "https://roulette.org/event/william-parkers-75th-birthday-celebration/",
    "verification_status": "primary_source_checked",
    "last_verified_at": "2026-12-26"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "6:00 PM",
+   "artists": "UNWRITTEN — opening reception",
+   "venue": "AWITA New York Studio",
+   "hood": "Williamsburg, Brooklyn",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://awomaninthearts.squarespace.com/applications/unwritten",
+   "src": "AWITA New York Studio",
+   "hours": "6:00 PM–8:00 PM",
+   "address": "274 South 2nd Street #1, Brooklyn, NY",
+   "blurb": "Opening reception for the group exhibition, which runs through February 1.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-01",
+   "source_url": "https://awomaninthearts.squarespace.com/applications/unwritten"
   },
   {
    "date": "2027-01-15",
