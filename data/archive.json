@@ -1811,5 +1811,70 @@
    }
   ],
   "minutes": 2
+ },
+ {
+  "slug": "coney-island-new-year-polar-bear-plunge-sideshow-2027",
+  "title": "Coney Island starts 2027 with a beach plunge and four sideshows",
+  "dek": "The first swimmers enter at 11 a.m. Coney Island USA’s indoor performances begin at 1 p.m.",
+  "until": "2027-01-01",
+  "body": [
+   "Coney Island starts the year on the beach this morning. Check-in for the 124th New Year’s Day Polar Bear Plunge opens at 10 a.m. on the boardwalk. The plunge begins at 11 a.m. at Stillwell Avenue.",
+   "The organizer’s schedule puts registration closing at 1 p.m. and the last water entry at 1:30 p.m. The Coney Island History Project has the local event details and background on the tradition.",
+   "A few blocks away, Coney Island USA lists four indoor New Year’s Day sideshow performances at 1208 Surf Avenue. Showtimes are 1, 2:15, 3:30 and 4:45 p.m."
+  ],
+  "sources": [
+   {
+    "outlet": "Coney Island Polar Bear Club",
+    "title": "Official schedule",
+    "url": "https://runsignup.com/Race/ConeyIslandPolarBearPlunge/Page/Schedule"
+   },
+   {
+    "outlet": "Coney Island History Project",
+    "title": "124th annual New Year’s Day plunge",
+    "url": "https://www.coneyislandhistory.org/blog/new-years-day-2027-coney-island-polar-bear-plunge"
+   },
+   {
+    "outlet": "Coney Island USA",
+    "title": "New Year’s Day sideshow",
+    "url": "https://www.coneyisland.com/event/new-years-day-2027"
+   }
+  ],
+  "date": "2027-01-01",
+  "topic": "culture",
+  "minutes": 2,
+  "news": true,
+  "editorialGraphic": {
+   "src": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20900%20420%22%3E%3Crect%20width%3D%22900%22%20height%3D%22420%22%20fill%3D%22%230a1428%22%2F%3E%3Cpath%20d%3D%22M46%2064h808v292H46z%22%20fill%3D%22none%22%20stroke%3D%22%236688ae%22%20stroke-width%3D%223%22%2F%3E%3Ctext%20x%3D%22450%22%20y%3D%22196%22%20fill%3D%22%23f3e9d2%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%22%20font-size%3D%2236%22%20font-weight%3D%22bold%22%3ENEW%20YEAR%E2%80%99S%20DAY%20IN%20CONEY%20ISLAND%3C%2Ftext%3E%3Ctext%20x%3D%22450%22%20y%3D%22251%22%20fill%3D%22%23f3e9d2%22%20text-anchor%3D%22middle%22%20font-family%3D%22Georgia%22%20font-size%3D%2228%22%3EBeach%20plunge%20and%20sideshows%3C%2Ftext%3E%3C%2Fsvg%3E",
+   "alt": "Editorial illustration. NEW YEAR’S DAY IN CONEY ISLAND. Beach plunge and sideshows.",
+   "credit": "Original editorial graphic, New York City Scream"
+  }
+ },
+ {
+  "slug": "nat-foo-fighters-2027-take-cover-tour-citi-field-fenway-2026-12-28",
+  "topic": "music",
+  "date": "2026-12-28",
+  "until": "2027-01-01",
+  "minutes": 2,
+  "title": "Foo Fighters add Citi Field and Fenway Park to 2027 stadium tour",
+  "dek": "The band's 19 new North American Take Cover dates run from May to August, with Public Enemy in Queens and Cage the Elephant in Boston.",
+  "body": [
+   "Foo Fighters will play 19 more North American stadium and amphitheater shows in 2027 on their Take Cover World Tour, including Citi Field in New York on July 16 and Fenway Park in Boston on July 27, JamBase reported. The run opens May 11 at American Family Field in Milwaukee and closes Aug. 27 at Providence Park in Portland, Ore.",
+   "## The dates",
+   "The tour comes in three legs. The May leg covers six shows, starting in Milwaukee and continuing to Kansas City, Saint Charles, Iowa, Minneapolis, Houston and Atlanta. The July leg begins at Citi Field in Queens, then moves to Pittsburgh; Bangor, Maine; Moncton, New Brunswick; Montreal; and Fenway Park. The August leg covers the West, including Washington-Grizzly Stadium in Missoula, Mont., on Aug. 12, Shoreline Amphitheatre in Mountain View, Calif., on Aug. 18 and T-Mobile Park in Seattle on Aug. 25, along with stops in Sandy, Utah, and Phoenix.",
+   "## The opening acts",
+   "Garbage opens all six May shows, with Teen Mortgage on every May date except Minneapolis, where Sugar plays instead, according to JamBase. Public Enemy and Nisemono join the Citi Field bill, with one more act still to be named. Cage the Elephant supports the July dates from Pittsburgh through Boston, with Girl Tones, Les Shirley, The Beaches and Teen Mortgage rotating in. The Black Crowes and Bully open the early August shows, St. Vincent and Sprints play Shoreline, and Viagra Boys and Sprints close the run in Seattle and Portland.",
+   "## The record and the road ahead",
+   "The shows support Your Favorite Toy, the band's 12th studio album, JamBase reported. The North American leg follows European stadium dates that end Sept. 18 at Croke Park in Dublin. Dave Grohl has said this will be the band's last tour of the current album cycle, though he did not say how long a break would follow.",
+   "## Tickets",
+   "General on-sale began Dec. 10 at 10 a.m. local time through Ticketmaster and AXS, after an artist presale."
+  ],
+  "sources": [
+   {
+    "outlet": "JamBase",
+    "title": "Foo Fighters Expand Take Cover Tour With 19 North American Shows In 2027",
+    "date": "2026-12-02",
+    "url": "https://www.jambase.com/article/foo-fighters-tour-dates-north-america-2027"
+   }
+  ]
  }
 ]

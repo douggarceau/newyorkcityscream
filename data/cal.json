@@ -1,22 +1,6 @@
 {
- "asof": "2027-01-01T13:50:00-05:00",
+ "asof": "2027-01-02T04:50:00-05:00",
  "events": [
-  {
-   "date": "2027-01-01",
-   "time": "7:30 PM",
-   "artists": "Phish – New Year’s Run",
-   "venue": "Madison Square Garden",
-   "hood": "Midtown",
-   "genre": "rock",
-   "price": "",
-   "ages": "",
-   "url": "https://www.jambase.com/article/phish-2026-new-years-eve-run-madison-square-garden",
-   "src": "",
-   "hours": "",
-   "address": "4 Pennsylvania Plaza, New York, NY 10001",
-   "blurb": "",
-   "hot": true
-  },
   {
    "date": "2027-01-02",
    "time": "7:30 PM",
