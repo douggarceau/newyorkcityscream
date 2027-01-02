@@ -1,5 +1,5 @@
 {
- "asof": "2027-01-02T04:50:00-05:00",
+ "asof": "2027-01-02T08:15:53-05:00",
  "events": [
   {
    "date": "2027-01-02",
@@ -16,6 +16,24 @@
    "address": "4 Pennsylvania Plaza, New York, NY 10001",
    "blurb": "",
    "hot": true
+  },
+  {
+   "date": "2027-01-06",
+   "time": "11:00 AM",
+   "artists": "49th Three Kings Day Parade",
+   "venue": "El Museo del Barrio parade route",
+   "hood": "East Harlem",
+   "genre": "community",
+   "price": "Free parade viewing",
+   "ages": "",
+   "url": "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/",
+   "src": "El Museo del Barrio",
+   "hours": "11:00 AM–noon",
+   "address": "East 106th Street at Park Avenue, Manhattan, NY",
+   "blurb": "The procession starts at 106th and Park. Museum festivities and the opening of A Mano follow.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/"
   },
   {
    "date": "2027-01-07",
@@ -129,6 +147,24 @@
    "source_url": "https://songkick.com/concerts/43283300-jerry-seinfeld-at-beacon-theatre",
    "verification_status": "secondary_listing_checked",
    "last_verified_at": "2026-12-28"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "3:00 PM",
+   "artists": "Material Relations — reception and artist talk",
+   "venue": "Textile Art Gallery NYC",
+   "hood": "Chelsea",
+   "genre": "art",
+   "price": "",
+   "ages": "",
+   "url": "https://www.textileartnyc.com/material-relations",
+   "src": "Textile Art Gallery NYC",
+   "hours": "3:00 PM–5:00 PM",
+   "address": "529 W 20th St, 6th Floor, New York, NY 10011",
+   "blurb": "The gallery’s second members’ exhibition opens Jan. 5. The Jan. 9 reception includes a 3:30 PM talk.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://www.textileartnyc.com/material-relations"
   },
   {
    "date": "2027-01-12",
@@ -277,6 +313,24 @@
    "last_verified_at": "2026-12-29",
    "source_url": "https://www.mcny.org/event/many-voices-one-dream",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "11:00 AM",
+   "artists": "Celebrating Martin Luther King Jr.",
+   "venue": "Studio Museum in Harlem",
+   "hood": "Harlem",
+   "genre": "community",
+   "price": "",
+   "ages": "",
+   "url": "https://www.studiomuseum.org/events/celebrating-martin-luther-king-jr-27",
+   "src": "Studio Museum in Harlem",
+   "hours": "11:00 AM–6:00 PM",
+   "address": "144 W 125th St, New York, NY 10027",
+   "blurb": "Museum programs include curator-led tours, family art-making and performances.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://www.studiomuseum.org/events/celebrating-martin-luther-king-jr-27"
   },
   {
    "date": "2027-01-19",
@@ -707,6 +761,24 @@
    "last_verified_at": "2026-12-28",
    "source_url": "https://foresthillsstadium.com/events/detail/?event_id=1719544",
    "timezone": "America/New_York"
+  },
+  {
+   "date": "2027-09-24",
+   "time": "2:00 PM",
+   "artists": "Meadowlands Tattoo Arts Festival — opening day",
+   "venue": "Meadowlands Exposition Center",
+   "hood": "Secaucus, NJ",
+   "genre": "convention",
+   "price": "",
+   "ages": "",
+   "url": "https://villainarts.com/tattoo-art-festivals/meadowlands/",
+   "src": "Villain Arts",
+   "hours": "2:00 PM–11:00 PM",
+   "address": "355 Plaza Drive, Secaucus, NJ 07094",
+   "blurb": "First day of the Sept. 24–26 event. Organizer lists Friday show hours and the 2027 dates. Online checkout still displays a 2026 sales notice.",
+   "verification_status": "primary_source_checked",
+   "last_verified_at": "2027-01-02",
+   "source_url": "https://villainarts.com/tattoo-art-festivals/meadowlands/"
   },
   {
    "date": "2027-09-25",
